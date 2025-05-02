@@ -1,0 +1,1963 @@
+﻿lastName,firstName,sId,acad_Yr,subjCode,subjCatalog,moduleTitle,firstGrade,gradeResult,resitGrade,resitResult,creditCount,semModule,statusStudy,entryLevel
+Adams,Ryan,22-IFSY-0933003,AY2022_23,IFSY,123,Database Fundamentals,0,excused,70,pass,20,SPR,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2022_23,IFSY,126,Fundamentals of Comp Sci,41,pass,,,20,AUT,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2022_23,IFSY,127,Programming I,22,fail,80,pass capped,20,AUT,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2022_23,IFSY,130,Web Technologies,56,pass,,,20,SPR,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2022_23,IFSY,131,Design Patterns in Software,64,pass,,,20,SPR,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2022_23,IFSY,133,System Architecture,31,fail,59,pass capped,20,AUT,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2023_24,IFSY,256,Systems Security,56,pass,,,20,SPR,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2023_24,IFSY,258,Software Engineering and Development,21,fail,48,pass capped,40,FYR,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2023_24,IFSY,259,C++ Programming,65,pass,,,20,AUT,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2023_24,IFSY,260,Information Computation,32,fail,0,excused,20,SPR,F,L1
+Adams,Ryan,22-IFSY-0933003,AY2023_24,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2020_21,IFSY,123,Database Fundamentals,58,pass,,,20,SPR,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2020_21,IFSY,125,Procedural Programming,68,pass,,,20,AUT,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2020_21,IFSY,126,Fundamentals of Comp Sci,65,pass,,,20,AUT,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2020_21,IFSY,129,Object Oriented Programming,42,pass,,,20,SPR,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2020_21,IFSY,130,Web Technologies,57,pass,,,20,SPR,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2020_21,IFSY,133,System Architecture,62,pass,,,20,AUT,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2021_22,IFSY,256,Systems Security,40,pass,,,20,SPR,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2021_22,IFSY,258,Software Engineering and Development,54,pass,,,40,FYR,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2021_22,IFSY,259,C++ Programming,0,excused,,,20,AUT,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2021_22,IFSY,260,Information Computation,0,absent,,,20,SPR,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2021_22,IFSY,265,Programming for Business Analytics,52,pass,,,20,AUT,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2023_24,IFSY,259,C++ Programming,50,pass,,,20,AUT,F,L1
+Alexander,Stephanie,20-IFSY-1902170,AY2023_24,IFSY,260,Information Computation,58,pass capped,,,20,SPR,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,57,pass,,,20,AUT,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2021_22,BSAS,109,Organisational Behaviour Analysis,61,pass,,,20,AUT,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2022_23,BSAS,205,Operations Management Data,64,pass,,,20,SPR,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2022_23,BSAS,213,Human Resource Analytics,57,pass,,,20,AUT,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2022_23,BSAS,219,Leading with Statistics,61,pass,,,20,SPR,F,L1
+Allen,Kevin,21-BSAS-1323142,AY21_22,FINA,107,Economics for Business,70,pass,,,20,SPR,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2021_22,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2021_22,IFSY,124,Programming and Systems,67,pass,,,40,FYR,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2022_23,IFSY,254,HCI Research,63,pass,,,20,SPR,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2022_23,IFSY,257,Modern App Programming,37,fail,51,pass capped,20,AUT,F,L1
+Allen,Kevin,21-BSAS-1323142,AY2022_23,IFSY,265,Programming for Business Analytics,65,pass,,,20,AUT,F,L1
+Alvarez,Justin,23-BSAS-3094319,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,37,fail,52,pass capped,20,AUT,F,L1
+Alvarez,Justin,23-BSAS-3094319,AY2023_24,BSAS,109,Organisational Behaviour Analysis,60,pass,,,20,AUT,F,L1
+Alvarez,Justin,23-BSAS-3094319,AY23_24,FINA,107,Economics for Business,48,pass,,,20,SPR,F,L1
+Alvarez,Justin,23-BSAS-3094319,AY2023_24,IFSY,123,Database Fundamentals,54,pass,,,20,SPR,F,L1
+Alvarez,Justin,23-BSAS-3094319,AY2023_24,IFSY,124,Programming and Systems,47,pass,,,40,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY22_23,MECH,101,Mathematics I,19,fail,,,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY22_23,MECH,104,Mechanics I,28,fail,,,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY22_23,MECH,108,Dynamics I,29,fail,,,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY22_23,MECH,118,Fluid Mechanics,28,fail,,,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY21_22,MECH,101,Mathematics I,19,fail,0,excused,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY21_22,MECH,104,Mechanics I,29,fail,0,excused,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY21_22,MECH,108,Dynamics I,22,fail,0,excused,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY21_22,MECH,118,Fluid Mechanics,24,fail,0,excused,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY21_22,MECH,127,Engineering,46,pass,,,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY21_22,MECH,134,Mechanical Engineering I,72,pass,,,20,FYR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,73,pass,,,20,AUT,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY2023_24,BSAS,109,Organisational Behaviour Analysis,54,pass,,,20,AUT,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY2023_24,BSAS,113,Leading with Statistics,45,pass,,,20,SPR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY2023_24,IFSY,123,Database Fundamentals,53,pass,,,20,SPR,F,L1
+Anderson,Elizabeth,21-BSAS-2403230,AY2023_24,IFSY,124,Programming and Systems,78,pass,,,40,FYR,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2022_23,IFSY,123,Database Fundamentals,65,pass,,,20,SPR,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2022_23,IFSY,125,Procedural Programming,57,pass,,,20,AUT,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2022_23,IFSY,126,Fundamentals of Comp Sci,79,pass,,,20,AUT,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2022_23,IFSY,129,Object Oriented Programming,50,pass,,,20,SPR,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2022_23,IFSY,130,Web Technologies,0,excused,62,pass,20,SPR,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2022_23,IFSY,133,System Architecture,64,pass,,,20,AUT,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2023_24,IFSY,258,Software Engineering and Development,57,pass,,,40,FYR,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2023_24,IFSY,259,C++ Programming,46,pass,,,20,AUT,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2023_24,IFSY,260,Information Computation,30,fail,32,fail,20,SPR,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2023_24,IFSY,262,Artificial Intelligent Systems,83,pass,,,20,SPR,F,L1
+Arnold,Brandon,22-IFSY-9693909,AY2023_24,IFSY,265,Programming for Business Analytics,67,pass,,,20,AUT,F,L1
+Bailey,Nicole,23-IFSY-5054595,AY2023_24,IFSY,123,Database Fundamentals,78,pass,,,20,SPR,F,L1
+Bailey,Nicole,23-IFSY-5054595,AY2023_24,IFSY,126,Fundamentals of Comp Sci,91,pass,,,20,AUT,F,L1
+Bailey,Nicole,23-IFSY-5054595,AY2023_24,IFSY,127,Programming I,85,pass,,,20,AUT,F,L1
+Bailey,Nicole,23-IFSY-5054595,AY2023_24,IFSY,131,Design Patterns in Software,72,pass,,,20,SPR,F,L1
+Bailey,Nicole,23-IFSY-5054595,AY2023_24,IFSY,132,System Security Principles,80,pass,,,20,SPR,F,L1
+Bailey,Nicole,23-IFSY-5054595,AY2023_24,IFSY,133,System Architecture,88,pass,,,20,AUT,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2022_23,IFSY,123,Database Fundamentals,62,pass,,,20,SPR,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2022_23,IFSY,126,Fundamentals of Comp Sci,64,pass,,,20,AUT,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2022_23,IFSY,127,Programming I,78,pass,,,20,AUT,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2022_23,IFSY,131,Design Patterns in Software,77,pass,,,20,SPR,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2022_23,IFSY,132,System Security Principles,54,pass,,,20,SPR,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2022_23,IFSY,133,System Architecture,64,pass,,,20,AUT,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2023_24,IFSY,256,Systems Security,63,pass,,,20,SPR,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2023_24,IFSY,258,Software Engineering and Development,67,pass,,,40,FYR,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2023_24,IFSY,259,C++ Programming,0,excused,0,absent,20,AUT,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2023_24,IFSY,260,Information Computation,57,pass,,,20,SPR,F,L1
+Baker,Melissa,22-IFSY-0713051,AY2023_24,IFSY,265,Programming for Business Analytics,63,pass,,,20,AUT,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2021_22,IFSY,123,Database Fundamentals,61,pass,,,20,SPR,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2021_22,IFSY,125,Procedural Programming,57,pass,,,20,AUT,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2021_22,IFSY,126,Fundamentals of Comp Sci,65,pass,,,20,AUT,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2021_22,IFSY,129,Object Oriented Programming,42,pass,,,20,SPR,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2021_22,IFSY,130,Web Technologies,56,pass,,,20,SPR,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2021_22,IFSY,133,System Architecture,66,pass,,,20,AUT,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2022_23,IFSY,258,Software Engineering and Development,63,pass,,,40,FYR,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2022_23,IFSY,259,C++ Programming,25,fail,35,fail,20,AUT,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2022_23,IFSY,260,Information Computation,31,fail,50,pass capped,20,SPR,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2022_23,IFSY,262,Artificial Intelligent Systems,48,pass,,,20,SPR,F,L1
+Barnes,Ryan,21-IFSY-9263906,AY2022_23,IFSY,265,Programming for Business Analytics,71,pass,,,20,AUT,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2022_23,IFSY,123,Database Fundamentals,80,pass,,,20,SPR,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2022_23,IFSY,126,Fundamentals of Comp Sci,68,pass,,,20,AUT,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2022_23,IFSY,127,Programming I,75,pass,,,20,AUT,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2022_23,IFSY,131,Design Patterns in Software,80,pass,,,20,SPR,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2022_23,IFSY,132,System Security Principles,65,pass,,,20,SPR,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2022_23,IFSY,133,System Architecture,82,pass,,,20,AUT,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2023_24,IFSY,258,Software Engineering and Development,80,pass,,,40,FYR,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2023_24,IFSY,259,C++ Programming,76,pass,,,20,AUT,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2023_24,IFSY,260,Information Computation,70,pass,,,20,SPR,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2023_24,IFSY,262,Artificial Intelligent Systems,78,pass,,,20,SPR,F,L1
+Bell,Hannah,22-IFSY-3643394,AY2023_24,IFSY,265,Programming for Business Analytics,76,pass,,,20,AUT,F,L1
+Bennett,Katherine,21-IFSY-9523982,AY2022_23,IFSY,256,Systems Security,86,pass,,,20,SPR,F,L2
+Bennett,Katherine,21-IFSY-9523982,AY2022_23,IFSY,258,Software Engineering and Development,65,pass,,,40,FYR,F,L2
+Bennett,Katherine,21-IFSY-9523982,AY2022_23,IFSY,259,C++ Programming,61,pass,,,20,AUT,F,L2
+Bennett,Katherine,21-IFSY-9523982,AY2022_23,IFSY,260,Information Computation,91,pass,,,20,SPR,F,L2
+Bennett,Katherine,21-IFSY-9523982,AY2022_23,IFSY,265,Programming for Business Analytics,77,pass,,,20,AUT,F,L2
+Black,William,21-IFSY-2493249,AY2021_22,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Black,William,21-IFSY-2493249,AY2021_22,IFSY,125,Procedural Programming,66,pass,,,20,AUT,F,L1
+Black,William,21-IFSY-2493249,AY2021_22,IFSY,126,Fundamentals of Comp Sci,55,pass,,,20,AUT,F,L1
+Black,William,21-IFSY-2493249,AY2021_22,IFSY,129,Object Oriented Programming,60,pass,,,20,SPR,F,L1
+Black,William,21-IFSY-2493249,AY2021_22,IFSY,130,Web Technologies,56,pass,,,20,SPR,F,L1
+Black,William,21-IFSY-2493249,AY2021_22,IFSY,133,System Architecture,66,pass,,,20,AUT,F,L1
+Black,William,21-IFSY-2493249,AY2022_23,IFSY,258,Software Engineering and Development,53,pass,,,40,FYR,F,L1
+Black,William,21-IFSY-2493249,AY2022_23,IFSY,259,C++ Programming,0,absent,0,excused,20,AUT,F,L1
+Black,William,21-IFSY-2493249,AY2022_23,IFSY,260,Information Computation,48,pass,,,20,SPR,F,L1
+Black,William,21-IFSY-2493249,AY2022_23,IFSY,262,Artificial Intelligent Systems,0,excused,24,fail,20,SPR,F,L1
+Black,William,21-IFSY-2493249,AY2022_23,IFSY,265,Programming for Business Analytics,82,pass,,,20,AUT,F,L1
+Black,William,21-IFSY-2493249,AY2023_24,IFSY,259,C++ Programming,60,pass capped,,,20,AUT,F,L1
+Black,William,21-IFSY-2493249,AY2023_24,IFSY,262,Artificial Intelligent Systems,53,pass capped,,,20,SPR,F,L1
+Boyd,Nicole,23-IFSY-9323992,AY2023_24,IFSY,123,Database Fundamentals,76,pass,,,20,SPR,F,L1
+Boyd,Nicole,23-IFSY-9323992,AY2023_24,IFSY,125,Procedural Programming,61,pass,,,20,AUT,F,L1
+Boyd,Nicole,23-IFSY-9323992,AY2023_24,IFSY,126,Fundamentals of Comp Sci,76,pass,,,20,AUT,F,L1
+Boyd,Nicole,23-IFSY-9323992,AY2023_24,IFSY,129,Object Oriented Programming,80,pass,,,20,SPR,F,L1
+Boyd,Nicole,23-IFSY-9323992,AY2023_24,IFSY,132,System Security Principles,83,pass,,,20,SPR,F,L1
+Boyd,Nicole,23-IFSY-9323992,AY2023_24,IFSY,133,System Architecture,70,pass,,,20,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY20_21,NUMS,101,Calculus I,37,fail,56,pass capped,30,FYR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY20_21,NUMS,102,Datatypes,42,pass,,,30,FYR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY20_21,MATA,121,Mathematical Approaches,45,pass,,,10,SPR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY21_22,NUMS,210,Maths and Employability,0,pass,,,0,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2020_21,IFSY,125,Procedural Programming,65,pass,,,20,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2020_21,IFSY,129,Object Oriented Programming,52,pass,,,20,SPR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY21_22,NUMS,211,Algebra,43,pass,,,20,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2021_22,IFSY,256,Systems Security,67,pass,,,20,SPR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2021_22,IFSY,259,C++ Programming,46,pass,,,20,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2021_22,IFSY,262,Artificial Intelligent Systems,0,absent,0,fail,20,SPR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2022_23,IFSY,123,Database Fundamentals,82,pass,,,20,SPR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2022_23,IFSY,126,Fundamentals of Comp Sci,93,pass,,,20,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2022_23,IFSY,132,System Security Principles,87,pass,,,20,SPR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2022_23,IFSY,133,System Architecture,93,pass,,,20,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2023_24,IFSY,258,Software Engineering and Development,73,pass,,,40,FYR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2023_24,IFSY,260,Information Computation,82,pass,,,20,SPR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY21_22,NUMS,221,Methods and Mathematics,13,fail,,,20,SPR,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY21_22,NUMS,231,Advanced Mechanics,61,pass,,,20,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY20_21,PMEC,121,Mathematical Approaches,75,pass,,,10,AUT,F,L1
+Bradley,Katherine,20-IFSY-7992779,AY2023_24,IFSY,265,Programming for Business Analytics,80,pass,,,20,AUT,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2020_21,IFSY,123,Database Fundamentals,60,pass,,,20,SPR,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2020_21,IFSY,125,Procedural Programming,65,pass,,,20,AUT,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2020_21,IFSY,126,Fundamentals of Comp Sci,69,pass,,,20,AUT,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2020_21,IFSY,129,Object Oriented Programming,38,fail,64,pass capped,20,SPR,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2020_21,IFSY,130,Web Technologies,51,pass,,,20,SPR,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2020_21,IFSY,133,System Architecture,56,pass,,,20,AUT,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2021_22,IFSY,256,Systems Security,35,fail,0,excused,20,SPR,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2021_22,IFSY,258,Software Engineering and Development,54,pass,,,40,FYR,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2021_22,IFSY,259,C++ Programming,33,fail,0,excused,20,AUT,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2021_22,IFSY,260,Information Computation,31,fail,0,excused,20,SPR,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2021_22,IFSY,265,Programming for Business Analytics,81,pass,,,20,AUT,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2022_23,IFSY,256,Systems Security,51,pass capped,,,20,SPR,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2022_23,IFSY,259,C++ Programming,0,excused,36,fail,20,AUT,F,L1
+Brooks,Angela,20-IFSY-9922952,AY2022_23,IFSY,260,Information Computation,63,pass capped,,,20,SPR,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2020_21,IFSY,125,Procedural Programming,74,pass,,,20,AUT,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2020_21,IFSY,126,Fundamentals of Comp Sci,59,pass,,,20,AUT,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2020_21,IFSY,133,System Architecture,43,pass,,,20,AUT,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2021_22,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2021_22,IFSY,129,Object Oriented Programming,60,pass,,,20,SPR,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2021_22,IFSY,130,Web Technologies,50,pass,,,20,SPR,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2022_23,IFSY,256,Systems Security,0,excused,0,excused,20,SPR,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2022_23,IFSY,258,Software Engineering and Development,43,pass,,,40,FYR,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2022_23,IFSY,259,C++ Programming,0,excused,0,excused,20,AUT,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2022_23,IFSY,260,Information Computation,0,excused,0,excused,20,SPR,F,L1
+Brown,Kevin,20-IFSY-0023082,AY2022_23,IFSY,265,Programming for Business Analytics,77,pass,,,20,AUT,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,51,pass,,,20,AUT,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2022_23,BSAS,109,Organisational Behaviour Analysis,61,pass,,,20,AUT,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2023_24,BSAS,211,International Business Analysis,52,pass,,,20,AUT,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2023_24,BSAS,219,Leading with Statistics,0,absent,0,absent,20,SPR,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2023_24,BSAS,227,Contemporary Operations,0,absent,0,absent,20,SPR,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2022_23,IFSY,123,Database Fundamentals,28,fail,0,absent,20,SPR,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY22_23,FINA,107,Economics for Business,40,pass,,,20,SPR,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2022_23,IFSY,124,Programming and Systems,9,fail,47,pass capped,40,FYR,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2023_24,IFSY,123,Database Fundamentals,16,fail,0,absent,20,SPR,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2023_24,IFSY,254,HCI Research,0,absent,0,absent,20,SPR,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2023_24,IFSY,257,Modern App Programming,4,fail,0,absent,20,AUT,F,L1
+Bryant,Lauren,22-BSAS-6703640,AY2023_24,IFSY,265,Programming for Business Analytics,4,fail,0,absent,20,AUT,F,L1
+Burns,Ryan,22-BSAS-3733333,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,35,fail,36,fail,20,AUT,F,L1
+Burns,Ryan,22-BSAS-3733333,AY2022_23,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Burns,Ryan,22-BSAS-3733333,AY2022_23,BSAS,113,Leading with Statistics,27,fail,58,pass capped,20,SPR,F,L1
+Burns,Ryan,22-BSAS-3733333,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,45,pass capped,,,20,AUT,F,L1
+Burns,Ryan,22-BSAS-3733333,AY2022_23,IFSY,123,Database Fundamentals,4,fail,13,fail,20,SPR,F,L1
+Burns,Ryan,22-BSAS-3733333,AY2022_23,IFSY,124,Programming and Systems,62,pass,,,40,FYR,F,L1
+Burns,Ryan,22-BSAS-3733333,AY2023_24,IFSY,123,Database Fundamentals,15,fail,0,absent,20,SPR,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2021_22,IFSY,123,Database Fundamentals,74,pass,,,20,SPR,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2021_22,IFSY,126,Fundamentals of Comp Sci,64,pass,,,20,AUT,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2021_22,IFSY,127,Programming I,54,pass,,,20,AUT,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2021_22,IFSY,130,Web Technologies,58,pass,,,20,SPR,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2021_22,IFSY,131,Design Patterns in Software,52,pass,,,20,SPR,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2021_22,IFSY,133,System Architecture,54,pass,,,20,AUT,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2022_23,IFSY,258,Software Engineering and Development,62,pass,,,40,FYR,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2022_23,IFSY,259,C++ Programming,27,fail,46,pass capped,20,AUT,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2022_23,IFSY,260,Information Computation,60,pass,,,20,SPR,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2022_23,IFSY,262,Artificial Intelligent Systems,19,fail,0,absent,20,SPR,F,L1
+Butler,Brandon,21-IFSY-6243634,AY2022_23,IFSY,265,Programming for Business Analytics,77,pass,,,20,AUT,F,L1
+Campbell,Elizabeth,23-BSAS-6114631,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,52,pass,,,20,AUT,F,L1
+Campbell,Elizabeth,23-BSAS-6114631,AY2023_24,BSAS,109,Organisational Behaviour Analysis,65,pass,,,20,AUT,F,L1
+Campbell,Elizabeth,23-BSAS-6114631,AY23_24,FINA,107,Economics for Business,64,pass,,,20,SPR,F,L1
+Campbell,Elizabeth,23-BSAS-6114631,AY2023_24,IFSY,123,Database Fundamentals,46,pass,,,20,SPR,F,L1
+Campbell,Elizabeth,23-BSAS-6114631,AY2023_24,IFSY,124,Programming and Systems,50,pass,,,40,FYR,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2021_22,IFSY,123,Database Fundamentals,58,pass,,,20,SPR,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2021_22,IFSY,125,Procedural Programming,64,pass,,,20,AUT,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2021_22,IFSY,126,Fundamentals of Comp Sci,46,pass,,,20,AUT,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2021_22,IFSY,129,Object Oriented Programming,52,pass,,,20,SPR,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2021_22,IFSY,130,Web Technologies,58,pass,,,20,SPR,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2021_22,IFSY,133,System Architecture,45,pass,,,20,AUT,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2022_23,IFSY,258,Software Engineering and Development,50,pass,,,40,FYR,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2022_23,IFSY,259,C++ Programming,2,fail,0,excused,20,AUT,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2022_23,IFSY,260,Information Computation,36,fail,0,excused,20,SPR,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2022_23,IFSY,262,Artificial Intelligent Systems,30,fail,42,pass capped,20,SPR,F,L1
+Carter,Elizabeth,21-IFSY-0343024,AY2022_23,IFSY,265,Programming for Business Analytics,64,pass,,,20,AUT,F,L1
+Castillo,Brandon,23-BSAS-7064726,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,50,pass,,,20,AUT,F,L1
+Castillo,Brandon,23-BSAS-7064726,AY2023_24,BSAS,109,Organisational Behaviour Analysis,61,pass,,,20,AUT,F,L1
+Castillo,Brandon,23-BSAS-7064726,AY2023_24,BSAS,113,Leading with Statistics,60,pass,,,20,SPR,F,L1
+Castillo,Brandon,23-BSAS-7064726,AY2023_24,IFSY,123,Database Fundamentals,41,pass,,,20,SPR,F,L1
+Castillo,Brandon,23-BSAS-7064726,AY2023_24,IFSY,124,Programming and Systems,43,pass,,,40,FYR,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2022_23,IFSY,123,Database Fundamentals,37,fail,25,fail,20,SPR,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2022_23,IFSY,125,Procedural Programming,56,pass,,,20,AUT,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2022_23,IFSY,126,Fundamentals of Comp Sci,58,pass,,,20,AUT,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2022_23,IFSY,129,Object Oriented Programming,35,fail,67,pass capped,20,SPR,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2022_23,IFSY,131,Design Patterns in Software,58,pass,,,20,SPR,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2022_23,IFSY,133,System Architecture,42,pass,,,20,AUT,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2023_24,IFSY,123,Database Fundamentals,26,fail,0,excused,20,SPR,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2023_24,IFSY,258,Software Engineering and Development,17,fail,0,fail,40,FYR,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2023_24,IFSY,259,C++ Programming,40,pass,,,20,AUT,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2023_24,IFSY,260,Information Computation,12,fail,26,fail,20,SPR,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2023_24,IFSY,262,Artificial Intelligent Systems,66,pass,,,20,SPR,F,L1
+Castro,Hannah,21-IFSY-9293959,AY2023_24,IFSY,265,Programming for Business Analytics,63,pass,,,20,AUT,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2022_23,IFSY,123,Database Fundamentals,54,pass,,,20,SPR,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2022_23,IFSY,125,Procedural Programming,50,pass,,,20,AUT,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2022_23,IFSY,126,Fundamentals of Comp Sci,46,pass,,,20,AUT,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2022_23,IFSY,129,Object Oriented Programming,44,pass,,,20,SPR,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2022_23,IFSY,132,System Security Principles,66,pass,,,20,SPR,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2022_23,IFSY,133,System Architecture,28,fail,57,pass capped,20,AUT,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2023_24,IFSY,251,Systems Admin and Support,58,pass,,,20,AUT,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2023_24,IFSY,252,Server Side Web Development,75,pass,,,20,AUT,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2023_24,IFSY,253,Introduction to Enterprise Com,70,pass,,,20,SPR,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2023_24,IFSY,254,HCI Research,65,pass,,,20,SPR,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2023_24,IFSY,262,Artificial Intelligent Systems,67,pass,,,20,SPR,F,L1
+Chavez,Ryan,22-IFSY-4653435,AY2023_24,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Clark,Brian,20-IFSY-2942214,AY2020_21,IFSY,123,Database Fundamentals,52,pass,,,20,SPR,F,L1
+Clark,Brian,20-IFSY-2942214,AY2020_21,IFSY,125,Procedural Programming,68,pass,,,20,AUT,F,L1
+Clark,Brian,20-IFSY-2942214,AY2020_21,IFSY,126,Fundamentals of Comp Sci,77,pass,,,20,AUT,F,L1
+Clark,Brian,20-IFSY-2942214,AY2020_21,IFSY,129,Object Oriented Programming,31,fail,0,absent,20,SPR,F,L1
+Clark,Brian,20-IFSY-2942214,AY2020_21,IFSY,130,Web Technologies,64,pass,,,20,SPR,F,L1
+Clark,Brian,20-IFSY-2942214,AY2020_21,IFSY,133,System Architecture,43,pass,,,20,AUT,F,L1
+Clark,Brian,20-IFSY-2942214,AY2021_22,IFSY,129,Object Oriented Programming,18,fail,62,pass capped,20,SPR,F,L1
+Clark,Brian,20-IFSY-2942214,AY2021_22,IFSY,256,Systems Security,29,fail,53,pass capped,20,SPR,F,L1
+Clark,Brian,20-IFSY-2942214,AY2021_22,IFSY,258,Software Engineering and Development,67,pass,,,40,FYR,F,L1
+Clark,Brian,20-IFSY-2942214,AY2021_22,IFSY,259,C++ Programming,22,fail,41,pass capped,20,AUT,F,L1
+Clark,Brian,20-IFSY-2942214,AY2021_22,IFSY,260,Information Computation,37,fail,40,pass capped,20,SPR,F,L1
+Clark,Brian,20-IFSY-2942214,AY2021_22,IFSY,265,Programming for Business Analytics,70,pass,,,20,AUT,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2021_22,IFSY,123,Database Fundamentals,77,pass,,,20,SPR,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2021_22,IFSY,126,Fundamentals of Comp Sci,86,pass,,,20,AUT,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2021_22,IFSY,127,Programming I,68,pass,,,20,AUT,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2021_22,IFSY,130,Web Technologies,87,pass,,,20,SPR,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2021_22,IFSY,131,Design Patterns in Software,71,pass,,,20,SPR,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2021_22,IFSY,133,System Architecture,72,pass,,,20,AUT,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2022_23,IFSY,256,Systems Security,81,pass,,,20,SPR,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2022_23,IFSY,258,Software Engineering and Development,51,pass,,,40,FYR,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2022_23,IFSY,259,C++ Programming,55,pass,,,20,AUT,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2022_23,IFSY,260,Information Computation,79,pass,,,20,SPR,F,L1
+Cole,Lauren,21-IFSY-4533433,AY2022_23,IFSY,265,Programming for Business Analytics,75,pass,,,20,AUT,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2020_21,BSAS,102,Fundamentals of Accounting Analysis,52,pass,,,20,AUT,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2020_21,BSAS,109,Organisational Behaviour Analysis,51,pass,,,20,AUT,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2020_21,BSAS,113,Leading with Statistics,41,pass,,,20,SPR,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2021_22,BSAS,205,Operations Management Data,0,absent,0,absent,20,SPR,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2021_22,BSAS,211,International Business Analysis,43,pass,,,20,AUT,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2021_22,BSAS,219,Leading with Statistics,0,absent,0,absent,20,SPR,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2022_23,BSAS,205,Operations Management Data,58,pass,,,20,SPR,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2022_23,BSAS,219,Leading with Statistics,56,pass,,,20,SPR,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2020_21,IFSY,123,Database Fundamentals,54,pass,,,20,SPR,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2020_21,IFSY,124,Programming and Systems,28,fail,42,pass capped,40,FYR,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2021_22,IFSY,254,HCI Research,42,pass,,,20,SPR,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2021_22,IFSY,257,Modern App Programming,0,fail,0,fail,20,AUT,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2021_22,IFSY,265,Programming for Business Analytics,57,pass,,,20,AUT,F,L1
+Coleman,Nicole,20-BSAS-7023772,AY2022_23,IFSY,257,Modern App Programming,0,absent,0,absent,20,AUT,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2022_23,IFSY,123,Database Fundamentals,63,pass,,,20,SPR,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2022_23,IFSY,126,Fundamentals of Comp Sci,70,pass,,,20,AUT,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2022_23,IFSY,127,Programming I,68,pass,,,20,AUT,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2022_23,IFSY,131,Design Patterns in Software,58,pass,,,20,SPR,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2022_23,IFSY,132,System Security Principles,74,pass,,,20,SPR,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2022_23,IFSY,133,System Architecture,65,pass,,,20,AUT,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2023_24,IFSY,256,Systems Security,63,pass,,,20,SPR,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2023_24,IFSY,258,Software Engineering and Development,62,pass,,,40,FYR,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2023_24,IFSY,259,C++ Programming,71,pass,,,20,AUT,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2023_24,IFSY,260,Information Computation,60,pass,,,20,SPR,F,L1
+Cook,Stephanie,22-IFSY-1823192,AY2023_24,IFSY,265,Programming for Business Analytics,59,pass,,,20,AUT,F,L1
+Cooper,Brandon,23-IFSY-3074397,AY2023_24,IFSY,123,Database Fundamentals,75,pass,,,20,SPR,F,L1
+Cooper,Brandon,23-IFSY-3074397,AY2023_24,IFSY,125,Procedural Programming,0,excused,77,pass,20,AUT,F,L1
+Cooper,Brandon,23-IFSY-3074397,AY2023_24,IFSY,126,Fundamentals of Comp Sci,69,pass,,,20,AUT,F,L1
+Cooper,Brandon,23-IFSY-3074397,AY2023_24,IFSY,129,Object Oriented Programming,75,pass,,,20,SPR,F,L1
+Cooper,Brandon,23-IFSY-3074397,AY2023_24,IFSY,132,System Security Principles,86,pass,,,20,SPR,F,L1
+Cooper,Brandon,23-IFSY-3074397,AY2023_24,IFSY,133,System Architecture,40,pass,,,20,AUT,F,L1
+Cox,Angela,23-IFSY-9234933,AY2023_24,IFSY,258,Software Engineering and Development,58,pass,,,40,FYR,F,L2
+Cox,Angela,23-IFSY-9234933,AY2023_24,IFSY,259,C++ Programming,89,pass,,,20,AUT,F,L2
+Cox,Angela,23-IFSY-9234933,AY2023_24,IFSY,260,Information Computation,87,pass,,,20,SPR,F,L2
+Cox,Angela,23-IFSY-9234933,AY2023_24,IFSY,262,Artificial Intelligent Systems,79,pass,,,20,SPR,F,L2
+Cox,Angela,23-IFSY-9234933,AY2023_24,IFSY,265,Programming for Business Analytics,61,pass,,,20,AUT,F,L2
+Crawford,Tyler,21-IFSY-0343074,AY2021_22,IFSY,123,Database Fundamentals,48,pass,,,20,SPR,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2021_22,IFSY,125,Procedural Programming,56,pass,,,20,AUT,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2021_22,IFSY,126,Fundamentals of Comp Sci,51,pass,,,20,AUT,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2021_22,IFSY,129,Object Oriented Programming,0,excused,35,fail,20,SPR,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2021_22,IFSY,130,Web Technologies,66,pass,,,20,SPR,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2021_22,IFSY,133,System Architecture,67,pass,,,20,AUT,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2022_23,IFSY,259,C++ Programming,0,excused,,,20,AUT,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2022_23,IFSY,265,Programming for Business Analytics,95,pass,,,20,AUT,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2023_24,IFSY,129,Object Oriented Programming,0,absent,0,absent,20,SPR,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2023_24,IFSY,256,Systems Security,0,excused,0,absent,20,SPR,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2023_24,IFSY,258,Software Engineering and Development,18,fail,0,absent,40,FYR,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2023_24,IFSY,259,C++ Programming,0,excused,0,absent,20,AUT,F,L1
+Crawford,Tyler,21-IFSY-0343074,AY2023_24,IFSY,260,Information Computation,0,absent,0,absent,20,SPR,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,60,pass,,,20,AUT,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2021_22,BSAS,109,Organisational Behaviour Analysis,63,pass,,,20,AUT,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2021_22,BSAS,113,Leading with Statistics,62,pass,,,20,SPR,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2022_23,BSAS,205,Operations Management Data,64,pass,,,20,SPR,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2022_23,BSAS,213,Human Resource Analytics,57,pass,,,20,AUT,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2022_23,BSAS,219,Leading with Statistics,51,pass,,,20,SPR,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2021_22,IFSY,123,Database Fundamentals,63,pass,,,20,SPR,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2021_22,IFSY,124,Programming and Systems,49,pass,,,40,FYR,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2022_23,IFSY,254,HCI Research,50,pass,,,20,SPR,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2022_23,IFSY,257,Modern App Programming,66,pass,,,20,AUT,F,L1
+Cruz,Joseph,21-BSAS-7982738,AY2022_23,IFSY,265,Programming for Business Analytics,71,pass,,,20,AUT,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2021_22,IFSY,123,Database Fundamentals,0,absent,,,20,SPR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2021_22,IFSY,125,Procedural Programming,72,pass,,,20,AUT,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2021_22,IFSY,126,Fundamentals of Comp Sci,72,pass,,,20,AUT,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2021_22,IFSY,129,Object Oriented Programming,0,excused,,,20,SPR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2021_22,IFSY,130,Web Technologies,0,excused,,,20,SPR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2021_22,IFSY,133,System Architecture,60,pass,,,20,AUT,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2022_23,IFSY,123,Database Fundamentals,64,pass capped,,,20,SPR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2022_23,IFSY,129,Object Oriented Programming,82,pass,,,20,SPR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2022_23,IFSY,132,System Security Principles,49,pass,,,20,SPR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2023_24,IFSY,256,Systems Security,0,absent,0,absent,20,SPR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2023_24,IFSY,258,Software Engineering and Development,21,fail,0,absent,40,FYR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2023_24,IFSY,259,C++ Programming,24,fail,0,absent,20,AUT,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2023_24,IFSY,260,Information Computation,0,absent,0,absent,20,SPR,F,L1
+Cunningham,Joseph,21-IFSY-8283898,AY2023_24,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2021_22,IFSY,125,Procedural Programming,96,pass,,,20,AUT,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2021_22,IFSY,129,Object Oriented Programming,44,pass,,,20,SPR,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2022_23,IFSY,123,Database Fundamentals,37,fail,44,pass capped,20,SPR,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2022_23,IFSY,126,Fundamentals of Comp Sci,57,pass,,,20,AUT,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2022_23,IFSY,130,Web Technologies,11,fail,47,pass capped,20,SPR,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2022_23,IFSY,133,System Architecture,47,pass,,,20,AUT,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2023_24,IFSY,258,Software Engineering and Development,73,pass,,,40,FYR,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2023_24,IFSY,259,C++ Programming,73,pass,,,20,AUT,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2023_24,IFSY,260,Information Computation,55,pass,,,20,SPR,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2023_24,IFSY,265,Programming for Business Analytics,47,pass,,,20,AUT,F,L1
+Daniels,Joseph,21-IFSY-9253945,AY2023_24,IFSY,266,Networks and Protocols,37,fail,73,pass capped,20,SPR,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2021_22,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2021_22,IFSY,125,Procedural Programming,58,pass,,,20,AUT,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2021_22,IFSY,126,Fundamentals of Comp Sci,75,pass,,,20,AUT,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2021_22,IFSY,129,Object Oriented Programming,36,fail,60,pass capped,20,SPR,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2021_22,IFSY,131,Design Patterns in Software,47,pass,,,20,SPR,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2021_22,IFSY,133,System Architecture,53,pass,,,20,AUT,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2022_23,IFSY,256,Systems Security,44,pass,,,20,SPR,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2022_23,IFSY,258,Software Engineering and Development,63,pass,,,40,FYR,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2022_23,IFSY,259,C++ Programming,26,fail,41,pass capped,20,AUT,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2022_23,IFSY,260,Information Computation,47,pass,,,20,SPR,F,L1
+Davis,Jessica,21-IFSY-3413311,AY2022_23,IFSY,265,Programming for Business Analytics,67,pass,,,20,AUT,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2021_22,IFSY,123,Database Fundamentals,61,pass,,,20,SPR,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2021_22,IFSY,125,Procedural Programming,70,pass,,,20,AUT,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2021_22,IFSY,126,Fundamentals of Comp Sci,64,pass,,,20,AUT,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2021_22,IFSY,129,Object Oriented Programming,42,pass,,,20,SPR,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2021_22,IFSY,130,Web Technologies,42,pass,,,20,SPR,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2023_24,IFSY,256,Systems Security,35,fail,42,pass capped,20,SPR,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2023_24,IFSY,258,Software Engineering and Development,54,pass,,,40,FYR,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2023_24,IFSY,259,C++ Programming,31,fail,27,fail,20,AUT,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2023_24,IFSY,260,Information Computation,30,fail,0,excused,20,SPR,F,L1
+Dixon,Nicole,21-IFSY-3293369,AY2023_24,IFSY,265,Programming for Business Analytics,54,pass,,,20,AUT,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2022_23,IFSY,123,Database Fundamentals,75,pass,,,20,SPR,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2022_23,IFSY,126,Fundamentals of Comp Sci,75,pass,,,20,AUT,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2022_23,IFSY,127,Programming I,83,pass,,,20,AUT,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2022_23,IFSY,131,Design Patterns in Software,79,pass,,,20,SPR,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2022_23,IFSY,132,System Security Principles,74,pass,,,20,SPR,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2022_23,IFSY,133,System Architecture,85,pass,,,20,AUT,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2023_24,IFSY,258,Software Engineering and Development,62,pass,,,40,FYR,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2023_24,IFSY,259,C++ Programming,96,pass,,,20,AUT,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2023_24,IFSY,260,Information Computation,78,pass,,,20,SPR,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2023_24,IFSY,262,Artificial Intelligent Systems,79,pass,,,20,SPR,F,L1
+Doyle,Brandon,22-IFSY-0603070,AY2023_24,IFSY,265,Programming for Business Analytics,78,pass,,,20,AUT,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2022_23,IFSY,123,Database Fundamentals,0,excused,62,pass,20,SPR,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2022_23,IFSY,126,Fundamentals of Comp Sci,40,pass,,,20,AUT,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2022_23,IFSY,127,Programming I,31,fail,83,pass capped,20,AUT,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2022_23,IFSY,130,Web Technologies,60,pass,,,20,SPR,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2022_23,IFSY,132,System Security Principles,57,pass,,,20,SPR,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2022_23,IFSY,133,System Architecture,53,pass,,,20,AUT,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2023_24,IFSY,258,Software Engineering and Development,55,pass,,,40,FYR,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2023_24,IFSY,259,C++ Programming,62,pass,,,20,AUT,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2023_24,IFSY,260,Information Computation,66,pass,,,20,SPR,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2023_24,IFSY,262,Artificial Intelligent Systems,81,pass,,,20,SPR,F,L1
+Dunn,Andrew,22-IFSY-4673497,AY2023_24,IFSY,265,Programming for Business Analytics,50,pass,,,20,AUT,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY20_21,SOUN,130,Audio Mixing Approaches,44,pass,,,10,SPR,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY20_21,SOUN,101,Creative Music,59,pass,,,20,SPR,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY21_22,SOUN,112,Composition II,0,absent,0,absent,20,SPR,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY20_21,SOUN,112,Composition II,30,fail,0,absent,20,SPR,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY21_22,SOUN,233,Experimental Sounds,52,pass,,,20,AUT,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY21_22,SOUN,213,Systems and Interactivity,42,pass,,,20,AUT,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY20_21,SOUN,105,Composition I,60,pass,,,20,AUT,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY20_21,SOUN,102,Music Fundamentals,62,pass,,,20,FYR,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY20_21,SOUN,136,Synthesis of Sound,68,pass,,,10,SPR,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY21_22,SOUN,248,Production in Live Venues,35,fail,0,absent,20,AUT,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY21_22,SOUN,252, Music Psychology,28,fail,0,absent,20,SPR,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY21_22,SOUN,255,Creative Songwriting,0,absent,0,absent,20,FYR,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY20_21,SOUN,138,Sound Production I,55,pass,,,20,AUT,F,L1
+Edwards,Ryan,20-BSAS-5932523,AY21_22,SOUN,238,Audio Production I,23,fail,0,absent,20,SPR,F,L1
+Elliott,Victoria,22-IFSY-8923852,AY2023_24,IFSY,123,Database Fundamentals,54,pass,,,20,SPR,F,L1
+Elliott,Victoria,22-IFSY-8923852,AY2023_24,IFSY,125,Procedural Programming,52,pass,,,20,AUT,F,L1
+Elliott,Victoria,22-IFSY-8923852,AY2023_24,IFSY,126,Fundamentals of Comp Sci,67,pass,,,20,AUT,F,L1
+Elliott,Victoria,22-IFSY-8923852,AY2023_24,IFSY,129,Object Oriented Programming,30,fail,43,pass capped,20,SPR,F,L1
+Elliott,Victoria,22-IFSY-8923852,AY2023_24,IFSY,132,System Security Principles,64,pass,,,20,SPR,F,L1
+Elliott,Victoria,22-IFSY-8923852,AY2023_24,IFSY,133,System Architecture,53,pass,,,20,AUT,F,L1
+Ellis,Nicole,22-IFSY-3723322,AY2022_23,IFSY,123,Database Fundamentals,31,fail,0,absent,20,SPR,F,L1
+Ellis,Nicole,22-IFSY-3723322,AY2022_23,IFSY,125,Procedural Programming,55,pass,,,20,AUT,F,L1
+Ellis,Nicole,22-IFSY-3723322,AY2022_23,IFSY,126,Fundamentals of Comp Sci,77,pass,,,20,AUT,F,L1
+Ellis,Nicole,22-IFSY-3723322,AY2022_23,IFSY,129,Object Oriented Programming,51,pass,,,20,SPR,F,L1
+Ellis,Nicole,22-IFSY-3723322,AY2022_23,IFSY,130,Web Technologies,26,fail,0,absent,20,SPR,F,L1
+Ellis,Nicole,22-IFSY-3723322,AY2022_23,IFSY,133,System Architecture,76,pass,,,20,AUT,F,L1
+Ellis,Nicole,22-IFSY-3723322,AY2023_24,IFSY,123,Database Fundamentals,0,absent,0,absent,20,SPR,F,L1
+Ellis,Nicole,22-IFSY-3723322,AY2023_24,IFSY,130,Web Technologies,0,fail,0,fail,20,SPR,F,L1
+Evans,Tyler,21-IFSY-4253425,AY2023_24,IFSY,123,Database Fundamentals,0,excused,56,pass,20,SPR,F,L1
+Evans,Tyler,21-IFSY-4253425,AY2023_24,IFSY,125,Procedural Programming,47,pass,,,20,AUT,F,L1
+Evans,Tyler,21-IFSY-4253425,AY2023_24,IFSY,126,Fundamentals of Comp Sci,73,pass,,,20,AUT,F,L1
+Evans,Tyler,21-IFSY-4253425,AY2023_24,IFSY,129,Object Oriented Programming,0,excused,36,fail,20,SPR,F,L1
+Evans,Tyler,21-IFSY-4253425,AY2023_24,IFSY,132,System Security Principles,65,pass,,,20,SPR,F,L1
+Evans,Tyler,21-IFSY-4253425,AY2023_24,IFSY,133,System Architecture,50,pass,,,20,AUT,F,L1
+Ferguson,Joseph,23-BSAS-0983068,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,46,pass,,,20,AUT,F,L1
+Ferguson,Joseph,23-BSAS-0983068,AY2023_24,BSAS,109,Organisational Behaviour Analysis,54,pass,,,20,AUT,F,L1
+Ferguson,Joseph,23-BSAS-0983068,AY2023_24,BSAS,112,Business Analytics,60,pass,,,20,SPR,F,L1
+Ferguson,Joseph,23-BSAS-0983068,AY2023_24,IFSY,123,Database Fundamentals,43,pass,,,20,SPR,F,L1
+Ferguson,Joseph,23-BSAS-0983068,AY2023_24,IFSY,124,Programming and Systems,70,pass,,,40,FYR,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,42,pass,,,20,AUT,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2022_23,BSAS,109,Organisational Behaviour Analysis,62,pass,,,20,AUT,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2022_23,BSAS,113,Leading with Statistics,55,pass,,,20,SPR,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2023_24,BSAS,211,International Business Analysis,52,pass,,,20,AUT,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2023_24,BSAS,219,Leading with Statistics,58,pass,,,20,SPR,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2023_24,BSAS,227,Contemporary Operations,44,pass,,,20,SPR,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2022_23,IFSY,123,Database Fundamentals,33,fail,29,fail,20,SPR,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2022_23,IFSY,124,Programming and Systems,45,pass,,,40,FYR,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2023_24,IFSY,123,Database Fundamentals,36,fail,47,pass capped,20,SPR,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2023_24,IFSY,254,HCI Research,31,fail,0,excused,20,SPR,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2023_24,IFSY,257,Modern App Programming,50,pass,,,20,AUT,F,L1
+Fernandez,Andrew,22-BSAS-8733863,AY2023_24,IFSY,265,Programming for Business Analytics,54,pass,,,20,AUT,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2021_22,IFSY,123,Database Fundamentals,57,pass,,,20,SPR,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2021_22,IFSY,125,Procedural Programming,54,pass,,,20,AUT,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2021_22,IFSY,126,Fundamentals of Comp Sci,46,pass,,,20,AUT,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2021_22,IFSY,129,Object Oriented Programming,33,fail,0,excused,20,SPR,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2021_22,IFSY,130,Web Technologies,22,fail,0,excused,20,SPR,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2021_22,IFSY,133,System Architecture,35,fail,0,excused,20,AUT,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2022_23,IFSY,129,Object Oriented Programming,29,fail,40,pass capped,20,SPR,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2022_23,IFSY,130,Web Technologies,56,pass capped,,,20,SPR,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2022_23,IFSY,133,System Architecture,53,pass capped,,,20,AUT,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2023_24,IFSY,256,Systems Security,19,fail,0,absent,20,SPR,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2023_24,IFSY,258,Software Engineering and Development,56,pass,,,40,FYR,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2023_24,IFSY,259,C++ Programming,0,fail,0,absent,20,AUT,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2023_24,IFSY,260,Information Computation,0,absent,0,absent,20,SPR,F,L1
+Fisher,Brandon,21-IFSY-5333573,AY2023_24,IFSY,265,Programming for Business Analytics,47,pass,,,20,AUT,F,L1
+Fleming,Stephanie,23-BSAS-5044524,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,52,pass,,,20,AUT,F,L1
+Fleming,Stephanie,23-BSAS-5044524,AY2023_24,BSAS,109,Organisational Behaviour Analysis,57,pass,,,20,AUT,F,L1
+Fleming,Stephanie,23-BSAS-5044524,AY2023_24,BSAS,112,Business Analytics,62,pass,,,20,SPR,F,L1
+Fleming,Stephanie,23-BSAS-5044524,AY2023_24,IFSY,123,Database Fundamentals,51,pass,,,20,SPR,F,L1
+Fleming,Stephanie,23-BSAS-5044524,AY2023_24,IFSY,124,Programming and Systems,80,pass,,,40,FYR,F,L1
+Ford,Megan,21-IFSY-9233923,AY2021_22,IFSY,123,Database Fundamentals,83,pass,,,20,SPR,F,L1
+Ford,Megan,21-IFSY-9233923,AY2021_22,IFSY,125,Procedural Programming,92,pass,,,20,AUT,F,L1
+Ford,Megan,21-IFSY-9233923,AY2021_22,IFSY,126,Fundamentals of Comp Sci,90,pass,,,20,AUT,F,L1
+Ford,Megan,21-IFSY-9233923,AY2021_22,IFSY,129,Object Oriented Programming,92,pass,,,20,SPR,F,L1
+Ford,Megan,21-IFSY-9233923,AY2021_22,IFSY,130,Web Technologies,77,pass,,,20,SPR,F,L1
+Ford,Megan,21-IFSY-9233923,AY2021_22,IFSY,133,System Architecture,82,pass,,,20,AUT,F,L1
+Ford,Megan,21-IFSY-9233923,AY2022_23,IFSY,258,Software Engineering and Development,76,pass,,,40,FYR,F,L1
+Ford,Megan,21-IFSY-9233923,AY2022_23,IFSY,259,C++ Programming,87,pass,,,20,AUT,F,L1
+Ford,Megan,21-IFSY-9233923,AY2022_23,IFSY,260,Information Computation,83,pass,,,20,SPR,F,L1
+Ford,Megan,21-IFSY-9233923,AY2022_23,IFSY,262,Artificial Intelligent Systems,86,pass,,,20,SPR,F,L1
+Ford,Megan,21-IFSY-9233923,AY2022_23,IFSY,265,Programming for Business Analytics,64,pass,,,20,AUT,F,L1
+Foster,Daniel,20-IFSY-9972927,AY2020_21,IFSY,123,Database Fundamentals,75,pass,,,20,SPR,F,L1
+Foster,Daniel,20-IFSY-9972927,AY2020_21,IFSY,125,Procedural Programming,60,pass,,,20,AUT,F,L1
+Foster,Daniel,20-IFSY-9972927,AY2020_21,IFSY,126,Fundamentals of Comp Sci,64,pass,,,20,AUT,F,L1
+Foster,Daniel,20-IFSY-9972927,AY2020_21,IFSY,129,Object Oriented Programming,34,fail,0,absent,20,SPR,F,L1
+Foster,Daniel,20-IFSY-9972927,AY2020_21,IFSY,130,Web Technologies,35,fail,0,absent,20,SPR,F,L1
+Foster,Daniel,20-IFSY-9972927,AY2020_21,IFSY,133,System Architecture,47,pass,,,20,AUT,F,L1
+Fox,Angela,21-IFSY-6912671,AY2021_22,IFSY,123,Database Fundamentals,70,pass,,,20,SPR,F,L1
+Fox,Angela,21-IFSY-6912671,AY2021_22,IFSY,125,Procedural Programming,68,pass,,,20,AUT,F,L1
+Fox,Angela,21-IFSY-6912671,AY2021_22,IFSY,126,Fundamentals of Comp Sci,70,pass,,,20,AUT,F,L1
+Fox,Angela,21-IFSY-6912671,AY2021_22,IFSY,129,Object Oriented Programming,74,pass,,,20,SPR,F,L1
+Fox,Angela,21-IFSY-6912671,AY2021_22,IFSY,130,Web Technologies,84,pass,,,20,SPR,F,L1
+Fox,Angela,21-IFSY-6912671,AY2021_22,IFSY,133,System Architecture,73,pass,,,20,AUT,F,L1
+Fox,Angela,21-IFSY-6912671,AY2022_23,IFSY,256,Systems Security,62,pass,,,20,SPR,F,L1
+Fox,Angela,21-IFSY-6912671,AY2022_23,IFSY,258,Software Engineering and Development,58,pass,,,40,FYR,F,L1
+Fox,Angela,21-IFSY-6912671,AY2022_23,IFSY,259,C++ Programming,83,pass,,,20,AUT,F,L1
+Fox,Angela,21-IFSY-6912671,AY2022_23,IFSY,260,Information Computation,75,pass,,,20,SPR,F,L1
+Fox,Angela,21-IFSY-6912671,AY2022_23,IFSY,265,Programming for Business Analytics,80,pass,,,20,AUT,F,L1
+Freeman,Amanda,23-BSAS-9024922,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,30,fail,35,fail,20,AUT,F,L1
+Freeman,Amanda,23-BSAS-9024922,AY2023_24,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Freeman,Amanda,23-BSAS-9024922,AY2023_24,BSAS,113,Leading with Statistics,55,pass,,,20,SPR,F,L1
+Freeman,Amanda,23-BSAS-9024922,AY2023_24,IFSY,123,Database Fundamentals,42,pass,,,20,SPR,F,L1
+Freeman,Amanda,23-BSAS-9024922,AY2023_24,IFSY,124,Programming and Systems,42,pass,,,40,FYR,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2022_23,IFSY,123,Database Fundamentals,71,pass,,,20,SPR,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2022_23,IFSY,126,Fundamentals of Comp Sci,75,pass,,,20,AUT,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2022_23,IFSY,127,Programming I,77,pass,,,20,AUT,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2022_23,IFSY,131,Design Patterns in Software,57,pass,,,20,SPR,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2022_23,IFSY,132,System Security Principles,76,pass,,,20,SPR,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2022_23,IFSY,133,System Architecture,76,pass,,,20,AUT,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2023_24,IFSY,256,Systems Security,64,pass,,,20,SPR,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2023_24,IFSY,258,Software Engineering and Development,54,pass,,,40,FYR,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2023_24,IFSY,259,C++ Programming,84,pass,,,20,AUT,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2023_24,IFSY,260,Information Computation,74,pass,,,20,SPR,F,L1
+Garcia,Kevin,22-IFSY-2713211,AY2023_24,IFSY,265,Programming for Business Analytics,67,pass,,,20,AUT,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2020_21,IFSY,123,Database Fundamentals,33,fail,75,pass capped,20,SPR,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2020_21,IFSY,125,Procedural Programming,57,pass,,,20,AUT,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2020_21,IFSY,126,Fundamentals of Comp Sci,68,pass,,,20,AUT,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2020_21,IFSY,129,Object Oriented Programming,40,pass,,,20,SPR,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2020_21,IFSY,131,Design Patterns in Software,61,pass,,,20,SPR,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2020_21,IFSY,133,System Architecture,57,pass,,,20,AUT,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2021_22,IFSY,256,Systems Security,50,pass,,,20,SPR,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2021_22,IFSY,258,Software Engineering and Development,12,fail,0,excused,40,FYR,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2021_22,IFSY,259,C++ Programming,20,fail,0,excused,20,AUT,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2021_22,IFSY,260,Information Computation,38,fail,0,excused,20,SPR,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2021_22,IFSY,265,Programming for Business Analytics,66,pass,,,20,AUT,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2022_23,IFSY,258,Software Engineering and Development,50,pass capped,,,40,FYR,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2022_23,IFSY,259,C++ Programming,42,pass capped,,,20,AUT,F,L1
+Gardner,Justin,20-IFSY-8962856,AY2022_23,IFSY,260,Information Computation,50,pass capped,,,20,SPR,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2021_22,IFSY,123,Database Fundamentals,68,pass,,,20,SPR,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2021_22,IFSY,125,Procedural Programming,70,pass,,,20,AUT,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2021_22,IFSY,126,Fundamentals of Comp Sci,53,pass,,,20,AUT,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2021_22,IFSY,129,Object Oriented Programming,45,pass,,,20,SPR,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2021_22,IFSY,131,Design Patterns in Software,61,pass,,,20,SPR,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2021_22,IFSY,133,System Architecture,80,pass capped,,,20,AUT,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2022_23,IFSY,258,Software Engineering and Development,57,pass,,,40,FYR,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2022_23,IFSY,259,C++ Programming,0,excused,47,pass,20,AUT,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2022_23,IFSY,260,Information Computation,57,pass,,,20,SPR,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2022_23,IFSY,262,Artificial Intelligent Systems,43,pass,,,20,SPR,F,L1
+Gibson,Lauren,21-IFSY-0373067,AY2022_23,IFSY,265,Programming for Business Analytics,66,pass,,,20,AUT,F,L1
+Gomez,Nicole,20-IFSY-3962366,AY2020_21,IFSY,125,Procedural Programming,40,pass,,,20,AUT,F,L1
+Gomez,Nicole,20-IFSY-3962366,AY2021_22,IFSY,126,Fundamentals of Comp Sci,52,pass,,,20,AUT,F,L1
+Gomez,Nicole,20-IFSY-3962366,AY2021_22,IFSY,133,System Architecture,65,pass,,,20,AUT,F,L1
+Gomez,Nicole,20-IFSY-3962366,AY2022_23,IFSY,123,Database Fundamentals,42,pass,,,20,SPR,F,L1
+Gomez,Nicole,20-IFSY-3962366,AY2022_23,IFSY,129,Object Oriented Programming,13,fail,0,absent,20,SPR,F,L1
+Gomez,Nicole,20-IFSY-3962366,AY2022_23,IFSY,130,Web Technologies,43,pass,,,20,SPR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,47,pass,,,20,AUT,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2022_23,BSAS,109,Organisational Behaviour Analysis,51,pass,,,20,AUT,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2022_23,BSAS,112,Business Analytics,53,pass,,,20,SPR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2023_24,BSAS,211,International Business Analysis,55,pass,,,20,AUT,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2023_24,BSAS,219,Leading with Statistics,55,pass,,,20,SPR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2023_24,BSAS,227,Contemporary Operations,62,pass,,,20,SPR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY21_22,LEGA,127,Employability and Law,0,fail,,,0,FYR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY21_22,LEGA,128,Legal Methods,0,absent,17,fail,20,AUT,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY21_22,LEGA,129,Constitutional Studies,39,fail,32,fail,40,FYR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY21_22,LEGA,130,Fundamentals to Criminal Law,57,pass,,,20,FYR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY21_22,LEGA,131,Law in Business,25,fail,53,pass capped,20,FYR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY21_22,LEGA,132,Legal Studies,23,fail,0,excused,20,FYR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2022_23,IFSY,123,Database Fundamentals,29,fail,31,fail,20,SPR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2022_23,IFSY,124,Programming and Systems,25,fail,40,pass capped,40,FYR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2023_24,IFSY,123,Database Fundamentals,52,pass capped,,,20,SPR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2023_24,IFSY,254,HCI Research,58,pass,,,20,SPR,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2023_24,IFSY,257,Modern App Programming,27,fail,,,20,AUT,F,L1
+Gonzales,Megan,21-BSAS-3263346,AY2023_24,IFSY,265,Programming for Business Analytics,62,pass,,,20,AUT,F,L1
+Gonzalez,David,20-IFSY-0023062,AY20_21,PMEC,121,Reasoning for Maths,0,fail,,,10,AUT,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2020_21,IFSY,125,Procedural Programming,46,pass,,,20,AUT,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2021_22,IFSY,123,Database Fundamentals,68,pass,,,20,SPR,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2021_22,IFSY,126,Fundamentals of Comp Sci,72,pass,,,20,AUT,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2021_22,IFSY,129,Object Oriented Programming,52,pass,,,20,SPR,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2021_22,IFSY,130,Web Technologies,60,pass,,,20,SPR,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2021_22,IFSY,133,System Architecture,54,pass,,,20,AUT,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2022_23,IFSY,256,Systems Security,55,pass,,,20,SPR,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2022_23,IFSY,258,Software Engineering and Development,36,fail,44,pass capped,40,FYR,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2022_23,IFSY,259,C++ Programming,15,fail,0,absent,20,AUT,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2022_23,IFSY,260,Information Computation,52,pass,,,20,SPR,F,L1
+Gonzalez,David,20-IFSY-0023062,AY2022_23,IFSY,265,Programming for Business Analytics,75,pass,,,20,AUT,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,55,pass,,,20,AUT,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2021_22,BSAS,109,Organisational Behaviour Analysis,57,pass,,,20,AUT,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2021_22,BSAS,113,Leading with Statistics,0,excused,,,20,SPR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2022_23,BSAS,113,Leading with Statistics,58,pass,,,20,SPR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2023_24,BSAS,211,International Business Analysis,49,pass,,,20,AUT,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2023_24,BSAS,219,Leading with Statistics,54,pass,,,20,SPR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2023_24,BSAS,227,Contemporary Operations,56,pass,,,20,SPR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2021_22,IFSY,123,Database Fundamentals,0,excused,,,20,SPR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2021_22,IFSY,124,Programming and Systems,0,excused,,,40,FYR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2022_23,IFSY,123,Database Fundamentals,44,pass,,,20,SPR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2022_23,IFSY,124,Programming and Systems,58,pass,,,40,FYR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2023_24,IFSY,254,HCI Research,44,pass,,,20,SPR,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2023_24,IFSY,257,Modern App Programming,34,fail,,,20,AUT,F,L1
+Gordon,Justin,21-BSAS-3393349,AY2023_24,IFSY,265,Programming for Business Analytics,60,pass,,,20,AUT,F,L1
+Graham,Stephanie,23-BSAS-0024092,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,61,pass,,,20,AUT,F,L1
+Graham,Stephanie,23-BSAS-0024092,AY2023_24,BSAS,109,Organisational Behaviour Analysis,60,pass,,,20,AUT,F,L1
+Graham,Stephanie,23-BSAS-0024092,AY2023_24,BSAS,113,Leading with Statistics,63,pass,,,20,SPR,F,L1
+Graham,Stephanie,23-BSAS-0024092,AY2023_24,IFSY,123,Database Fundamentals,70,pass,,,20,SPR,F,L1
+Graham,Stephanie,23-BSAS-0024092,AY2023_24,IFSY,124,Programming and Systems,51,pass,,,40,FYR,F,L1
+Grant,Samuel,22-IFSY-2873297,AY2023_24,IFSY,258,Software Engineering and Development,37,fail,67,pass capped,40,FYR,F,L2
+Grant,Samuel,22-IFSY-2873297,AY2023_24,IFSY,259,C++ Programming,19,fail,40,pass capped,20,AUT,F,L2
+Grant,Samuel,22-IFSY-2873297,AY2023_24,IFSY,260,Information Computation,55,pass,,,20,SPR,F,L2
+Grant,Samuel,22-IFSY-2873297,AY2023_24,IFSY,262,Artificial Intelligent Systems,64,pass,,,20,SPR,F,L2
+Grant,Samuel,22-IFSY-2873297,AY2023_24,IFSY,265,Programming for Business Analytics,60,pass,,,20,AUT,F,L2
+Green,Joshua,21-BSAS-6323602,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,5,fail,0,absent,20,AUT,F,L1
+Green,Joshua,21-BSAS-6323602,AY2022_23,BSAS,109,Organisational Behaviour Analysis,63,pass,,,20,AUT,F,L1
+Green,Joshua,21-BSAS-6323602,AY2022_23,BSAS,113,Leading with Statistics,25,fail,51,pass capped,20,SPR,F,L1
+Green,Joshua,21-BSAS-6323602,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,45,pass capped,,,20,AUT,F,L1
+Green,Joshua,21-BSAS-6323602,AY2021_22,IFSY,123,Database Fundamentals,57,pass,,,20,SPR,F,L1
+Green,Joshua,21-BSAS-6323602,AY2021_22,IFSY,126,Fundamentals of Comp Sci,60,pass,,,20,AUT,F,L1
+Green,Joshua,21-BSAS-6323602,AY2021_22,IFSY,127,Programming I,44,pass,,,20,AUT,F,L1
+Green,Joshua,21-BSAS-6323602,AY2021_22,IFSY,130,Web Technologies,10,fail,0,absent,20,SPR,F,L1
+Green,Joshua,21-BSAS-6323602,AY2021_22,IFSY,131,Design Patterns in Software,31,fail,36,fail,20,SPR,F,L1
+Green,Joshua,21-BSAS-6323602,AY2021_22,IFSY,133,System Architecture,42,pass capped,,,20,AUT,F,L1
+Green,Joshua,21-BSAS-6323602,AY2022_23,IFSY,124,Programming and Systems,25,fail,25,fail,40,FYR,F,L1
+Green,Joshua,21-BSAS-6323602,AY2023_24,IFSY,124,Programming and Systems,50,pass,,,40,FYR,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2021_22,IFSY,123,Database Fundamentals,0,excused,69,pass,20,SPR,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2021_22,IFSY,125,Procedural Programming,82,pass,,,20,AUT,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2021_22,IFSY,126,Fundamentals of Comp Sci,71,pass,,,20,AUT,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2021_22,IFSY,129,Object Oriented Programming,79,pass,,,20,SPR,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2021_22,IFSY,131,Design Patterns in Software,0,excused,79,pass,20,SPR,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2021_22,IFSY,133,System Architecture,87,pass,,,20,AUT,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2022_23,IFSY,256,Systems Security,81,pass,,,20,SPR,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2022_23,IFSY,258,Software Engineering and Development,70,pass,,,40,FYR,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2022_23,IFSY,259,C++ Programming,75,pass,,,20,AUT,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2022_23,IFSY,260,Information Computation,75,pass,,,20,SPR,F,L1
+Griffin,Tyler,21-IFSY-0273087,AY2022_23,IFSY,265,Programming for Business Analytics,82,pass,,,20,AUT,F,L1
+Gutierrez,Megan,23-IFSY-9044924,AY2023_24,IFSY,123,Database Fundamentals,56,pass,,,20,SPR,F,L1
+Gutierrez,Megan,23-IFSY-9044924,AY2023_24,IFSY,126,Fundamentals of Comp Sci,38,fail,0,absent,20,AUT,F,L1
+Gutierrez,Megan,23-IFSY-9044924,AY2023_24,IFSY,127,Programming I,51,pass,,,20,AUT,F,L1
+Gutierrez,Megan,23-IFSY-9044924,AY2023_24,IFSY,130,Web Technologies,55,pass,,,20,SPR,F,L1
+Gutierrez,Megan,23-IFSY-9044924,AY2023_24,IFSY,132,System Security Principles,0,absent,0,absent,20,SPR,F,L1
+Gutierrez,Megan,23-IFSY-9044924,AY2023_24,IFSY,133,System Architecture,43,pass,,,20,AUT,F,L1
+Hall,Ashley,23-BSAS-4024402,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,42,pass,,,20,AUT,F,L1
+Hall,Ashley,23-BSAS-4024402,AY2023_24,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Hall,Ashley,23-BSAS-4024402,AY2023_24,BSAS,112,Business Analytics,64,pass,,,20,SPR,F,L1
+Hall,Ashley,23-BSAS-4024402,AY2023_24,IFSY,123,Database Fundamentals,34,fail,42,pass capped,20,SPR,F,L1
+Hall,Ashley,23-BSAS-4024402,AY2023_24,IFSY,124,Programming and Systems,60,pass,,,40,FYR,F,L1
+Hamilton,Elizabeth,23-IFSY-3024392,AY2023_24,IFSY,123,Database Fundamentals,70,pass,,,20,SPR,F,L1
+Hamilton,Elizabeth,23-IFSY-3024392,AY2023_24,IFSY,125,Procedural Programming,85,pass,,,20,AUT,F,L1
+Hamilton,Elizabeth,23-IFSY-3024392,AY2023_24,IFSY,126,Fundamentals of Comp Sci,69,pass,,,20,AUT,F,L1
+Hamilton,Elizabeth,23-IFSY-3024392,AY2023_24,IFSY,129,Object Oriented Programming,74,pass,,,20,SPR,F,L1
+Hamilton,Elizabeth,23-IFSY-3024392,AY2023_24,IFSY,132,System Security Principles,82,pass,,,20,SPR,F,L1
+Hamilton,Elizabeth,23-IFSY-3024392,AY2023_24,IFSY,133,System Architecture,83,pass,,,20,AUT,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2019_20,IFSY,123,Database Fundamentals,86,pass,,,20,SPR,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2019_20,IFSY,126,Fundamentals of Comp Sci,80,pass,,,20,AUT,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2019_20,IFSY,127,Programming I,67,pass,,,20,AUT,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2019_20,IFSY,128,Advanced Computer Science,0,excused,0,excused,20,SPR,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2019_20,IFSY,131,Design Patterns in Software,65,pass,,,20,SPR,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2019_20,IFSY,133,System Architecture,71,pass,,,20,AUT,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2020_21,IFSY,128,Advanced Computer Science,50,pass,,,20,SPR,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2020_21,IFSY,211,Computing Practice,53,pass,,,10,AUT,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2020_21,IFSY,258,Software Engineering and Development,73,pass,,,40,FYR,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2020_21,IFSY,259,C++ Programming,75,pass,,,20,AUT,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2020_21,IFSY,260,Information Computation,57,pass,,,20,SPR,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2020_21,IFSY,262,Artificial Intelligent Systems,58,pass,,,20,SPR,F,L1
+Hansen,Nicole,19-IFSY-9592949,AY2020_21,IFSY,264,Transferrable Skills for IT,82,pass,,,10,AUT,F,L1
+Harris,Mike,20-IFSY-0163016,AY2020_21,IFSY,123,Database Fundamentals,85,pass,,,20,SPR,F,L1
+Harris,Mike,20-IFSY-0163016,AY2020_21,IFSY,125,Procedural Programming,88,pass,,,20,AUT,F,L1
+Harris,Mike,20-IFSY-0163016,AY2020_21,IFSY,126,Fundamentals of Comp Sci,93,pass,,,20,AUT,F,L1
+Harris,Mike,20-IFSY-0163016,AY2020_21,IFSY,129,Object Oriented Programming,90,pass,,,20,SPR,F,L1
+Harris,Mike,20-IFSY-0163016,AY2020_21,IFSY,131,Design Patterns in Software,72,pass,,,20,SPR,F,L1
+Harris,Mike,20-IFSY-0163016,AY2020_21,IFSY,133,System Architecture,75,pass,,,20,AUT,F,L1
+Harris,Mike,20-IFSY-0163016,AY2021_22,IFSY,258,Software Engineering and Development,67,pass,,,40,FYR,F,L1
+Harris,Mike,20-IFSY-0163016,AY2021_22,IFSY,259,C++ Programming,95,pass,,,20,AUT,F,L1
+Harris,Mike,20-IFSY-0163016,AY2021_22,IFSY,260,Information Computation,0,excused,0,excused,20,SPR,F,L1
+Harris,Mike,20-IFSY-0163016,AY2021_22,IFSY,262,Artificial Intelligent Systems,0,excused,0,excused,20,SPR,F,L1
+Harris,Mike,20-IFSY-0163016,AY2021_22,IFSY,265,Programming for Business Analytics,87,pass,,,20,AUT,F,L1
+Harris,Mike,20-IFSY-0163016,AY2022_23,IFSY,234,Professional Experience,0,pass,,,120,FYR,F,L1
+Harris,Mike,20-IFSY-0163016,AY2022_23,IFSY,260,Information Computation,0,excused,72,pass,20,SPR,F,L1
+Harris,Mike,20-IFSY-0163016,AY2022_23,IFSY,262,Artificial Intelligent Systems,0,excused,80,pass,20,SPR,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2022_23,IFSY,123,Database Fundamentals,50,pass,,,20,SPR,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2022_23,IFSY,125,Procedural Programming,50,pass,,,20,AUT,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2022_23,IFSY,126,Fundamentals of Comp Sci,49,pass,,,20,AUT,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2022_23,IFSY,129,Object Oriented Programming,38,fail,29,fail,20,SPR,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2022_23,IFSY,130,Web Technologies,40,pass,,,20,SPR,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2022_23,IFSY,133,System Architecture,52,pass,,,20,AUT,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2023_24,IFSY,129,Object Oriented Programming,0,absent,17,fail,20,SPR,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2023_24,IFSY,258,Software Engineering and Development,63,pass,,,40,FYR,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2023_24,IFSY,259,C++ Programming,9,fail,2,fail,20,AUT,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2023_24,IFSY,260,Information Computation,20,fail,19,fail,20,SPR,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2023_24,IFSY,265,Programming for Business Analytics,77,pass,,,20,AUT,F,L1
+Harrison,Tyler,22-IFSY-1683148,AY2023_24,IFSY,266,Networks and Protocols,36,fail,0,absent,20,SPR,F,L1
+Hart,Angela,21-IFSY-8273887,AY2021_22,IFSY,123,Database Fundamentals,80,pass,,,20,SPR,F,L1
+Hart,Angela,21-IFSY-8273887,AY2021_22,IFSY,126,Fundamentals of Comp Sci,78,pass,,,20,AUT,F,L1
+Hart,Angela,21-IFSY-8273887,AY2021_22,IFSY,127,Programming I,71,pass,,,20,AUT,F,L1
+Hart,Angela,21-IFSY-8273887,AY2021_22,IFSY,130,Web Technologies,70,pass,,,20,SPR,F,L1
+Hart,Angela,21-IFSY-8273887,AY2021_22,IFSY,131,Design Patterns in Software,63,pass,,,20,SPR,F,L1
+Hart,Angela,21-IFSY-8273887,AY2021_22,IFSY,133,System Architecture,86,pass,,,20,AUT,F,L1
+Hart,Angela,21-IFSY-8273887,AY2022_23,IFSY,256,Systems Security,72,pass,,,20,SPR,F,L1
+Hart,Angela,21-IFSY-8273887,AY2022_23,IFSY,258,Software Engineering and Development,76,pass,,,40,FYR,F,L1
+Hart,Angela,21-IFSY-8273887,AY2022_23,IFSY,259,C++ Programming,71,pass,,,20,AUT,F,L1
+Hart,Angela,21-IFSY-8273887,AY2022_23,IFSY,260,Information Computation,72,pass,,,20,SPR,F,L1
+Hart,Angela,21-IFSY-8273887,AY2022_23,IFSY,265,Programming for Business Analytics,79,pass,,,20,AUT,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,65,pass,,,20,AUT,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2022_23,BSAS,109,Organisational Behaviour Analysis,65,pass,,,20,AUT,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2022_23,BSAS,112,Business Analytics,52,pass,,,20,SPR,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2023_24,BSAS,211,International Business Analysis,61,pass,,,20,AUT,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2023_24,BSAS,219,Leading with Statistics,63,pass,,,20,SPR,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2023_24,BSAS,227,Contemporary Operations,58,pass,,,20,SPR,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2022_23,IFSY,123,Database Fundamentals,54,pass,,,20,SPR,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2022_23,IFSY,124,Programming and Systems,59,pass,,,40,FYR,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2023_24,IFSY,254,HCI Research,73,pass,,,20,SPR,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2023_24,IFSY,257,Modern App Programming,74,pass,,,20,AUT,F,L1
+Hawkins,Andrew,22-BSAS-9663926,AY2023_24,IFSY,265,Programming for Business Analytics,74,pass,,,20,AUT,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2022_23,IFSY,123,Database Fundamentals,47,pass,,,20,SPR,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2022_23,IFSY,125,Procedural Programming,54,pass,,,20,AUT,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2022_23,IFSY,126,Fundamentals of Comp Sci,72,pass,,,20,AUT,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2022_23,IFSY,129,Object Oriented Programming,42,pass,,,20,SPR,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2022_23,IFSY,131,Design Patterns in Software,45,pass,,,20,SPR,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2022_23,IFSY,133,System Architecture,64,pass,,,20,AUT,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2023_24,IFSY,256,Systems Security,42,pass,,,20,SPR,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2023_24,IFSY,258,Software Engineering and Development,40,pass,,,40,FYR,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2023_24,IFSY,259,C++ Programming,33,fail,7,fail,20,AUT,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2023_24,IFSY,260,Information Computation,46,pass,,,20,SPR,F,L1
+Hayes,Elizabeth,22-IFSY-4633433,AY2023_24,IFSY,265,Programming for Business Analytics,45,pass,,,20,AUT,F,L1
+Henderson,Justin,21-BSAS-4333483,AY2021_22,BSAS,101,Introductory to Finance Theory,30,fail,,,20,AUT,F,L1
+Henderson,Justin,21-BSAS-4333483,AY2021_22,BSAS,103,Introductory Statistics in Management,0,absent,,,20,SPR,F,L1
+Henderson,Justin,21-BSAS-4333483,AY2021_22,BSAS,105,Legal Data Fundamentals,36,fail,,,20,AUT,F,L1
+Henderson,Justin,21-BSAS-4333483,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,77,pass,,,20,AUT,F,L1
+Henderson,Justin,21-BSAS-4333483,AY2022_23,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Henderson,Justin,21-BSAS-4333483,AY22_23,FINA,107,Economics for Business,0,absent,0,absent,20,SPR,F,L1
+Henderson,Justin,21-BSAS-4333483,AY21_22,FINA,109,Quantitative Research,0,absent,,,20,SPR,F,L1
+Henderson,Justin,21-BSAS-4333483,AY21_22,FINA,113,Economy Analysis,28,fail,,,40,FYR,F,L1
+Henderson,Justin,21-BSAS-4333483,AY21_22,SMAT,199,Mathematics,0,absent,,,0,FYR,F,L1
+Henderson,Justin,21-BSAS-4333483,AY2022_23,IFSY,123,Database Fundamentals,16,fail,0,absent,20,SPR,F,L1
+Henderson,Justin,21-BSAS-4333483,AY2022_23,IFSY,124,Programming and Systems,7,fail,0,fail,40,FYR,F,L1
+Henry,Ryan,22-IFSY-3653305,AY2022_23,IFSY,123,Database Fundamentals,26,fail,0,absent,20,SPR,F,L1
+Henry,Ryan,22-IFSY-3653305,AY2022_23,IFSY,126,Fundamentals of Comp Sci,8,fail,0,absent,20,AUT,F,L1
+Henry,Ryan,22-IFSY-3653305,AY2022_23,IFSY,127,Programming I,7,fail,0,absent,20,AUT,F,L1
+Henry,Ryan,22-IFSY-3653305,AY2022_23,IFSY,130,Web Technologies,0,fail,0,absent,20,SPR,F,L1
+Henry,Ryan,22-IFSY-3653305,AY2022_23,IFSY,131,Design Patterns in Software,0,fail,0,fail,20,SPR,F,L1
+Henry,Ryan,22-IFSY-3653305,AY2022_23,IFSY,133,System Architecture,3,fail,0,absent,20,AUT,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY20_21,ECIV,110,Surveying I,53,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY20_21,ECIV,115,Mathematical Foundations,0,absent,69,pass capped,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY20_21,ECIV,117,Introduction to Solids and Structures,73,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY20_21,ECIV,118,Construction Practices,59,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY20_21,ECIV,121,Hydraulics,47,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY20_21,ECIV,122,Communication and Design,58,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY21_22,ECIV,217,Advanced Geotechnics,56,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY21_22,ECIV,218,Hydraulics II,58,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY21_22,ECIV,262,Mechanics and Structures,47,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY21_22,ECIV,264,Communications and Design II,70,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY21_22,ECIV,265,Coding and Maths II,57,pass,,,20,FYR,F,L1
+Hernandez,Amanda,20-IFSY-7023712,AY21_22,ECIV,266,Practical Infrastructure,54,pass,,,20,FYR,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,0,absent,0,absent,20,AUT,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2023_24,BSAS,109,Organisational Behaviour Analysis,0,absent,21,fail,20,AUT,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2022_23,IFSY,123,Database Fundamentals,0,absent,0,absent,20,SPR,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2022_23,IFSY,125,Procedural Programming,3,fail,0,absent,20,AUT,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2022_23,IFSY,126,Fundamentals of Comp Sci,0,absent,0,absent,20,AUT,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2022_23,IFSY,129,Object Oriented Programming,0,absent,0,absent,20,SPR,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2022_23,IFSY,130,Web Technologies,0,fail,0,absent,20,SPR,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2022_23,IFSY,133,System Architecture,0,absent,0,absent,20,AUT,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2023_24,IFSY,123,Database Fundamentals,0,excused,0,absent,20,SPR,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY23_24,FINA,107,Economics for Business,0,absent,0,absent,20,SPR,F,L1
+Herrera,Andrew,22-BSAS-8343874,AY2023_24,IFSY,124,Programming and Systems,4,fail,0,fail,40,FYR,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2021_22,IFSY,123,Database Fundamentals,77,pass,,,20,SPR,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2021_22,IFSY,126,Fundamentals of Comp Sci,76,pass,,,20,AUT,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2021_22,IFSY,127,Programming I,65,pass,,,20,AUT,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2021_22,IFSY,130,Web Technologies,63,pass,,,20,SPR,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2021_22,IFSY,131,Design Patterns in Software,68,pass,,,20,SPR,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2021_22,IFSY,133,System Architecture,56,pass,,,20,AUT,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2022_23,IFSY,258,Software Engineering and Development,70,pass,,,40,FYR,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2022_23,IFSY,259,C++ Programming,83,pass,,,20,AUT,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2022_23,IFSY,260,Information Computation,76,pass,,,20,SPR,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2022_23,IFSY,262,Artificial Intelligent Systems,71,pass,,,20,SPR,F,L1
+Hicks,Justin,21-IFSY-8243874,AY2022_23,IFSY,265,Programming for Business Analytics,73,pass,,,20,AUT,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2021_22,IFSY,123,Database Fundamentals,46,pass,,,20,SPR,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2021_22,IFSY,125,Procedural Programming,53,pass,,,20,AUT,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2021_22,IFSY,126,Fundamentals of Comp Sci,54,pass,,,20,AUT,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2021_22,IFSY,129,Object Oriented Programming,51,pass,,,20,SPR,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2021_22,IFSY,131,Design Patterns in Software,66,pass,,,20,SPR,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2021_22,IFSY,133,System Architecture,49,pass,,,20,AUT,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2022_23,IFSY,256,Systems Security,55,pass,,,20,SPR,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2022_23,IFSY,258,Software Engineering and Development,57,pass,,,40,FYR,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2022_23,IFSY,259,C++ Programming,42,pass,,,20,AUT,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2022_23,IFSY,260,Information Computation,42,pass,,,20,SPR,F,L1
+Hoffman,Joseph,21-IFSY-8393839,AY2022_23,IFSY,265,Programming for Business Analytics,64,pass,,,20,AUT,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2020_21,IFSY,123,Database Fundamentals,82,pass,,,20,SPR,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2020_21,IFSY,126,Fundamentals of Comp Sci,85,pass,,,20,AUT,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2020_21,IFSY,127,Programming I,71,pass,,,20,AUT,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2020_21,IFSY,128,Advanced Computer Science,60,pass,,,20,SPR,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2020_21,IFSY,131,Design Patterns in Software,72,pass,,,20,SPR,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2020_21,IFSY,133,System Architecture,86,pass,,,20,AUT,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2021_22,IFSY,258,Software Engineering and Development,60,pass,,,40,FYR,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2021_22,IFSY,259,C++ Programming,0,excused,89,pass,20,AUT,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2021_22,IFSY,260,Information Computation,71,pass,,,20,SPR,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2021_22,IFSY,262,Artificial Intelligent Systems,78,pass,,,20,SPR,F,L1
+Holmes,Justin,20-IFSY-6932683,AY2021_22,IFSY,265,Programming for Business Analytics,64,pass,,,20,AUT,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2022_23,IFSY,123,Database Fundamentals,56,pass,,,20,SPR,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2022_23,IFSY,125,Procedural Programming,6,fail,67,pass capped,20,AUT,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2022_23,IFSY,126,Fundamentals of Comp Sci,66,pass,,,20,AUT,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2022_23,IFSY,129,Object Oriented Programming,14,fail,76,pass capped,20,SPR,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2022_23,IFSY,132,System Security Principles,55,pass,,,20,SPR,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2022_23,IFSY,133,System Architecture,53,pass,,,20,AUT,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2023_24,IFSY,256,Systems Security,70,pass,,,20,SPR,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2023_24,IFSY,258,Software Engineering and Development,59,pass,,,40,FYR,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2023_24,IFSY,259,C++ Programming,0,excused,64,pass,20,AUT,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2023_24,IFSY,260,Information Computation,58,pass,,,20,SPR,F,L1
+Hudson,Tyler,22-IFSY-2343224,AY2023_24,IFSY,265,Programming for Business Analytics,78,pass,,,20,AUT,F,L1
+Hughes,Katherine,23-BSAS-8094859,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,68,pass,,,20,AUT,F,L1
+Hughes,Katherine,23-BSAS-8094859,AY2023_24,BSAS,109,Organisational Behaviour Analysis,66,pass,,,20,AUT,F,L1
+Hughes,Katherine,23-BSAS-8094859,AY23_24,FINA,107,Economics for Business,61,pass,,,20,SPR,F,L1
+Hughes,Katherine,23-BSAS-8094859,AY2023_24,IFSY,123,Database Fundamentals,50,pass,,,20,SPR,F,L1
+Hughes,Katherine,23-BSAS-8094859,AY2023_24,IFSY,124,Programming and Systems,34,fail,0,excused,40,FYR,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2021_22,IFSY,123,Database Fundamentals,61,pass,,,20,SPR,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2021_22,IFSY,125,Procedural Programming,58,pass,,,20,AUT,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2021_22,IFSY,126,Fundamentals of Comp Sci,70,pass,,,20,AUT,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2021_22,IFSY,129,Object Oriented Programming,41,pass,,,20,SPR,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2021_22,IFSY,130,Web Technologies,43,pass,,,20,SPR,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2021_22,IFSY,133,System Architecture,50,pass,,,20,AUT,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2022_23,IFSY,258,Software Engineering and Development,64,pass,,,40,FYR,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2022_23,IFSY,259,C++ Programming,2,fail,3,fail,20,AUT,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2022_23,IFSY,260,Information Computation,32,fail,40,pass capped,20,SPR,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2022_23,IFSY,262,Artificial Intelligent Systems,42,pass,,,20,SPR,F,L1
+Hunt,Andrew,21-IFSY-8323862,AY2022_23,IFSY,265,Programming for Business Analytics,75,pass,,,20,AUT,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,40,pass,,,20,AUT,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2022_23,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2022_23,BSAS,112,Business Analytics,52,pass,,,20,SPR,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2023_24,BSAS,213,Human Resource Analytics,51,pass,,,20,AUT,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2023_24,BSAS,219,Leading with Statistics,60,pass,,,20,SPR,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2023_24,BSAS,227,Contemporary Operations,62,pass,,,20,SPR,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2022_23,IFSY,123,Database Fundamentals,28,fail,24,fail,20,SPR,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2022_23,IFSY,124,Programming and Systems,14,fail,60,pass capped,40,FYR,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2023_24,IFSY,123,Database Fundamentals,36,fail,21,fail,20,SPR,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2023_24,IFSY,254,HCI Research,60,pass,,,20,SPR,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2023_24,IFSY,257,Modern App Programming,35,fail,,,20,AUT,F,L1
+Hunter,Justin,22-BSAS-3653395,AY2023_24,IFSY,265,Programming for Business Analytics,78,pass,,,20,AUT,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2021_22,IFSY,123,Database Fundamentals,14,fail,0,absent,20,SPR,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2021_22,IFSY,125,Procedural Programming,65,pass,,,20,AUT,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2021_22,IFSY,126,Fundamentals of Comp Sci,14,fail,0,absent,20,AUT,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2021_22,IFSY,129,Object Oriented Programming,60,pass,,,20,SPR,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2021_22,IFSY,130,Web Technologies,79,pass,,,20,SPR,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2021_22,IFSY,133,System Architecture,43,pass,,,20,AUT,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2022_23,IFSY,123,Database Fundamentals,49,pass capped,,,20,SPR,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2022_23,IFSY,126,Fundamentals of Comp Sci,58,pass capped,,,20,AUT,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2023_24,IFSY,258,Software Engineering and Development,0,fail,0,absent,40,FYR,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2023_24,IFSY,259,C++ Programming,0,fail,0,absent,20,AUT,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2023_24,IFSY,260,Information Computation,0,absent,0,absent,20,SPR,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2023_24,IFSY,262,Artificial Intelligent Systems,0,fail,0,absent,20,SPR,F,L1
+Jackson,Melissa,21-IFSY-3303370,AY2023_24,IFSY,265,Programming for Business Analytics,0,fail,0,absent,20,AUT,F,L1
+Jenkins,Elizabeth,23-BSAS-1983108,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,68,pass,,,20,AUT,F,L1
+Jenkins,Elizabeth,23-BSAS-1983108,AY2023_24,BSAS,109,Organisational Behaviour Analysis,65,pass,,,20,AUT,F,L1
+Jenkins,Elizabeth,23-BSAS-1983108,AY2023_24,BSAS,113,Leading with Statistics,81,pass,,,20,SPR,F,L1
+Jenkins,Elizabeth,23-BSAS-1983108,AY2023_24,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Jenkins,Elizabeth,23-BSAS-1983108,AY2023_24,IFSY,124,Programming and Systems,80,pass,,,40,FYR,F,L1
+Jimenez,Joshua,20-IFSY-6043614,AY2020_21,IFSY,211,Computing Practice,69,pass,,,10,AUT,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2020_21,IFSY,258,Software Engineering and Development,0,excused,0,excused,40,FYR,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2020_21,IFSY,259,C++ Programming,0,excused,0,excused,20,AUT,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2020_21,IFSY,260,Information Computation,0,excused,0,excused,20,SPR,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2020_21,IFSY,262,Artificial Intelligent Systems,0,excused,0,excused,20,SPR,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2020_21,IFSY,264,Transferrable Skills for IT,46,pass,,,10,AUT,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2021_22,IFSY,259,C++ Programming,0,absent,,,20,AUT,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2023_24,IFSY,258,Software Engineering and Development,0,excused,0,absent,40,FYR,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2023_24,IFSY,259,C++ Programming,0,excused,0,absent,20,AUT,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2023_24,IFSY,260,Information Computation,0,excused,0,absent,20,SPR,F,L2
+Jimenez,Joshua,20-IFSY-6043614,AY2023_24,IFSY,262,Artificial Intelligent Systems,58,pass,,,20,SPR,F,L2
+Johnson,David,20-BSAS-5003500,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,0,excused,70,pass,20,AUT,F,L1
+Johnson,David,20-BSAS-5003500,AY2021_22,BSAS,109,Organisational Behaviour Analysis,0,excused,62,pass,20,AUT,F,L1
+Johnson,David,20-BSAS-5003500,AY2021_22,BSAS,113,Leading with Statistics,66,pass,,,20,SPR,F,L1
+Johnson,David,20-BSAS-5003500,AY2022_23,BSAS,205,Operations Management Data,64,pass,,,20,SPR,F,L1
+Johnson,David,20-BSAS-5003500,AY2022_23,BSAS,209,Data and Statistics,66,pass,,,20,AUT,F,L1
+Johnson,David,20-BSAS-5003500,AY2022_23,BSAS,219,Leading with Statistics,65,pass,,,20,SPR,F,L1
+Johnson,David,20-BSAS-5003500,AY2020_21,IFSY,125,Procedural Programming,73,pass,,,20,AUT,F,L1
+Johnson,David,20-BSAS-5003500,AY2020_21,IFSY,126,Fundamentals of Comp Sci,67,pass,,,20,AUT,F,L1
+Johnson,David,20-BSAS-5003500,AY2020_21,IFSY,133,System Architecture,59,pass,,,20,AUT,F,L1
+Johnson,David,20-BSAS-5003500,AY2021_22,IFSY,123,Database Fundamentals,68,pass,,,20,SPR,F,L1
+Johnson,David,20-BSAS-5003500,AY2021_22,IFSY,124,Programming and Systems,0,excused,76,pass,40,FYR,F,L1
+Johnson,David,20-BSAS-5003500,AY2022_23,IFSY,254,HCI Research,66,pass,,,20,SPR,F,L1
+Johnson,David,20-BSAS-5003500,AY2022_23,IFSY,257,Modern App Programming,22,fail,0,absent,20,AUT,F,L1
+Johnson,David,20-BSAS-5003500,AY2022_23,IFSY,265,Programming for Business Analytics,69,pass,,,20,AUT,F,L1
+Jones,Matthew,23-IFSY-1004190,AY2023_24,IFSY,123,Database Fundamentals,68,pass,,,20,SPR,F,L1
+Jones,Matthew,23-IFSY-1004190,AY2023_24,IFSY,126,Fundamentals of Comp Sci,67,pass,,,20,AUT,F,L1
+Jones,Matthew,23-IFSY-1004190,AY2023_24,IFSY,127,Programming I,68,pass,,,20,AUT,F,L1
+Jones,Matthew,23-IFSY-1004190,AY2023_24,IFSY,130,Web Technologies,70,pass,,,20,SPR,F,L1
+Jones,Matthew,23-IFSY-1004190,AY2023_24,IFSY,132,System Security Principles,76,pass,,,20,SPR,F,L1
+Jones,Matthew,23-IFSY-1004190,AY2023_24,IFSY,133,System Architecture,76,pass,,,20,AUT,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2020_21,IFSY,123,Database Fundamentals,75,pass,,,20,SPR,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2020_21,IFSY,125,Procedural Programming,77,pass,,,20,AUT,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2020_21,IFSY,126,Fundamentals of Comp Sci,76,pass,,,20,AUT,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2020_21,IFSY,129,Object Oriented Programming,84,pass,,,20,SPR,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2020_21,IFSY,130,Web Technologies,76,pass,,,20,SPR,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2020_21,IFSY,133,System Architecture,70,pass,,,20,AUT,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2021_22,IFSY,256,Systems Security,68,pass,,,20,SPR,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2021_22,IFSY,258,Software Engineering and Development,77,pass,,,40,FYR,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2021_22,IFSY,259,C++ Programming,72,pass,,,20,AUT,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2021_22,IFSY,260,Information Computation,82,pass,,,20,SPR,F,L1
+Jordan,Joshua,20-IFSY-2952225,AY2021_22,IFSY,265,Programming for Business Analytics,84,pass,,,20,AUT,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2022_23,IFSY,123,Database Fundamentals,54,pass,,,20,SPR,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2022_23,IFSY,125,Procedural Programming,62,pass,,,20,AUT,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2022_23,IFSY,126,Fundamentals of Comp Sci,60,pass,,,20,AUT,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2022_23,IFSY,129,Object Oriented Programming,61,pass,,,20,SPR,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2022_23,IFSY,130,Web Technologies,68,pass,,,20,SPR,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2022_23,IFSY,133,System Architecture,61,pass,,,20,AUT,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2023_24,IFSY,258,Software Engineering and Development,63,pass,,,40,FYR,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2023_24,IFSY,259,C++ Programming,70,pass,,,20,AUT,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2023_24,IFSY,260,Information Computation,68,pass,,,20,SPR,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2023_24,IFSY,265,Programming for Business Analytics,58,pass,,,20,AUT,F,L1
+Kelley,Andrew,22-IFSY-7563766,AY2023_24,IFSY,266,Networks and Protocols,72,pass,,,20,SPR,F,L1
+Kelly,Katherine,22-IFSY-4923452,AY2023_24,IFSY,258,Software Engineering and Development,72,pass,,,40,FYR,F,L2
+Kelly,Katherine,22-IFSY-4923452,AY2023_24,IFSY,259,C++ Programming,70,pass,,,20,AUT,F,L2
+Kelly,Katherine,22-IFSY-4923452,AY2023_24,IFSY,260,Information Computation,84,pass,,,20,SPR,F,L2
+Kelly,Katherine,22-IFSY-4923452,AY2023_24,IFSY,262,Artificial Intelligent Systems,81,pass,,,20,SPR,F,L2
+Kelly,Katherine,22-IFSY-4923452,AY2023_24,IFSY,265,Programming for Business Analytics,77,pass,,,20,AUT,F,L2
+Kennedy,Hannah,22-BSAS-1733183,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,45,pass,,,20,AUT,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2022_23,BSAS,109,Organisational Behaviour Analysis,66,pass,,,20,AUT,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2022_23,BSAS,113,Leading with Statistics,56,pass,,,20,SPR,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2023_24,BSAS,211,International Business Analysis,56,pass,,,20,AUT,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2023_24,BSAS,219,Leading with Statistics,51,pass,,,20,SPR,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2023_24,BSAS,227,Contemporary Operations,60,pass,,,20,SPR,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2022_23,IFSY,123,Database Fundamentals,34,fail,40,pass capped,20,SPR,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2022_23,IFSY,124,Programming and Systems,52,pass,,,40,FYR,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2023_24,IFSY,254,HCI Research,74,pass,,,20,SPR,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2023_24,IFSY,257,Modern App Programming,36,fail,,,20,AUT,F,L1
+Kennedy,Hannah,22-BSAS-1733183,AY2023_24,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Kim,Brandon,23-IFSY-0044094,AY2023_24,IFSY,123,Database Fundamentals,8,fail,0,absent,20,SPR,F,L1
+Kim,Brandon,23-IFSY-0044094,AY2023_24,IFSY,125,Procedural Programming,12,fail,0,absent,20,AUT,F,L1
+Kim,Brandon,23-IFSY-0044094,AY2023_24,IFSY,126,Fundamentals of Comp Sci,43,pass,,,20,AUT,F,L1
+Kim,Brandon,23-IFSY-0044094,AY2023_24,IFSY,129,Object Oriented Programming,12,fail,0,absent,20,SPR,F,L1
+Kim,Brandon,23-IFSY-0044094,AY2023_24,IFSY,132,System Security Principles,43,pass,,,20,SPR,F,L1
+Kim,Brandon,23-IFSY-0044094,AY2023_24,IFSY,133,System Architecture,16,fail,0,absent,20,AUT,F,L1
+King,Brian,22-BSAS-0723032,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,48,pass,,,20,AUT,F,L1
+King,Brian,22-BSAS-0723032,AY2022_23,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+King,Brian,22-BSAS-0723032,AY2022_23,BSAS,112,Business Analytics,55,pass,,,20,SPR,F,L1
+King,Brian,22-BSAS-0723032,AY2023_24,BSAS,211,International Business Analysis,60,pass,,,20,AUT,F,L1
+King,Brian,22-BSAS-0723032,AY2023_24,BSAS,219,Leading with Statistics,56,pass,,,20,SPR,F,L1
+King,Brian,22-BSAS-0723032,AY2023_24,BSAS,227,Contemporary Operations,56,pass,,,20,SPR,F,L1
+King,Brian,22-BSAS-0723032,AY2022_23,IFSY,123,Database Fundamentals,40,pass,,,20,SPR,F,L1
+King,Brian,22-BSAS-0723032,AY2022_23,IFSY,124,Programming and Systems,35,fail,65,pass capped,40,FYR,F,L1
+King,Brian,22-BSAS-0723032,AY2023_24,IFSY,254,HCI Research,55,pass,,,20,SPR,F,L1
+King,Brian,22-BSAS-0723032,AY2023_24,IFSY,257,Modern App Programming,31,fail,,,20,AUT,F,L1
+King,Brian,22-BSAS-0723032,AY2023_24,IFSY,265,Programming for Business Analytics,54,pass,,,20,AUT,F,L1
+Knight,Victoria,22-IFSY-3893399,AY2022_23,IFSY,129,Object Oriented Programming,7,fail,0,absent,20,SPR,F,L1
+Knight,Victoria,22-IFSY-3893399,AY2023_24,IFSY,123,Database Fundamentals,0,absent,0,absent,20,SPR,F,L1
+Knight,Victoria,22-IFSY-3893399,AY2023_24,IFSY,125,Procedural Programming,0,absent,0,absent,20,AUT,F,L1
+Knight,Victoria,22-IFSY-3893399,AY2023_24,IFSY,126,Fundamentals of Comp Sci,0,absent,0,absent,20,AUT,F,L1
+Knight,Victoria,22-IFSY-3893399,AY2023_24,IFSY,129,Object Oriented Programming,0,absent,46,pass capped,20,SPR,F,L1
+Knight,Victoria,22-IFSY-3893399,AY2023_24,IFSY,132,System Security Principles,0,fail,24,fail,20,SPR,F,L1
+Knight,Victoria,22-IFSY-3893399,AY2023_24,IFSY,133,System Architecture,0,absent,12,fail,20,AUT,F,L1
+Lane,Joshua,23-BSAS-6014651,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,35,fail,0,absent,20,AUT,F,L1
+Lane,Joshua,23-BSAS-6014651,AY2023_24,BSAS,109,Organisational Behaviour Analysis,54,pass,,,20,AUT,F,L1
+Lane,Joshua,23-BSAS-6014651,AY2023_24,BSAS,113,Leading with Statistics,25,fail,0,absent,20,SPR,F,L1
+Lane,Joshua,23-BSAS-6014651,AY2023_24,IFSY,123,Database Fundamentals,7,fail,0,absent,20,SPR,F,L1
+Lane,Joshua,23-BSAS-6014651,AY2023_24,IFSY,124,Programming and Systems,32,fail,0,fail,40,FYR,F,L1
+Le,William,22-BSAS-3703380,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,42,pass,,,20,AUT,F,L1
+Le,William,22-BSAS-3703380,AY2022_23,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Le,William,22-BSAS-3703380,AY2022_23,BSAS,113,Leading with Statistics,50,pass,,,20,SPR,F,L1
+Le,William,22-BSAS-3703380,AY2022_23,IFSY,123,Database Fundamentals,24,fail,30,fail,20,SPR,F,L1
+Le,William,22-BSAS-3703380,AY2022_23,IFSY,124,Programming and Systems,46,pass,,,40,FYR,F,L1
+Le,William,22-BSAS-3703380,AY2023_24,IFSY,123,Database Fundamentals,54,pass capped,,,20,SPR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY15_16,SCIE,111,Physics Foundations,43,pass,,,20,AUT,F,L1
+Lee,Joshua,15-IFSY-0561036,AY15_16,SCIE,112,Computational Approaches,77,pass,,,20,AUT,F,L1
+Lee,Joshua,15-IFSY-0561036,AY15_16,SCIE,113,Physics I,50,pass,,,20,AUT,F,L1
+Lee,Joshua,15-IFSY-0561036,AY15_16,SCIE,122,Foundations in Physics II,0,absent,,,20,SPR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY15_16,SCIE,124,Computational Modelling,0,absent,,,20,SPR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY15_16,SCIE,126,Physics and Maths,0,absent,,,20,SPR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2016_17,IFSY,109,Software Engineering Fundamentals,75,pass,,,20,SPR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2016_17,IFSY,117,Reasoning for Problem Solving,74,pass,,,20,AUT,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2016_17,IFSY,118,Fnd of Computing Systems,63,pass,,,40,FYR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2016_17,IFSY,120,Programming,51,pass,,,40,FYR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2017_18,IFSY,242,Information Modelling,67,pass,,,10,AUT,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2018_19,IFSY,211,Computing Practice,74,pass,,,10,FYR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2018_19,IFSY,239,Architecture and Networks,44,pass,,,10,SPR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2018_19,IFSY,240,Data Structures Algorithms PL,58,pass,,,30,FYR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2018_19,IFSY,244,Software Development,67,pass,,,30,FYR,F,L1
+Lee,Joshua,15-IFSY-0561036,AY2018_19,IFSY,247,Theory of Computation,69,pass,,,30,FYR,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,65,pass,,,20,AUT,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2021_22,BSAS,109,Organisational Behaviour Analysis,60,pass,,,20,AUT,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2021_22,BSAS,112,Business Analytics,68,pass,,,20,SPR,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2022_23,BSAS,205,Operations Management Data,58,pass,,,20,SPR,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2022_23,BSAS,213,Human Resource Analytics,51,pass,,,20,AUT,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2022_23,BSAS,219,Leading with Statistics,63,pass,,,20,SPR,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2021_22,IFSY,123,Database Fundamentals,63,pass,,,20,SPR,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2021_22,IFSY,124,Programming and Systems,59,pass,,,40,FYR,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2022_23,IFSY,254,HCI Research,61,pass,,,20,SPR,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2022_23,IFSY,257,Modern App Programming,48,pass,,,20,AUT,F,L1
+Lewis,Ryan,21-BSAS-0253065,AY2022_23,IFSY,265,Programming for Business Analytics,80,pass,,,20,AUT,F,L1
+Long,Alexander,20-BSAS-9912981,AY2020_21,BSAS,102,Fundamentals of Accounting Analysis,60,pass,,,20,AUT,F,L1
+Long,Alexander,20-BSAS-9912981,AY2020_21,BSAS,109,Organisational Behaviour Analysis,56,pass,,,20,AUT,F,L1
+Long,Alexander,20-BSAS-9912981,AY2020_21,BSAS,113,Leading with Statistics,50,pass,,,20,SPR,F,L1
+Long,Alexander,20-BSAS-9912981,AY2021_22,BSAS,205,Operations Management Data,56,pass,,,20,SPR,F,L1
+Long,Alexander,20-BSAS-9912981,AY2021_22,BSAS,209,Data and Statistics,41,pass,,,20,AUT,F,L1
+Long,Alexander,20-BSAS-9912981,AY2021_22,BSAS,219,Leading with Statistics,57,pass,,,20,SPR,F,L1
+Long,Alexander,20-BSAS-9912981,AY2020_21,IFSY,123,Database Fundamentals,38,fail,80,pass capped,20,SPR,F,L1
+Long,Alexander,20-BSAS-9912981,AY2020_21,IFSY,124,Programming and Systems,73,pass,,,40,FYR,F,L1
+Long,Alexander,20-BSAS-9912981,AY2021_22,IFSY,254,HCI Research,40,pass,,,20,SPR,F,L1
+Long,Alexander,20-BSAS-9912981,AY2021_22,IFSY,257,Modern App Programming,19,fail,24,fail,20,AUT,F,L1
+Long,Alexander,20-BSAS-9912981,AY2021_22,IFSY,265,Programming for Business Analytics,64,pass,,,20,AUT,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,58,pass,,,20,AUT,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2021_22,BSAS,109,Organisational Behaviour Analysis,52,pass,,,20,AUT,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2022_23,BSAS,205,Operations Management Data,54,pass,,,20,SPR,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2022_23,BSAS,209,Data and Statistics,21,fail,21,fail,20,AUT,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2022_23,BSAS,219,Leading with Statistics,58,pass,,,20,SPR,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY21_22,FINA,107,Economics for Business,64,pass,,,20,SPR,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2021_22,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2021_22,IFSY,124,Programming and Systems,61,pass,,,40,FYR,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2022_23,IFSY,254,HCI Research,56,pass,,,20,SPR,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2022_23,IFSY,257,Modern App Programming,48,pass,,,20,AUT,F,L1
+Lopez,Melissa,21-BSAS-0333083,AY2022_23,IFSY,265,Programming for Business Analytics,67,pass,,,20,AUT,F,L1
+Marshall,Brandon,23-IFSY-6124652,AY2023_24,IFSY,123,Database Fundamentals,29,fail,0,absent,20,SPR,F,L1
+Marshall,Brandon,23-IFSY-6124652,AY2023_24,IFSY,125,Procedural Programming,23,fail,0,absent,20,AUT,F,L1
+Marshall,Brandon,23-IFSY-6124652,AY2023_24,IFSY,126,Fundamentals of Comp Sci,45,pass,,,20,AUT,F,L1
+Marshall,Brandon,23-IFSY-6124652,AY2023_24,IFSY,129,Object Oriented Programming,3,fail,0,absent,20,SPR,F,L1
+Marshall,Brandon,23-IFSY-6124652,AY2023_24,IFSY,132,System Security Principles,19,fail,0,absent,20,SPR,F,L1
+Marshall,Brandon,23-IFSY-6124652,AY2023_24,IFSY,133,System Architecture,34,fail,0,absent,20,AUT,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2021_22,IFSY,123,Database Fundamentals,83,pass,,,20,SPR,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2021_22,IFSY,125,Procedural Programming,86,pass,,,20,AUT,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2021_22,IFSY,126,Fundamentals of Comp Sci,79,pass,,,20,AUT,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2021_22,IFSY,129,Object Oriented Programming,84,pass,,,20,SPR,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2021_22,IFSY,130,Web Technologies,90,pass,,,20,SPR,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2021_22,IFSY,133,System Architecture,90,pass,,,20,AUT,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2022_23,IFSY,256,Systems Security,84,pass,,,20,SPR,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2022_23,IFSY,258,Software Engineering and Development,70,pass,,,40,FYR,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2022_23,IFSY,259,C++ Programming,80,pass,,,20,AUT,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2022_23,IFSY,260,Information Computation,85,pass,,,20,SPR,F,L1
+Martin,Kevin,21-IFSY-0283038,AY2022_23,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Martinez,John,19-IFSY-5662536,AY2019_20,IFSY,123,Database Fundamentals,0,excused,,,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2019_20,IFSY,125,Procedural Programming,36,fail,0,excused,20,AUT,F,L1
+Martinez,John,19-IFSY-5662536,AY2019_20,IFSY,126,Fundamentals of Comp Sci,45,pass,,,20,AUT,F,L1
+Martinez,John,19-IFSY-5662536,AY2019_20,IFSY,129,Object Oriented Programming,0,excused,0,excused,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2019_20,IFSY,130,Web Technologies,0,excused,0,excused,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2019_20,IFSY,133,System Architecture,62,pass,,,20,AUT,F,L1
+Martinez,John,19-IFSY-5662536,AY2020_21,IFSY,123,Database Fundamentals,8,fail,0,fail,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2020_21,IFSY,125,Procedural Programming,73,pass capped,,,20,AUT,F,L1
+Martinez,John,19-IFSY-5662536,AY2020_21,IFSY,129,Object Oriented Programming,3,fail,0,absent,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2020_21,IFSY,130,Web Technologies,0,fail,0,absent,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2021_22,IFSY,123,Database Fundamentals,59,pass capped,,,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2021_22,IFSY,129,Object Oriented Programming,40,pass capped,,,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2021_22,IFSY,130,Web Technologies,67,pass capped,,,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2022_23,IFSY,256,Systems Security,0,absent,0,absent,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2022_23,IFSY,258,Software Engineering and Development,0,fail,0,absent,40,FYR,F,L1
+Martinez,John,19-IFSY-5662536,AY2022_23,IFSY,259,C++ Programming,0,absent,0,absent,20,AUT,F,L1
+Martinez,John,19-IFSY-5662536,AY2022_23,IFSY,260,Information Computation,0,absent,0,absent,20,SPR,F,L1
+Martinez,John,19-IFSY-5662536,AY2022_23,IFSY,265,Programming for Business Analytics,25,fail,0,absent,20,AUT,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2021_22,IFSY,123,Database Fundamentals,84,pass,,,20,SPR,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2021_22,IFSY,125,Procedural Programming,72,pass,,,20,AUT,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2021_22,IFSY,126,Fundamentals of Comp Sci,73,pass,,,20,AUT,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2021_22,IFSY,129,Object Oriented Programming,52,pass,,,20,SPR,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2021_22,IFSY,130,Web Technologies,67,pass,,,20,SPR,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2021_22,IFSY,133,System Architecture,77,pass,,,20,AUT,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2022_23,IFSY,256,Systems Security,74,pass,,,20,SPR,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2022_23,IFSY,258,Software Engineering and Development,58,pass,,,40,FYR,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2022_23,IFSY,259,C++ Programming,60,pass,,,20,AUT,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2022_23,IFSY,260,Information Computation,75,pass,,,20,SPR,F,L1
+Mason,Nicole,21-IFSY-4253495,AY2022_23,IFSY,265,Programming for Business Analytics,80,pass,,,20,AUT,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2022_23,IFSY,123,Database Fundamentals,57,pass,,,20,SPR,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2022_23,IFSY,125,Procedural Programming,51,pass,,,20,AUT,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2022_23,IFSY,126,Fundamentals of Comp Sci,59,pass,,,20,AUT,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2022_23,IFSY,129,Object Oriented Programming,52,pass,,,20,SPR,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2022_23,IFSY,132,System Security Principles,48,pass,,,20,SPR,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2022_23,IFSY,133,System Architecture,51,pass,,,20,AUT,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2023_24,IFSY,258,Software Engineering and Development,57,pass,,,40,FYR,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2023_24,IFSY,259,C++ Programming,48,pass,,,20,AUT,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2023_24,IFSY,260,Information Computation,52,pass,,,20,SPR,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2023_24,IFSY,262,Artificial Intelligent Systems,76,pass,,,20,SPR,F,L1
+Mcdonald,Brandon,22-IFSY-4633443,AY2023_24,IFSY,265,Programming for Business Analytics,65,pass,,,20,AUT,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2022_23,IFSY,123,Database Fundamentals,43,pass,,,20,SPR,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2022_23,IFSY,125,Procedural Programming,55,pass,,,20,AUT,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2022_23,IFSY,126,Fundamentals of Comp Sci,50,pass,,,20,AUT,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2022_23,IFSY,129,Object Oriented Programming,43,pass,,,20,SPR,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2022_23,IFSY,130,Web Technologies,60,pass,,,20,SPR,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2022_23,IFSY,133,System Architecture,45,pass,,,20,AUT,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2023_24,IFSY,258,Software Engineering and Development,54,pass,,,40,FYR,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2023_24,IFSY,259,C++ Programming,8,fail,11,fail,20,AUT,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2023_24,IFSY,260,Information Computation,0,absent,11,fail,20,SPR,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2023_24,IFSY,262,Artificial Intelligent Systems,51,pass,,,20,SPR,F,L1
+Medina,Joseph,22-IFSY-0693089,AY2023_24,IFSY,265,Programming for Business Analytics,45,pass,,,20,AUT,F,L1
+Mendoza,Stephanie,23-BSAS-9004970,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,70,pass,,,20,AUT,F,L1
+Mendoza,Stephanie,23-BSAS-9004970,AY2023_24,BSAS,109,Organisational Behaviour Analysis,61,pass,,,20,AUT,F,L1
+Mendoza,Stephanie,23-BSAS-9004970,AY2023_24,BSAS,113,Leading with Statistics,68,pass,,,20,SPR,F,L1
+Mendoza,Stephanie,23-BSAS-9004970,AY2023_24,IFSY,123,Database Fundamentals,71,pass,,,20,SPR,F,L1
+Mendoza,Stephanie,23-BSAS-9004970,AY2023_24,IFSY,124,Programming and Systems,65,pass,,,40,FYR,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2021_22,IFSY,123,Database Fundamentals,71,pass,,,20,SPR,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2021_22,IFSY,125,Procedural Programming,54,pass,,,20,AUT,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2021_22,IFSY,126,Fundamentals of Comp Sci,44,pass,,,20,AUT,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2021_22,IFSY,129,Object Oriented Programming,33,fail,50,pass capped,20,SPR,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2021_22,IFSY,130,Web Technologies,64,pass,,,20,SPR,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2021_22,IFSY,133,System Architecture,53,pass,,,20,AUT,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2022_23,IFSY,256,Systems Security,45,pass,,,20,SPR,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2022_23,IFSY,258,Software Engineering and Development,50,pass,,,40,FYR,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2022_23,IFSY,259,C++ Programming,28,fail,12,fail,20,AUT,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2022_23,IFSY,260,Information Computation,14,fail,18,fail,20,SPR,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2022_23,IFSY,265,Programming for Business Analytics,50,pass,,,20,AUT,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2023_24,IFSY,259,C++ Programming,0,excused,41,pass capped,20,AUT,F,L1
+Meyer,Hannah,21-IFSY-7333783,AY2023_24,IFSY,260,Information Computation,56,pass capped,,,20,SPR,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2022_23,IFSY,123,Database Fundamentals,40,pass,,,20,SPR,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2022_23,IFSY,126,Fundamentals of Comp Sci,51,pass,,,20,AUT,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2022_23,IFSY,127,Programming I,40,pass,,,20,AUT,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2022_23,IFSY,130,Web Technologies,11,fail,56,pass capped,20,SPR,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2022_23,IFSY,132,System Security Principles,47,pass,,,20,SPR,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2022_23,IFSY,133,System Architecture,59,pass,,,20,AUT,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2023_24,IFSY,258,Software Engineering and Development,48,pass,,,40,FYR,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2023_24,IFSY,259,C++ Programming,18,fail,0,absent,20,AUT,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2023_24,IFSY,260,Information Computation,38,fail,0,absent,20,SPR,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2023_24,IFSY,262,Artificial Intelligent Systems,65,pass,,,20,SPR,F,L1
+Miller,Amanda,22-IFSY-1713101,AY2023_24,IFSY,265,Programming for Business Analytics,78,pass,,,20,AUT,F,L1
+Mills,Justin,22-IFSY-9743924,AY2022_23,IFSY,123,Database Fundamentals,55,pass,,,20,SPR,F,L1
+Mills,Justin,22-IFSY-9743924,AY2022_23,IFSY,126,Fundamentals of Comp Sci,53,pass,,,20,AUT,F,L1
+Mills,Justin,22-IFSY-9743924,AY2022_23,IFSY,127,Programming I,40,pass,,,20,AUT,F,L1
+Mills,Justin,22-IFSY-9743924,AY2022_23,IFSY,130,Web Technologies,26,fail,65,pass capped,20,SPR,F,L1
+Mills,Justin,22-IFSY-9743924,AY2022_23,IFSY,131,Design Patterns in Software,50,pass,,,20,SPR,F,L1
+Mills,Justin,22-IFSY-9743924,AY2022_23,IFSY,133,System Architecture,44,pass,,,20,AUT,F,L1
+Mills,Justin,22-IFSY-9743924,AY2023_24,IFSY,258,Software Engineering and Development,65,pass,,,40,FYR,F,L1
+Mills,Justin,22-IFSY-9743924,AY2023_24,IFSY,259,C++ Programming,47,pass,,,20,AUT,F,L1
+Mills,Justin,22-IFSY-9743924,AY2023_24,IFSY,260,Information Computation,51,pass,,,20,SPR,F,L1
+Mills,Justin,22-IFSY-9743924,AY2023_24,IFSY,262,Artificial Intelligent Systems,68,pass,,,20,SPR,F,L1
+Mills,Justin,22-IFSY-9743924,AY2023_24,IFSY,265,Programming for Business Analytics,79,pass,,,20,AUT,F,L1
+Mitchell,Megan,23-BSAS-7004710,AY23_24,MIND,108,Psychology Fundamentals,63,pass,,,40,FYR,F,L1
+Mitchell,Megan,23-BSAS-7004710,AY23_24,MIND,109,Methods in Psychology,63,pass,,,40,FYR,F,L1
+Mitchell,Megan,23-BSAS-7004710,AY23_24,MIND,110,Psychology I,71,pass,,,40,FYR,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2020_21,IFSY,123,Database Fundamentals,58,pass,,,20,SPR,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2020_21,IFSY,125,Procedural Programming,62,pass,,,20,AUT,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2020_21,IFSY,126,Fundamentals of Comp Sci,44,pass,,,20,AUT,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2020_21,IFSY,129,Object Oriented Programming,23,fail,41,pass capped,20,SPR,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2020_21,IFSY,130,Web Technologies,0,fail,0,absent,20,SPR,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2020_21,IFSY,133,System Architecture,52,pass,,,20,AUT,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2021_22,IFSY,130,Web Technologies,14,fail,58,pass capped,20,SPR,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2021_22,IFSY,258,Software Engineering and Development,44,pass,,,40,FYR,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2021_22,IFSY,259,C++ Programming,53,pass,,,20,AUT,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2021_22,IFSY,260,Information Computation,35,fail,32,fail,20,SPR,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2021_22,IFSY,262,Artificial Intelligent Systems,1,fail,0,fail,20,SPR,F,L1
+Moore,Ashley,20-IFSY-5043554,AY2021_22,IFSY,265,Programming for Business Analytics,78,pass,,,20,AUT,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2019_20,IFSY,123,Database Fundamentals,77,pass,,,20,SPR,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2019_20,IFSY,125,Procedural Programming,52,pass,,,20,AUT,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2019_20,IFSY,126,Fundamentals of Comp Sci,74,pass,,,20,AUT,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2019_20,IFSY,129,Object Oriented Programming,58,pass,,,20,SPR,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2019_20,IFSY,130,Web Technologies,68,pass,,,20,SPR,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2019_20,IFSY,133,System Architecture,72,pass,,,20,AUT,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2020_21,IFSY,211,Computing Practice,74,pass,,,10,AUT,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2020_21,IFSY,258,Software Engineering and Development,74,pass,,,40,FYR,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2020_21,IFSY,259,C++ Programming,61,pass,,,20,AUT,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2020_21,IFSY,260,Information Computation,57,pass,,,20,SPR,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2020_21,IFSY,264,Transferrable Skills for IT,78,pass,,,10,AUT,F,L1
+Morales,Victoria,19-IFSY-8382888,AY2020_21,IFSY,261,Networks and Architecture,68,pass,,,20,SPR,F,L1
+Moreno,Katherine,23-BSAS-7034773,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,56,pass,,,20,AUT,F,L1
+Moreno,Katherine,23-BSAS-7034773,AY2023_24,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Moreno,Katherine,23-BSAS-7034773,AY2023_24,BSAS,112,Business Analytics,57,pass,,,20,SPR,F,L1
+Moreno,Katherine,23-BSAS-7034773,AY2023_24,IFSY,123,Database Fundamentals,55,pass,,,20,SPR,F,L1
+Moreno,Katherine,23-BSAS-7034773,AY2023_24,IFSY,124,Programming and Systems,64,pass,,,40,FYR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,57,pass,,,20,AUT,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2023_24,BSAS,109,Organisational Behaviour Analysis,65,pass,,,20,AUT,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2023_24,BSAS,113,Leading with Statistics,70,pass,,,20,SPR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2021_22,IFSY,123,Database Fundamentals,60,pass,,,20,SPR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2021_22,IFSY,125,Procedural Programming,56,pass,,,20,AUT,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2021_22,IFSY,126,Fundamentals of Comp Sci,46,pass,,,20,AUT,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2021_22,IFSY,129,Object Oriented Programming,32,fail,29,fail,20,SPR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2021_22,IFSY,130,Web Technologies,46,pass,,,20,SPR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2021_22,IFSY,133,System Architecture,29,fail,41,pass capped,20,AUT,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2022_23,IFSY,129,Object Oriented Programming,0,absent,0,absent,20,SPR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2022_23,IFSY,258,Software Engineering and Development,24,fail,0,absent,40,FYR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2022_23,IFSY,259,C++ Programming,1,fail,0,absent,20,AUT,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2022_23,IFSY,260,Information Computation,0,absent,0,absent,20,SPR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2022_23,IFSY,262,Artificial Intelligent Systems,0,absent,0,absent,20,SPR,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2022_23,IFSY,265,Programming for Business Analytics,66,pass,,,20,AUT,F,L1
+Morgan,Tyler,21-BSAS-9343934,AY2023_24,IFSY,124,Programming and Systems,80,pass,,,40,FYR,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,29,fail,40,pass capped,20,AUT,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2022_23,BSAS,109,Organisational Behaviour Analysis,57,pass,,,20,AUT,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2022_23,BSAS,113,Leading with Statistics,54,pass,,,20,SPR,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2023_24,BSAS,211,International Business Analysis,54,pass,,,20,AUT,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2023_24,BSAS,219,Leading with Statistics,40,pass,,,20,SPR,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2023_24,BSAS,227,Contemporary Operations,56,pass,,,20,SPR,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2022_23,IFSY,123,Database Fundamentals,31,fail,35,fail,20,SPR,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2022_23,IFSY,124,Programming and Systems,45,pass,,,40,FYR,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2023_24,IFSY,123,Database Fundamentals,49,pass capped,,,20,SPR,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2023_24,IFSY,254,HCI Research,47,pass,,,20,SPR,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2023_24,IFSY,257,Modern App Programming,46,pass,,,20,AUT,F,L1
+Morris,Stephanie,22-BSAS-5703520,AY2023_24,IFSY,265,Programming for Business Analytics,72,pass,,,20,AUT,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2018_19,IFSY,109,Software Engineering Fundamentals,51,pass,,,20,SPR,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2018_19,IFSY,117,Reasoning for Problem Solving,62,pass,,,20,AUT,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2018_19,IFSY,120,Programming,40,pass,,,40,FYR,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2018_19,IFSY,123,Database Fundamentals,59,pass,,,20,SPR,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2018_19,IFSY,133,System Architecture,53,pass,,,20,AUT,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2019_20,IFSY,242,Information Modelling,64,pass,,,10,AUT,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2020_21,IFSY,211,Computing Practice,62,pass,,,10,AUT,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2020_21,IFSY,258,Software Engineering and Development,62,pass,,,40,FYR,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2020_21,IFSY,259,C++ Programming,60,pass,,,20,AUT,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2020_21,IFSY,260,Information Computation,60,pass,,,20,SPR,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2020_21,IFSY,256,Systems Security,65,pass,,,20,SPR,F,L1
+Murphy,Megan,18-IFSY-8122892,AY2020_21,IFSY,264,Transferrable Skills for IT,70,pass,,,10,AUT,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2020_21,IFSY,123,Database Fundamentals,80,pass,,,20,SPR,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2020_21,IFSY,126,Fundamentals of Comp Sci,79,pass,,,20,AUT,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2020_21,IFSY,127,Programming I,40,pass,,,20,AUT,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2020_21,IFSY,130,Web Technologies,80,pass,,,20,SPR,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2020_21,IFSY,131,Design Patterns in Software,59,pass,,,20,SPR,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2020_21,IFSY,133,System Architecture,63,pass,,,20,AUT,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2021_22,IFSY,258,Software Engineering and Development,55,pass,,,40,FYR,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2021_22,IFSY,259,C++ Programming,56,pass,,,20,AUT,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2021_22,IFSY,260,Information Computation,41,pass,,,20,SPR,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2021_22,IFSY,262,Artificial Intelligent Systems,37,fail,0,fail,20,SPR,F,L1
+Murray,Elizabeth,20-IFSY-9902900,AY2021_22,IFSY,265,Programming for Business Analytics,72,pass,,,20,AUT,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,49,pass,,,20,AUT,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2022_23,BSAS,109,Organisational Behaviour Analysis,51,pass,,,20,AUT,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2021_22,IFSY,123,Database Fundamentals,21,fail,0,absent,20,SPR,F,L1
+Myers,Katherine,21-BSAS-8293869,AY22_23,FINA,107,Economics for Business,0,absent,0,absent,20,SPR,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2021_22,IFSY,125,Procedural Programming,32,fail,0,absent,20,AUT,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2021_22,IFSY,126,Fundamentals of Comp Sci,28,fail,0,absent,20,AUT,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2021_22,IFSY,129,Object Oriented Programming,25,fail,0,absent,20,SPR,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2021_22,IFSY,131,Design Patterns in Software,4,fail,0,absent,20,SPR,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2021_22,IFSY,133,System Architecture,30,fail,29,fail,20,AUT,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2022_23,IFSY,123,Database Fundamentals,11,fail,0,absent,20,SPR,F,L1
+Myers,Katherine,21-BSAS-8293869,AY2022_23,IFSY,124,Programming and Systems,0,absent,0,fail,40,FYR,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2022_23,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2022_23,IFSY,126,Fundamentals of Comp Sci,59,pass,,,20,AUT,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2022_23,IFSY,127,Programming I,71,pass,,,20,AUT,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2022_23,IFSY,131,Design Patterns in Software,63,pass,,,20,SPR,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2022_23,IFSY,132,System Security Principles,49,pass,,,20,SPR,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2022_23,IFSY,133,System Architecture,52,pass,,,20,AUT,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2023_24,IFSY,258,Software Engineering and Development,55,pass,,,40,FYR,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2023_24,IFSY,259,C++ Programming,82,pass,,,20,AUT,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2023_24,IFSY,260,Information Computation,70,pass,,,20,SPR,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2023_24,IFSY,262,Artificial Intelligent Systems,70,pass,,,20,SPR,F,L1
+Nelson,Lauren,22-IFSY-0703040,AY2023_24,IFSY,265,Programming for Business Analytics,73,pass,,,20,AUT,F,L1
+Nichols,Justin,21-IFSY-5293589,AY2022_23,IFSY,123,Database Fundamentals,33,fail,32,fail,20,SPR,F,L1
+Nichols,Justin,21-IFSY-5293589,AY2022_23,IFSY,125,Procedural Programming,23,fail,47,pass capped,20,AUT,F,L1
+Nichols,Justin,21-IFSY-5293589,AY2022_23,IFSY,126,Fundamentals of Comp Sci,42,pass,,,20,AUT,F,L1
+Nichols,Justin,21-IFSY-5293589,AY2022_23,IFSY,129,Object Oriented Programming,11,fail,29,fail,20,SPR,F,L1
+Nichols,Justin,21-IFSY-5293589,AY2022_23,IFSY,131,Design Patterns in Software,47,pass,,,20,SPR,F,L1
+Nichols,Justin,21-IFSY-5293589,AY2022_23,IFSY,133,System Architecture,36,fail,43,pass capped,20,AUT,F,L1
+Nichols,Justin,21-IFSY-5293589,AY2023_24,IFSY,123,Database Fundamentals,57,pass capped,,,20,SPR,F,L1
+Nichols,Justin,21-IFSY-5293589,AY2023_24,IFSY,129,Object Oriented Programming,33,fail,40,pass capped,20,SPR,F,L1
+Olson,Stephanie,23-IFSY-4770417,AY23_24,NUMS,111,Algebra Foundations,0,excused,54,pass,30,FYR,F,L1
+Olson,Stephanie,23-IFSY-4770417,AY23_24,STAT,120,Probability & Statistics I,66,pass,,,30,FYR,F,L1
+Olson,Stephanie,23-IFSY-4770417,AY2023_24,IFSY,123,Database Fundamentals,72,pass,,,20,SPR,F,L1
+Olson,Stephanie,23-IFSY-4770417,AY2023_24,IFSY,125,Procedural Programming,75,pass,,,20,AUT,F,L1
+Olson,Stephanie,23-IFSY-4770417,AY2023_24,IFSY,129,Object Oriented Programming,61,pass,,,20,SPR,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2022_23,IFSY,123,Database Fundamentals,42,pass,,,20,SPR,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2022_23,IFSY,125,Procedural Programming,12,fail,0,absent,20,AUT,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2022_23,IFSY,126,Fundamentals of Comp Sci,39,fail,0,absent,20,AUT,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2022_23,IFSY,129,Object Oriented Programming,11,fail,0,absent,20,SPR,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2022_23,IFSY,130,Web Technologies,38,fail,0,absent,20,SPR,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2022_23,IFSY,133,System Architecture,33,fail,0,absent,20,AUT,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2023_24,IFSY,125,Procedural Programming,36,fail,0,absent,20,AUT,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2023_24,IFSY,126,Fundamentals of Comp Sci,51,pass capped,,,20,AUT,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2023_24,IFSY,129,Object Oriented Programming,50,pass capped,,,20,SPR,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2023_24,IFSY,130,Web Technologies,17,fail,0,fail,20,SPR,F,L1
+Ortiz,Stephanie,22-BSAS-0763026,AY2023_24,IFSY,133,System Architecture,33,fail,0,absent,20,AUT,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2022_23,IFSY,123,Database Fundamentals,45,pass,,,20,SPR,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2022_23,IFSY,125,Procedural Programming,62,pass,,,20,AUT,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2022_23,IFSY,126,Fundamentals of Comp Sci,67,pass,,,20,AUT,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2022_23,IFSY,129,Object Oriented Programming,55,pass,,,20,SPR,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2022_23,IFSY,132,System Security Principles,69,pass,,,20,SPR,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2022_23,IFSY,133,System Architecture,61,pass,,,20,AUT,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2023_24,IFSY,258,Software Engineering and Development,76,pass,,,40,FYR,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2023_24,IFSY,259,C++ Programming,80,pass,,,20,AUT,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2023_24,IFSY,260,Information Computation,48,pass,,,20,SPR,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2023_24,IFSY,262,Artificial Intelligent Systems,70,pass,,,20,SPR,F,L1
+Owens,Brandon,21-IFSY-3343374,AY2023_24,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Palmer,William,21-IFSY-5373537,AY2021_22,IFSY,123,Database Fundamentals,63,pass,,,20,SPR,F,L1
+Palmer,William,21-IFSY-5373537,AY2021_22,IFSY,125,Procedural Programming,47,pass,,,20,AUT,F,L1
+Palmer,William,21-IFSY-5373537,AY2021_22,IFSY,126,Fundamentals of Comp Sci,52,pass,,,20,AUT,F,L1
+Palmer,William,21-IFSY-5373537,AY2021_22,IFSY,129,Object Oriented Programming,31,fail,44,pass capped,20,SPR,F,L1
+Palmer,William,21-IFSY-5373537,AY2021_22,IFSY,130,Web Technologies,68,pass,,,20,SPR,F,L1
+Palmer,William,21-IFSY-5373537,AY2021_22,IFSY,133,System Architecture,30,fail,55,pass capped,20,AUT,F,L1
+Palmer,William,21-IFSY-5373537,AY2022_23,IFSY,258,Software Engineering and Development,60,pass,,,40,FYR,F,L1
+Palmer,William,21-IFSY-5373537,AY2022_23,IFSY,259,C++ Programming,0,excused,7,fail,20,AUT,F,L1
+Palmer,William,21-IFSY-5373537,AY2022_23,IFSY,260,Information Computation,40,pass,,,20,SPR,F,L1
+Palmer,William,21-IFSY-5373537,AY2022_23,IFSY,262,Artificial Intelligent Systems,20,fail,33,fail,20,SPR,F,L1
+Palmer,William,21-IFSY-5373537,AY2022_23,IFSY,265,Programming for Business Analytics,61,pass,,,20,AUT,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2020_21,BSAS,101,Introductory to Finance Theory,35,fail,,,20,AUT,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2021_22,IFSY,123,Database Fundamentals,77,pass,,,20,SPR,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2021_22,IFSY,125,Procedural Programming,64,pass,,,20,AUT,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2021_22,IFSY,126,Fundamentals of Comp Sci,56,pass,,,20,AUT,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2021_22,IFSY,129,Object Oriented Programming,41,pass,,,20,SPR,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2021_22,IFSY,131,Design Patterns in Software,0,excused,44,pass,20,SPR,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2021_22,IFSY,133,System Architecture,54,pass capped,,,20,AUT,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2022_23,IFSY,258,Software Engineering and Development,0,fail,48,pass capped,40,FYR,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2022_23,IFSY,259,C++ Programming,0,excused,0,excused,20,AUT,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2022_23,IFSY,260,Information Computation,0,absent,0,excused,20,SPR,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2022_23,IFSY,262,Artificial Intelligent Systems,0,absent,43,pass capped,20,SPR,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2022_23,IFSY,265,Programming for Business Analytics,20,fail,65,pass capped,20,AUT,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2023_24,IFSY,259,C++ Programming,0,fail,0,absent,20,AUT,F,L1
+Parker,Elizabeth,20-IFSY-2640254,AY2023_24,IFSY,260,Information Computation,0,absent,33,fail,20,SPR,F,L1
+Patel,Daniel,22-IFSY-4153485,AY2022_23,IFSY,256,Systems Security,51,pass,,,20,SPR,F,L2
+Patel,Daniel,22-IFSY-4153485,AY2022_23,IFSY,258,Software Engineering and Development,17,fail,36,fail,40,FYR,F,L2
+Patel,Daniel,22-IFSY-4153485,AY2022_23,IFSY,259,C++ Programming,64,pass,,,20,AUT,F,L2
+Patel,Daniel,22-IFSY-4153485,AY2022_23,IFSY,260,Information Computation,81,pass,,,20,SPR,F,L2
+Patel,Daniel,22-IFSY-4153485,AY2022_23,IFSY,265,Programming for Business Analytics,54,pass,,,20,AUT,F,L2
+Patel,Daniel,22-IFSY-4153485,AY2023_24,IFSY,258,Software Engineering and Development,56,pass capped,,,40,FYR,F,L2
+Patterson,Justin,21-IFSY-0942004,AY2021_22,IFSY,123,Database Fundamentals,50,pass,,,20,SPR,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2021_22,IFSY,125,Procedural Programming,65,pass,,,20,AUT,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2021_22,IFSY,126,Fundamentals of Comp Sci,54,pass,,,20,AUT,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2021_22,IFSY,129,Object Oriented Programming,40,pass,,,20,SPR,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2021_22,IFSY,130,Web Technologies,70,pass,,,20,SPR,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2021_22,IFSY,133,System Architecture,49,pass,,,20,AUT,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2022_23,IFSY,256,Systems Security,48,pass,,,20,SPR,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2022_23,IFSY,258,Software Engineering and Development,78,pass,,,40,FYR,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2022_23,IFSY,259,C++ Programming,0,excused,29,fail,20,AUT,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2022_23,IFSY,260,Information Computation,47,pass,,,20,SPR,F,L1
+Patterson,Justin,21-IFSY-0942004,AY2022_23,IFSY,265,Programming for Business Analytics,91,pass,,,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,0,absent,48,pass capped,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2022_23,BSAS,109,Organisational Behaviour Analysis,21,fail,48,pass capped,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2022_23,BSAS,113,Leading with Statistics,56,pass,,,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2023_24,BSAS,213,Human Resource Analytics,14,fail,62,pass,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2023_24,BSAS,219,Leading with Statistics,63,pass,,,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2023_24,BSAS,227,Contemporary Operations,0,absent,48,pass capped,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2020_21,IFSY,123,Database Fundamentals,0,fail,,,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2020_21,IFSY,126,Fundamentals of Comp Sci,0,fail,48,pass capped,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2020_21,IFSY,127,Programming I,0,absent,,,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2020_21,IFSY,130,Web Technologies,0,fail,0,absent,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2020_21,IFSY,131,Design Patterns in Software,17,fail,0,absent,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2020_21,IFSY,133,System Architecture,0,absent,,,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2021_22,IFSY,123,Database Fundamentals,22,fail,64,pass capped,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2021_22,IFSY,127,Programming I,0,absent,42,pass capped,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2021_22,IFSY,130,Web Technologies,0,fail,0,absent,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2021_22,IFSY,131,Design Patterns in Software,0,fail,36,fail,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2021_22,IFSY,133,System Architecture,0,absent,76,pass capped,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2022_23,IFSY,124,Programming and Systems,9,fail,65,pass capped,40,FYR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2023_24,IFSY,254,HCI Research,60,pass,,,20,SPR,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2023_24,IFSY,257,Modern App Programming,13,fail,,,20,AUT,F,L1
+Payne,Joseph,21-BSAS-3962396,AY2023_24,IFSY,265,Programming for Business Analytics,67,pass,,,20,AUT,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,66,pass,,,20,AUT,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2021_22,BSAS,109,Organisational Behaviour Analysis,68,pass,,,20,AUT,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2021_22,BSAS,113,Leading with Statistics,58,pass,,,20,SPR,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2022_23,BSAS,205,Operations Management Data,58,pass,,,20,SPR,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2022_23,BSAS,213,Human Resource Analytics,63,pass,,,20,AUT,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2022_23,BSAS,219,Leading with Statistics,65,pass,,,20,SPR,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2019_20,IFSY,123,Database Fundamentals,37,fail,40,pass,20,SPR,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2019_20,IFSY,125,Procedural Programming,34,fail,68,pass capped,20,AUT,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2019_20,IFSY,126,Fundamentals of Comp Sci,27,fail,55,pass capped,20,AUT,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2019_20,IFSY,129,Object Oriented Programming,40,pass,,,20,SPR,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2019_20,IFSY,130,Web Technologies,52,pass,,,20,SPR,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2019_20,IFSY,133,System Architecture,52,pass,,,20,AUT,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2020_21,IFSY,125,Procedural Programming,65,pass,,,20,AUT,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2020_21,IFSY,126,Fundamentals of Comp Sci,53,pass,,,20,AUT,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2020_21,IFSY,133,System Architecture,41,pass,,,20,AUT,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2020_21,IFSY,211,Computing Practice,68,pass,,,10,AUT,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2020_21,IFSY,258,Software Engineering and Development,58,pass,,,40,FYR,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2020_21,IFSY,259,C++ Programming,0,excused,0,excused,20,AUT,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2020_21,IFSY,260,Information Computation,0,excused,0,excused,20,SPR,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2020_21,IFSY,264,Transferrable Skills for IT,75,pass,,,10,AUT,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2020_21,IFSY,256,Systems Security,56,pass,,,20,SPR,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2021_22,IFSY,123,Database Fundamentals,64,pass,,,20,SPR,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2021_22,IFSY,124,Programming and Systems,53,pass,,,40,FYR,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2021_22,IFSY,259,C++ Programming,0,absent,22,fail,20,AUT,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2021_22,IFSY,260,Information Computation,7,fail,24,fail,20,SPR,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2022_23,IFSY,254,HCI Research,38,fail,67,pass capped,20,SPR,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2022_23,IFSY,257,Modern App Programming,74,pass,,,20,AUT,F,L1
+Perez,Amanda,20-BSAS-0772027,AY2022_23,IFSY,265,Programming for Business Analytics,76,pass,,,20,AUT,F,L1
+Perez,Amanda,19-IFSY-0612011,AY2023_24,IFSY,259,C++ Programming,0,fail,15,fail,20,AUT,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2021_22,IFSY,123,Database Fundamentals,90,pass,,,20,SPR,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2021_22,IFSY,125,Procedural Programming,88,pass,,,20,AUT,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2021_22,IFSY,126,Fundamentals of Comp Sci,94,pass,,,20,AUT,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2021_22,IFSY,129,Object Oriented Programming,95,pass,,,20,SPR,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2021_22,IFSY,130,Web Technologies,76,pass,,,20,SPR,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2021_22,IFSY,133,System Architecture,99,pass,,,20,AUT,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2022_23,IFSY,258,Software Engineering and Development,98,pass,,,40,FYR,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2022_23,IFSY,259,C++ Programming,95,pass,,,20,AUT,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2022_23,IFSY,260,Information Computation,97,pass,,,20,SPR,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2022_23,IFSY,262,Artificial Intelligent Systems,98,pass,,,20,SPR,F,L1
+Perry,Tyler,21-IFSY-7223792,AY2022_23,IFSY,265,Programming for Business Analytics,83,pass,,,20,AUT,F,L1
+Peters,Abigail,21-IFSY-7523792,AY2022_23,IFSY,258,Software Engineering and Development,53,pass,,,40,FYR,F,L2
+Peters,Abigail,21-IFSY-7523792,AY2022_23,IFSY,259,C++ Programming,0,excused,71,pass,20,AUT,F,L2
+Peters,Abigail,21-IFSY-7523792,AY2022_23,IFSY,260,Information Computation,0,excused,37,fail,20,SPR,F,L2
+Peters,Abigail,21-IFSY-7523792,AY2022_23,IFSY,262,Artificial Intelligent Systems,65,pass,,,20,SPR,F,L2
+Peters,Abigail,21-IFSY-7523792,AY2022_23,IFSY,265,Programming for Business Analytics,82,pass,,,20,AUT,F,L2
+Phillips,Justin,20-BSAS-0902060,AY2020_21,BSAS,102,Fundamentals of Accounting Analysis,61,pass,,,20,AUT,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2020_21,BSAS,109,Organisational Behaviour Analysis,57,pass,,,20,AUT,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2020_21,BSAS,113,Leading with Statistics,51,pass,,,20,SPR,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2021_22,BSAS,205,Operations Management Data,0,excused,0,absent,20,SPR,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2021_22,BSAS,211,International Business Analysis,66,pass,,,20,AUT,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2021_22,BSAS,219,Leading with Statistics,55,pass,,,20,SPR,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2020_21,IFSY,123,Database Fundamentals,61,pass,,,20,SPR,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2020_21,IFSY,124,Programming and Systems,62,pass,,,40,FYR,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2021_22,IFSY,254,HCI Research,45,pass,,,20,SPR,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2021_22,IFSY,257,Modern App Programming,40,pass,,,20,AUT,F,L1
+Phillips,Justin,20-BSAS-0902060,AY2021_22,IFSY,265,Programming for Business Analytics,75,pass,,,20,AUT,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2022_23,IFSY,123,Database Fundamentals,60,pass,,,20,SPR,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2022_23,IFSY,126,Fundamentals of Comp Sci,47,pass,,,20,AUT,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2022_23,IFSY,127,Programming I,34,fail,42,pass capped,20,AUT,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2022_23,IFSY,131,Design Patterns in Software,65,pass,,,20,SPR,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2022_23,IFSY,132,System Security Principles,44,pass,,,20,SPR,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2022_23,IFSY,133,System Architecture,56,pass,,,20,AUT,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2023_24,IFSY,256,Systems Security,47,pass,,,20,SPR,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2023_24,IFSY,258,Software Engineering and Development,61,pass,,,40,FYR,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2023_24,IFSY,259,C++ Programming,15,fail,18,fail,20,AUT,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2023_24,IFSY,260,Information Computation,33,fail,35,fail,20,SPR,F,L1
+Pierce,Joseph,22-IFSY-4673477,AY2023_24,IFSY,265,Programming for Business Analytics,59,pass,,,20,AUT,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2020_21,IFSY,211,Computing Practice,0,fail,0,excused,10,AUT,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2020_21,IFSY,258,Software Engineering and Development,29,fail,0,excused,40,FYR,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2020_21,IFSY,259,C++ Programming,6,fail,0,excused,20,AUT,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2020_21,IFSY,260,Information Computation,0,absent,0,excused,20,SPR,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2020_21,IFSY,264,Transferrable Skills for IT,0,fail,0,excused,10,AUT,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2020_21,IFSY,256,Systems Security,0,absent,48,pass capped,20,SPR,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2021_22,IFSY,258,Software Engineering and Development,0,fail,0,absent,40,FYR,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2021_22,IFSY,259,C++ Programming,55,pass,,,20,AUT,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2021_22,IFSY,260,Information Computation,0,absent,33,fail,20,SPR,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2021_22,IFSY,265,Programming for Business Analytics,51,pass,,,20,AUT,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2022_23,IFSY,258,Software Engineering and Development,0,fail,35,fail,40,FYR,F,L1
+Porter,Lauren,19-IFSY-6832683,AY2022_23,IFSY,260,Information Computation,45,pass capped,,,20,SPR,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,38,fail,49,pass capped,20,AUT,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2022_23,BSAS,109,Organisational Behaviour Analysis,63,pass,,,20,AUT,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2022_23,BSAS,113,Leading with Statistics,58,pass,,,20,SPR,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2023_24,BSAS,211,International Business Analysis,60,pass,,,20,AUT,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2023_24,BSAS,219,Leading with Statistics,68,pass,,,20,SPR,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2023_24,BSAS,227,Contemporary Operations,56,pass,,,20,SPR,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2022_23,IFSY,123,Database Fundamentals,43,pass,,,20,SPR,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2022_23,IFSY,124,Programming and Systems,54,pass,,,40,FYR,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2023_24,IFSY,254,HCI Research,63,pass,,,20,SPR,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2023_24,IFSY,257,Modern App Programming,32,fail,,,20,AUT,F,L1
+Powell,Victoria,22-BSAS-8663896,AY2023_24,IFSY,265,Programming for Business Analytics,73,pass,,,20,AUT,F,L1
+Price,Samuel,21-BSAS-9273977,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,61,pass,,,20,AUT,F,L1
+Price,Samuel,21-BSAS-9273977,AY2021_22,BSAS,109,Organisational Behaviour Analysis,66,pass,,,20,AUT,F,L1
+Price,Samuel,21-BSAS-9273977,AY2021_22,BSAS,113,Leading with Statistics,52,pass,,,20,SPR,F,L1
+Price,Samuel,21-BSAS-9273977,AY2022_23,BSAS,205,Operations Management Data,62,pass,,,20,SPR,F,L1
+Price,Samuel,21-BSAS-9273977,AY2022_23,BSAS,209,Data and Statistics,35,fail,35,fail,20,AUT,F,L1
+Price,Samuel,21-BSAS-9273977,AY2022_23,BSAS,219,Leading with Statistics,58,pass,,,20,SPR,F,L1
+Price,Samuel,21-BSAS-9273977,AY2021_22,IFSY,123,Database Fundamentals,68,pass,,,20,SPR,F,L1
+Price,Samuel,21-BSAS-9273977,AY2021_22,IFSY,124,Programming and Systems,51,pass,,,40,FYR,F,L1
+Price,Samuel,21-BSAS-9273977,AY2022_23,IFSY,254,HCI Research,62,pass,,,20,SPR,F,L1
+Price,Samuel,21-BSAS-9273977,AY2022_23,IFSY,257,Modern App Programming,28,fail,0,absent,20,AUT,F,L1
+Price,Samuel,21-BSAS-9273977,AY2022_23,IFSY,265,Programming for Business Analytics,71,pass,,,20,AUT,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2020_21,IFSY,123,Database Fundamentals,52,pass,,,20,SPR,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2020_21,IFSY,125,Procedural Programming,42,pass,,,20,AUT,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2020_21,IFSY,126,Fundamentals of Comp Sci,58,pass,,,20,AUT,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2020_21,IFSY,129,Object Oriented Programming,56,pass,,,20,SPR,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2020_21,IFSY,131,Design Patterns in Software,55,pass,,,20,SPR,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2020_21,IFSY,133,System Architecture,49,pass,,,20,AUT,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2021_22,IFSY,256,Systems Security,44,pass,,,20,SPR,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2021_22,IFSY,258,Software Engineering and Development,67,pass,,,40,FYR,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2021_22,IFSY,259,C++ Programming,31,fail,0,absent,20,AUT,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2021_22,IFSY,260,Information Computation,0,absent,40,pass capped,20,SPR,F,L1
+Ramos,Ryan,20-IFSY-6033693,AY2021_22,IFSY,265,Programming for Business Analytics,69,pass,,,20,AUT,F,L1
+Reed,Stephanie,23-IFSY-9004990,AY2023_24,IFSY,123,Database Fundamentals,67,pass,,,20,SPR,F,L1
+Reed,Stephanie,23-IFSY-9004990,AY2023_24,IFSY,126,Fundamentals of Comp Sci,66,pass,,,20,AUT,F,L1
+Reed,Stephanie,23-IFSY-9004990,AY2023_24,IFSY,127,Programming I,48,pass,,,20,AUT,F,L1
+Reed,Stephanie,23-IFSY-9004990,AY2023_24,IFSY,130,Web Technologies,52,pass,,,20,SPR,F,L1
+Reed,Stephanie,23-IFSY-9004990,AY2023_24,IFSY,132,System Security Principles,73,pass,,,20,SPR,F,L1
+Reed,Stephanie,23-IFSY-9004990,AY2023_24,IFSY,133,System Architecture,54,pass,,,20,AUT,F,L1
+Reyes,William,19-IFSY-8672887,AY2019_20,IFSY,123,Database Fundamentals,73,pass,,,20,SPR,F,L1
+Reyes,William,19-IFSY-8672887,AY2019_20,IFSY,126,Fundamentals of Comp Sci,63,pass,,,20,AUT,F,L1
+Reyes,William,19-IFSY-8672887,AY2019_20,IFSY,127,Programming I,56,pass,,,20,AUT,F,L1
+Reyes,William,19-IFSY-8672887,AY2019_20,IFSY,130,Web Technologies,68,pass,,,20,SPR,F,L1
+Reyes,William,19-IFSY-8672887,AY2019_20,IFSY,131,Design Patterns in Software,89,pass,,,20,SPR,F,L1
+Reyes,William,19-IFSY-8672887,AY2019_20,IFSY,133,System Architecture,62,pass,,,20,AUT,F,L1
+Reyes,William,19-IFSY-8672887,AY2020_21,IFSY,211,Computing Practice,70,pass,,,10,AUT,F,L1
+Reyes,William,19-IFSY-8672887,AY2020_21,IFSY,258,Software Engineering and Development,59,pass,,,40,FYR,F,L1
+Reyes,William,19-IFSY-8672887,AY2020_21,IFSY,259,C++ Programming,76,pass,,,20,AUT,F,L1
+Reyes,William,19-IFSY-8672887,AY2020_21,IFSY,260,Information Computation,74,pass,,,20,SPR,F,L1
+Reyes,William,19-IFSY-8672887,AY2020_21,IFSY,262,Artificial Intelligent Systems,70,pass,,,20,SPR,F,L1
+Reyes,William,19-IFSY-8672887,AY2020_21,IFSY,264,Transferrable Skills for IT,74,pass,,,10,AUT,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,47,pass,,,20,AUT,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2022_23,BSAS,109,Organisational Behaviour Analysis,58,pass,,,20,AUT,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2022_23,BSAS,112,Business Analytics,55,pass,,,20,SPR,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2023_24,BSAS,211,International Business Analysis,57,pass,,,20,AUT,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2023_24,BSAS,219,Leading with Statistics,60,pass,,,20,SPR,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2023_24,BSAS,227,Contemporary Operations,60,pass,,,20,SPR,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2022_23,IFSY,123,Database Fundamentals,46,pass,,,20,SPR,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2022_23,IFSY,124,Programming and Systems,34,fail,40,pass capped,40,FYR,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2023_24,IFSY,254,HCI Research,68,pass,,,20,SPR,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2023_24,IFSY,257,Modern App Programming,45,pass,,,20,AUT,F,L1
+Reynolds,Brandon,22-BSAS-0653015,AY2023_24,IFSY,265,Programming for Business Analytics,53,pass,,,20,AUT,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,68,pass,,,20,AUT,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2022_23,BSAS,109,Organisational Behaviour Analysis,63,pass,,,20,AUT,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2022_23,BSAS,113,Leading with Statistics,53,pass,,,20,SPR,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2023_24,BSAS,211,International Business Analysis,54,pass,,,20,AUT,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2023_24,BSAS,219,Leading with Statistics,64,pass,,,20,SPR,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2023_24,BSAS,227,Contemporary Operations,62,pass,,,20,SPR,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2022_23,IFSY,123,Database Fundamentals,35,fail,40,pass capped,20,SPR,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2022_23,IFSY,124,Programming and Systems,42,pass,,,40,FYR,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2023_24,IFSY,254,HCI Research,57,pass,,,20,SPR,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2023_24,IFSY,257,Modern App Programming,44,pass,,,20,AUT,F,L1
+Rice,Samuel,22-BSAS-2653285,AY2023_24,IFSY,265,Programming for Business Analytics,75,pass,,,20,AUT,F,L1
+Richards,Ryan,23-IFSY-3034373,AY2023_24,IFSY,123,Database Fundamentals,38,fail,44,pass capped,20,SPR,F,L1
+Richards,Ryan,23-IFSY-3034373,AY2023_24,IFSY,125,Procedural Programming,37,fail,32,fail,20,AUT,F,L1
+Richards,Ryan,23-IFSY-3034373,AY2023_24,IFSY,126,Fundamentals of Comp Sci,49,pass,,,20,AUT,F,L1
+Richards,Ryan,23-IFSY-3034373,AY2023_24,IFSY,129,Object Oriented Programming,34,fail,0,excused,20,SPR,F,L1
+Richards,Ryan,23-IFSY-3034373,AY2023_24,IFSY,132,System Security Principles,69,pass,,,20,SPR,F,L1
+Richards,Ryan,23-IFSY-3034373,AY2023_24,IFSY,133,System Architecture,21,fail,54,pass capped,20,AUT,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2021_22,IFSY,123,Database Fundamentals,70,pass,,,20,SPR,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2021_22,IFSY,126,Fundamentals of Comp Sci,41,pass,,,20,AUT,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2021_22,IFSY,127,Programming I,62,pass,,,20,AUT,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2021_22,IFSY,130,Web Technologies,55,pass,,,20,SPR,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2021_22,IFSY,131,Design Patterns in Software,66,pass,,,20,SPR,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2021_22,IFSY,133,System Architecture,43,pass,,,20,AUT,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2022_23,IFSY,258,Software Engineering and Development,56,pass,,,40,FYR,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2022_23,IFSY,259,C++ Programming,37,fail,0,absent,20,AUT,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2022_23,IFSY,260,Information Computation,0,excused,0,absent,20,SPR,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2022_23,IFSY,262,Artificial Intelligent Systems,0,excused,63,pass,20,SPR,F,L1
+Roberts,Brian,21-IFSY-7303760,AY2022_23,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,62,pass,,,20,AUT,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2022_23,BSAS,109,Organisational Behaviour Analysis,68,pass,,,20,AUT,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2022_23,BSAS,113,Leading with Statistics,58,pass,,,20,SPR,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2023_24,BSAS,211,International Business Analysis,66,pass,,,20,AUT,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2023_24,BSAS,219,Leading with Statistics,64,pass,,,20,SPR,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2023_24,BSAS,227,Contemporary Operations,0,excused,63,pass,20,SPR,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2022_23,IFSY,123,Database Fundamentals,70,pass,,,20,SPR,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2022_23,IFSY,124,Programming and Systems,81,pass,,,40,FYR,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2023_24,IFSY,254,HCI Research,68,pass,,,20,SPR,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2023_24,IFSY,257,Modern App Programming,79,pass,,,20,AUT,F,L1
+Robertson,Stephanie,21-BSAS-5383528,AY2023_24,IFSY,265,Programming for Business Analytics,90,pass,,,20,AUT,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,54,pass,,,20,AUT,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2022_23,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2023_24,BSAS,213,Human Resource Analytics,0,absent,52,pass,20,AUT,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2023_24,BSAS,219,Leading with Statistics,67,pass,,,20,SPR,F,L1
+Robinson,Brian,22-BSAS-4803450,AY22_23,FINA,107,Economics for Business,52,pass,,,20,SPR,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2023_24,BSAS,227,Contemporary Operations,65,pass,,,20,SPR,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2022_23,IFSY,123,Database Fundamentals,31,fail,28,fail,20,SPR,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2022_23,IFSY,124,Programming and Systems,37,fail,70,pass capped,40,FYR,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2023_24,IFSY,123,Database Fundamentals,34,fail,27,fail,20,SPR,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2023_24,IFSY,254,HCI Research,66,pass,,,20,SPR,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2023_24,IFSY,257,Modern App Programming,0,absent,0,absent,20,AUT,F,L1
+Robinson,Brian,22-BSAS-4803450,AY2023_24,IFSY,265,Programming for Business Analytics,82,pass,,,20,AUT,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2021_22,IFSY,123,Database Fundamentals,87,pass,,,20,SPR,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2021_22,IFSY,126,Fundamentals of Comp Sci,83,pass,,,20,AUT,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2021_22,IFSY,127,Programming I,86,pass,,,20,AUT,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2021_22,IFSY,130,Web Technologies,79,pass,,,20,SPR,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2021_22,IFSY,131,Design Patterns in Software,72,pass,,,20,SPR,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2021_22,IFSY,133,System Architecture,85,pass,,,20,AUT,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2022_23,IFSY,258,Software Engineering and Development,61,pass,,,40,FYR,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2022_23,IFSY,259,C++ Programming,69,pass,,,20,AUT,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2022_23,IFSY,260,Information Computation,79,pass,,,20,SPR,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2022_23,IFSY,262,Artificial Intelligent Systems,67,pass,,,20,SPR,F,L1
+Rodriguez,Melissa,21-IFSY-0233033,AY2022_23,IFSY,265,Programming for Business Analytics,81,pass,,,20,AUT,F,L1
+Rogers,Stephanie,23-BSAS-0264096,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,0,excused,0,excused,20,AUT,F,L1
+Rogers,Stephanie,23-BSAS-0264096,AY2023_24,BSAS,109,Organisational Behaviour Analysis,65,pass,,,20,AUT,F,L1
+Rogers,Stephanie,23-BSAS-0264096,AY23_24,FINA,107,Economics for Business,66,pass,,,20,SPR,F,L1
+Rogers,Stephanie,23-BSAS-0264096,AY2023_24,IFSY,123,Database Fundamentals,72,pass,,,20,SPR,F,L1
+Rogers,Stephanie,23-BSAS-0264096,AY2023_24,IFSY,124,Programming and Systems,64,pass,,,40,FYR,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2020_21,BSAS,102,Fundamentals of Accounting Analysis,69,pass,,,20,AUT,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2020_21,BSAS,109,Organisational Behaviour Analysis,62,pass,,,20,AUT,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2020_21,BSAS,113,Leading with Statistics,66,pass,,,20,SPR,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2021_22,BSAS,205,Operations Management Data,58,pass,,,20,SPR,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2021_22,BSAS,213,Human Resource Analytics,57,pass,,,20,AUT,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2021_22,BSAS,219,Leading with Statistics,60,pass,,,20,SPR,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2020_21,IFSY,123,Database Fundamentals,55,pass,,,20,SPR,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2020_21,IFSY,124,Programming and Systems,75,pass,,,40,FYR,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2021_22,IFSY,254,HCI Research,56,pass,,,20,SPR,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2021_22,IFSY,257,Modern App Programming,55,pass,,,20,AUT,F,L1
+Romero,Stephanie,20-BSAS-9023992,AY2021_22,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Rose,Katherine,23-IFSY-1583158,AY2023_24,IFSY,123,Database Fundamentals,61,pass,,,20,SPR,F,L1
+Rose,Katherine,23-IFSY-1583158,AY2023_24,IFSY,125,Procedural Programming,37,fail,32,fail,20,AUT,F,L1
+Rose,Katherine,23-IFSY-1583158,AY2023_24,IFSY,126,Fundamentals of Comp Sci,54,pass,,,20,AUT,F,L1
+Rose,Katherine,23-IFSY-1583158,AY2023_24,IFSY,129,Object Oriented Programming,65,pass,,,20,SPR,F,L1
+Rose,Katherine,23-IFSY-1583158,AY2023_24,IFSY,132,System Security Principles,72,pass,,,20,SPR,F,L1
+Rose,Katherine,23-IFSY-1583158,AY2023_24,IFSY,133,System Architecture,40,pass,,,20,AUT,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2020_21,IFSY,123,Database Fundamentals,51,pass,,,20,SPR,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2020_21,IFSY,125,Procedural Programming,58,pass,,,20,AUT,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2020_21,IFSY,126,Fundamentals of Comp Sci,61,pass,,,20,AUT,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2020_21,IFSY,129,Object Oriented Programming,43,pass,,,20,SPR,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2020_21,IFSY,131,Design Patterns in Software,62,pass,,,20,SPR,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2020_21,IFSY,133,System Architecture,26,fail,66,pass capped,20,AUT,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2021_22,IFSY,256,Systems Security,45,pass,,,20,SPR,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2021_22,IFSY,258,Software Engineering and Development,53,pass,,,40,FYR,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2021_22,IFSY,259,C++ Programming,15,fail,28,fail,20,AUT,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2021_22,IFSY,260,Information Computation,41,pass,,,20,SPR,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2021_22,IFSY,265,Programming for Business Analytics,67,pass,,,20,AUT,F,L1
+Ross,Alexander,20-IFSY-4892469,AY2022_23,IFSY,259,C++ Programming,0,absent,0,absent,20,AUT,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2021_22,IFSY,123,Database Fundamentals,67,pass,,,20,SPR,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2021_22,IFSY,125,Procedural Programming,71,pass,,,20,AUT,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2021_22,IFSY,126,Fundamentals of Comp Sci,74,pass,,,20,AUT,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2021_22,IFSY,129,Object Oriented Programming,62,pass,,,20,SPR,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2021_22,IFSY,130,Web Technologies,77,pass,,,20,SPR,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2021_22,IFSY,133,System Architecture,51,pass,,,20,AUT,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2022_23,IFSY,258,Software Engineering and Development,45,pass,,,40,FYR,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2022_23,IFSY,259,C++ Programming,50,pass,,,20,AUT,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2022_23,IFSY,260,Information Computation,0,excused,66,pass,20,SPR,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2022_23,IFSY,262,Artificial Intelligent Systems,84,pass,,,20,SPR,F,L1
+Ruiz,Lauren,21-IFSY-3373367,AY2022_23,IFSY,265,Programming for Business Analytics,73,pass,,,20,AUT,F,L1
+Russell,Victoria,22-IFSY-7883778,AY2023_24,IFSY,258,Software Engineering and Development,60,pass,,,40,FYR,F,L2
+Russell,Victoria,22-IFSY-7883778,AY2023_24,IFSY,259,C++ Programming,22,fail,73,pass capped,20,AUT,F,L2
+Russell,Victoria,22-IFSY-7883778,AY2023_24,IFSY,260,Information Computation,61,pass,,,20,SPR,F,L2
+Russell,Victoria,22-IFSY-7883778,AY2023_24,IFSY,262,Artificial Intelligent Systems,73,pass,,,20,SPR,F,L2
+Russell,Victoria,22-IFSY-7883778,AY2023_24,IFSY,265,Programming for Business Analytics,86,pass,,,20,AUT,F,L2
+Ryan,Katherine,22-IFSY-3593329,AY2022_23,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2022_23,IFSY,126,Fundamentals of Comp Sci,24,fail,63,pass capped,20,AUT,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2022_23,IFSY,127,Programming I,45,pass,,,20,AUT,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2022_23,IFSY,130,Web Technologies,60,pass,,,20,SPR,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2022_23,IFSY,132,System Security Principles,65,pass,,,20,SPR,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2022_23,IFSY,133,System Architecture,58,pass,,,20,AUT,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2023_24,IFSY,256,Systems Security,58,pass,,,20,SPR,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2023_24,IFSY,258,Software Engineering and Development,53,pass,,,40,FYR,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2023_24,IFSY,259,C++ Programming,46,pass,,,20,AUT,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2023_24,IFSY,260,Information Computation,55,pass,,,20,SPR,F,L1
+Ryan,Katherine,22-IFSY-3593329,AY2023_24,IFSY,265,Programming for Business Analytics,81,pass,,,20,AUT,F,L1
+Sanchez,Melissa,23-BSAS-0004080,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,73,pass,,,20,AUT,F,L1
+Sanchez,Melissa,23-BSAS-0004080,AY2023_24,BSAS,109,Organisational Behaviour Analysis,62,pass,,,20,AUT,F,L1
+Sanchez,Melissa,23-BSAS-0004080,AY2023_24,BSAS,112,Business Analytics,61,pass,,,20,SPR,F,L1
+Sanchez,Melissa,23-BSAS-0004080,AY2023_24,IFSY,123,Database Fundamentals,57,pass,,,20,SPR,F,L1
+Sanchez,Melissa,23-BSAS-0004080,AY2023_24,IFSY,124,Programming and Systems,71,pass,,,40,FYR,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2019_20,BSAS,102,Fundamentals of Accounting Analysis,84,pass,,,20,AUT,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2019_20,BSAS,109,Organisational Behaviour Analysis,54,pass,,,20,AUT,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2019_20,BSAS,113,Leading with Statistics,68,pass,,,20,SPR,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2020_21,BSAS,205,Operations Management Data,65,pass,,,20,SPR,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2020_21,BSAS,209,Data and Statistics,0,excused,63,pass,20,AUT,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2020_21,BSAS,219,Leading with Statistics,52,pass,,,20,SPR,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2019_20,IFSY,123,Database Fundamentals,64,pass,,,20,SPR,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2019_20,IFSY,124,Programming and Systems,88,pass,,,40,FYR,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2020_21,IFSY,211,Computing Practice,65,pass,,,10,AUT,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2020_21,IFSY,254,HCI Research,61,pass,,,20,SPR,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2020_21,IFSY,257,Modern App Programming,47,pass,,,20,AUT,F,L1
+Schmidt,Nicole,19-BSAS-9762906,AY2020_21,IFSY,264,Transferrable Skills for IT,65,pass,,,10,AUT,F,L1
+Schneider,Ryan,23-IFSY-8034803,AY23_24,NUMS,111,Algebra Foundations,46,pass,,,30,FYR,F,L1
+Schneider,Ryan,23-IFSY-8034803,AY23_24,STAT,120,Probability & Statistics I,61,pass,,,30,FYR,F,L1
+Schneider,Ryan,23-IFSY-8034803,AY2023_24,IFSY,123,Database Fundamentals,63,pass,,,20,SPR,F,L1
+Schneider,Ryan,23-IFSY-8034803,AY2023_24,IFSY,125,Procedural Programming,56,pass,,,20,AUT,F,L1
+Schneider,Ryan,23-IFSY-8034803,AY2023_24,IFSY,129,Object Oriented Programming,51,pass,,,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,48,pass,,,20,AUT,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2021_22,BSAS,109,Organisational Behaviour Analysis,62,pass,,,20,AUT,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2022_23,BSAS,205,Operations Management Data,31,fail,0,fail,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2022_23,BSAS,209,Data and Statistics,0,absent,0,fail,20,AUT,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2022_23,BSAS,219,Leading with Statistics,0,absent,37,fail,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2023_24,BSAS,205,Operations Management Data,63,pass capped,,,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2023_24,BSAS,209,Data and Statistics,47,pass capped,,,20,AUT,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2023_24,BSAS,219,Leading with Statistics,60,pass capped,,,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY21_22,FINA,107,Economics for Business,58,pass,,,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2021_22,IFSY,123,Database Fundamentals,40,pass,,,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2021_22,IFSY,124,Programming and Systems,51,pass,,,40,FYR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2022_23,IFSY,254,HCI Research,0,absent,0,absent,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2022_23,IFSY,257,Modern App Programming,9,fail,0,absent,20,AUT,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2022_23,IFSY,265,Programming for Business Analytics,70,pass,,,20,AUT,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2023_24,IFSY,254,HCI Research,0,absent,0,absent,20,SPR,F,L1
+Scott,Kevin,21-BSAS-1243154,AY2023_24,IFSY,257,Modern App Programming,0,absent,0,absent,20,AUT,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,67,pass,,,20,AUT,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2021_22,BSAS,109,Organisational Behaviour Analysis,57,pass,,,20,AUT,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2021_22,BSAS,113,Leading with Statistics,60,pass,,,20,SPR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2022_23,BSAS,205,Operations Management Data,0,absent,0,fail,20,SPR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2022_23,BSAS,211,International Business Analysis,0,fail,0,fail,20,AUT,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2022_23,BSAS,219,Leading with Statistics,0,absent,0,fail,20,SPR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2023_24,BSAS,205,Operations Management Data,62,pass capped,,,20,SPR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2023_24,BSAS,211,International Business Analysis,49,pass capped,,,20,AUT,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2023_24,BSAS,219,Leading with Statistics,55,pass capped,,,20,SPR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2021_22,IFSY,123,Database Fundamentals,58,pass,,,20,SPR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2021_22,IFSY,124,Programming and Systems,51,pass,,,40,FYR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2022_23,IFSY,254,HCI Research,0,absent,0,absent,20,SPR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2022_23,IFSY,257,Modern App Programming,17,fail,0,absent,20,AUT,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2022_23,IFSY,265,Programming for Business Analytics,18,fail,0,absent,20,AUT,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2023_24,IFSY,254,HCI Research,68,pass capped,,,20,SPR,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2023_24,IFSY,257,Modern App Programming,65,pass capped,,,20,AUT,F,L1
+Shaw,Stephanie,21-BSAS-0293099,AY2023_24,IFSY,265,Programming for Business Analytics,76,pass capped,,,20,AUT,F,L1
+Simmons,Tyler,23-BSAS-6134603,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,50,pass,,,20,AUT,F,L1
+Simmons,Tyler,23-BSAS-6134603,AY2023_24,BSAS,109,Organisational Behaviour Analysis,62,pass,,,20,AUT,F,L1
+Simmons,Tyler,23-BSAS-6134603,AY2023_24,BSAS,113,Leading with Statistics,56,pass,,,20,SPR,F,L1
+Simmons,William,22-BSAS-3703380,AY2023_24,BSAS,211,International Business Analysis,52,pass,,,20,AUT,F,L1
+Simmons,William,22-BSAS-3703380,AY2023_24,BSAS,219,Leading with Statistics,0,excused,63,pass,20,SPR,F,L1
+Simmons,William,22-BSAS-3703380,AY2023_24,BSAS,227,Contemporary Operations,57,pass,,,20,SPR,F,L1
+Simmons,Tyler,23-BSAS-6134603,AY2023_24,IFSY,123,Database Fundamentals,45,pass,,,20,SPR,F,L1
+Simmons,Tyler,23-BSAS-6134603,AY2023_24,IFSY,124,Programming and Systems,60,pass,,,40,FYR,F,L1
+Simmons,William,22-BSAS-3703380,AY2023_24,IFSY,254,HCI Research,63,pass,,,20,SPR,F,L1
+Simmons,William,22-BSAS-3703380,AY2023_24,IFSY,257,Modern App Programming,32,fail,0,absent,20,AUT,F,L1
+Simmons,William,22-BSAS-3703380,AY2023_24,IFSY,265,Programming for Business Analytics,48,pass,,,20,AUT,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2021_22,IFSY,123,Database Fundamentals,67,pass,,,20,SPR,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2021_22,IFSY,125,Procedural Programming,68,pass,,,20,AUT,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2021_22,IFSY,126,Fundamentals of Comp Sci,42,pass,,,20,AUT,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2021_22,IFSY,129,Object Oriented Programming,60,pass,,,20,SPR,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2021_22,IFSY,130,Web Technologies,54,pass,,,20,SPR,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2021_22,IFSY,133,System Architecture,62,pass,,,20,AUT,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2022_23,IFSY,258,Software Engineering and Development,53,pass,,,40,FYR,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2022_23,IFSY,259,C++ Programming,30,fail,77,pass capped,20,AUT,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2022_23,IFSY,260,Information Computation,68,pass,,,20,SPR,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2022_23,IFSY,262,Artificial Intelligent Systems,60,pass,,,20,SPR,F,L1
+Simpson,Tyler,21-IFSY-2343234,AY2022_23,IFSY,265,Programming for Business Analytics,70,pass,,,20,AUT,F,L1
+Smith,Emily,23-BSAS-0104030,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,62,pass,,,20,AUT,F,L1
+Smith,Emily,23-BSAS-0104030,AY2023_24,BSAS,109,Organisational Behaviour Analysis,66,pass,,,20,AUT,F,L1
+Smith,Emily,23-BSAS-0104030,AY2023_24,BSAS,112,Business Analytics,58,pass,,,20,SPR,F,L1
+Smith,Emily,23-BSAS-0104030,AY2023_24,IFSY,123,Database Fundamentals,65,pass,,,20,SPR,F,L1
+Smith,Emily,23-BSAS-0104030,AY2023_24,IFSY,124,Programming and Systems,59,pass,,,40,FYR,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2021_22,IFSY,123,Database Fundamentals,58,pass,,,20,SPR,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2021_22,IFSY,125,Procedural Programming,61,pass,,,20,AUT,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2021_22,IFSY,126,Fundamentals of Comp Sci,63,pass,,,20,AUT,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2021_22,IFSY,129,Object Oriented Programming,40,pass,,,20,SPR,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2021_22,IFSY,130,Web Technologies,53,pass,,,20,SPR,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2021_22,IFSY,133,System Architecture,66,pass,,,20,AUT,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2022_23,IFSY,256,Systems Security,44,pass,,,20,SPR,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2022_23,IFSY,258,Software Engineering and Development,52,pass,,,40,FYR,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2022_23,IFSY,259,C++ Programming,27,fail,14,fail,20,AUT,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2022_23,IFSY,260,Information Computation,21,fail,43,pass capped,20,SPR,F,L1
+Snyder,Ryan,21-IFSY-3353325,AY2022_23,IFSY,265,Programming for Business Analytics,79,pass,,,20,AUT,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,55,pass,,,20,AUT,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2021_22,BSAS,109,Organisational Behaviour Analysis,57,pass,,,20,AUT,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2021_22,BSAS,112,Business Analytics,60,pass,,,20,SPR,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2022_23,BSAS,205,Operations Management Data,62,pass,,,20,SPR,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2022_23,BSAS,211,International Business Analysis,58,pass,,,20,AUT,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2022_23,BSAS,219,Leading with Statistics,48,pass,,,20,SPR,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2021_22,IFSY,123,Database Fundamentals,67,pass,,,20,SPR,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2021_22,IFSY,124,Programming and Systems,49,pass,,,40,FYR,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2022_23,IFSY,254,HCI Research,35,fail,47,pass capped,20,SPR,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2022_23,IFSY,257,Modern App Programming,12,fail,0,absent,20,AUT,F,L1
+Spencer,Andrew,21-BSAS-9373937,AY2022_23,IFSY,265,Programming for Business Analytics,64,pass,,,20,AUT,F,L1
+Stephens,Nicole,23-BSAS-7084788,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,67,pass,,,20,AUT,F,L1
+Stephens,Nicole,23-BSAS-7084788,AY2023_24,BSAS,109,Organisational Behaviour Analysis,56,pass,,,20,AUT,F,L1
+Stephens,Nicole,23-BSAS-7084788,AY2023_24,BSAS,113,Leading with Statistics,68,pass,,,20,SPR,F,L1
+Stephens,Nicole,23-BSAS-7084788,AY2023_24,IFSY,123,Database Fundamentals,63,pass,,,20,SPR,F,L1
+Stephens,Nicole,23-BSAS-7084788,AY2023_24,IFSY,124,Programming and Systems,67,pass,,,40,FYR,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,64,pass,,,20,AUT,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2021_22,BSAS,109,Organisational Behaviour Analysis,54,pass,,,20,AUT,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2022_23,BSAS,205,Operations Management Data,58,pass,,,20,SPR,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2022_23,BSAS,209,Data and Statistics,72,pass,,,20,AUT,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2022_23,BSAS,219,Leading with Statistics,60,pass,,,20,SPR,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2021_22,IFSY,123,Database Fundamentals,70,pass,,,20,SPR,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2021_22,IFSY,124,Programming and Systems,88,pass,,,40,FYR,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY21_22,FINA,107,Economics for Business,63,pass,,,20,SPR,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2022_23,IFSY,254,HCI Research,63,pass,,,20,SPR,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2022_23,IFSY,257,Modern App Programming,61,pass,,,20,AUT,F,L1
+Stevens,Tyler,21-BSAS-4333493,AY2022_23,IFSY,265,Programming for Business Analytics,77,pass,,,20,AUT,F,L1
+Stewart,Ashley,22-IFSY-7084748,AY2023_24,IFSY,123,Database Fundamentals,44,pass,,,20,SPR,F,L1
+Stewart,Ashley,22-IFSY-7084748,AY2023_24,IFSY,125,Procedural Programming,0,excused,45,pass,20,AUT,F,L1
+Stewart,Ashley,22-IFSY-7084748,AY2023_24,IFSY,126,Fundamentals of Comp Sci,33,fail,53,pass capped,20,AUT,F,L1
+Stewart,Ashley,22-IFSY-7084748,AY2023_24,IFSY,129,Object Oriented Programming,18,fail,48,pass capped,20,SPR,F,L1
+Stewart,Ashley,22-IFSY-7084748,AY2023_24,IFSY,132,System Security Principles,55,pass,,,20,SPR,F,L1
+Stewart,Ashley,22-IFSY-7084748,AY2023_24,IFSY,133,System Architecture,0,excused,20,fail,20,AUT,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2021_22,IFSY,123,Database Fundamentals,84,pass,,,20,SPR,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2021_22,IFSY,126,Fundamentals of Comp Sci,88,pass,,,20,AUT,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2021_22,IFSY,127,Programming I,90,pass,,,20,AUT,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2021_22,IFSY,130,Web Technologies,84,pass,,,20,SPR,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2021_22,IFSY,131,Design Patterns in Software,74,pass,,,20,SPR,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2021_22,IFSY,133,System Architecture,93,pass,,,20,AUT,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2022_23,IFSY,258,Software Engineering and Development,70,pass,,,40,FYR,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2022_23,IFSY,259,C++ Programming,91,pass,,,20,AUT,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2022_23,IFSY,260,Information Computation,76,pass,,,20,SPR,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2022_23,IFSY,262,Artificial Intelligent Systems,78,pass,,,20,SPR,F,L1
+Stone,Nicole,21-IFSY-5273577,AY2022_23,IFSY,265,Programming for Business Analytics,74,pass,,,20,AUT,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2019_20,IFSY,123,Database Fundamentals,61,pass,,,20,SPR,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2019_20,IFSY,125,Procedural Programming,53,pass,,,20,AUT,F,L1
+Taylor,Elizabeth,19-IFSY-2612271,AY2019_20,IFSY,126,Fundamentals of Comp Sci,47,pass,,,20,AUT,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2019_20,IFSY,129,Object Oriented Programming,40,pass,,,20,SPR,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2019_20,IFSY,130,Web Technologies,40,pass,,,20,SPR,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2019_20,IFSY,133,System Architecture,62,pass,,,20,AUT,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2020_21,IFSY,211,Computing Practice,65,pass,,,10,AUT,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2020_21,IFSY,258,Software Engineering and Development,0,excused,50,pass,40,FYR,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2020_21,IFSY,259,C++ Programming,0,excused,0,excused,20,AUT,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2020_21,IFSY,260,Information Computation,0,excused,0,excused,20,SPR,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2020_21,IFSY,264,Transferrable Skills for IT,50,pass,,,10,AUT,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2020_21,IFSY,256,Systems Security,0,excused,66,pass,20,SPR,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2021_22,IFSY,259,C++ Programming,0,excused,0,excused,20,AUT,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2021_22,IFSY,260,Information Computation,0,absent,0,excused,20,SPR,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2022_23,IFSY,259,C++ Programming,0,absent,1,fail,20,AUT,F,L1
+Taylor,Joshua,19-IFSY-1612171,AY2022_23,IFSY,260,Information Computation,0,excused,27,fail,20,SPR,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2020_21,IFSY,123,Database Fundamentals,0,excused,70,pass,20,SPR,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2020_21,IFSY,125,Procedural Programming,75,pass,,,20,AUT,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2020_21,IFSY,126,Fundamentals of Comp Sci,78,pass,,,20,AUT,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2020_21,IFSY,129,Object Oriented Programming,43,pass,,,20,SPR,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2020_21,IFSY,130,Web Technologies,0,excused,0,excused,20,SPR,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2020_21,IFSY,133,System Architecture,61,pass,,,20,AUT,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2021_22,IFSY,130,Web Technologies,0,fail,40,pass capped,20,SPR,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2021_22,IFSY,258,Software Engineering and Development,56,pass,,,40,FYR,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2021_22,IFSY,259,C++ Programming,0,absent,47,pass capped,20,AUT,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2021_22,IFSY,260,Information Computation,41,pass,,,20,SPR,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2021_22,IFSY,262,Artificial Intelligent Systems,37,fail,50,pass capped,20,SPR,F,L1
+Thomas,Matthew,20-IFSY-1932153,AY2021_22,IFSY,265,Programming for Business Analytics,77,pass,,,20,AUT,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2022_23,IFSY,123,Database Fundamentals,60,pass,,,20,SPR,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2022_23,IFSY,126,Fundamentals of Comp Sci,68,pass,,,20,AUT,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2022_23,IFSY,127,Programming I,62,pass,,,20,AUT,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2022_23,IFSY,130,Web Technologies,73,pass,,,20,SPR,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2022_23,IFSY,132,System Security Principles,62,pass,,,20,SPR,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2022_23,IFSY,133,System Architecture,71,pass,,,20,AUT,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2023_24,IFSY,258,Software Engineering and Development,54,pass,,,40,FYR,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2023_24,IFSY,259,C++ Programming,55,pass,,,20,AUT,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2023_24,IFSY,260,Information Computation,55,pass,,,20,SPR,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2023_24,IFSY,262,Artificial Intelligent Systems,74,pass,,,20,SPR,F,L1
+Thompson,Megan,22-IFSY-0603080,AY2023_24,IFSY,265,Programming for Business Analytics,60,pass,,,20,AUT,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2022_23,IFSY,123,Database Fundamentals,24,fail,40,pass capped,20,SPR,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2022_23,IFSY,125,Procedural Programming,60,pass,,,20,AUT,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2022_23,IFSY,126,Fundamentals of Comp Sci,49,pass,,,20,AUT,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2022_23,IFSY,129,Object Oriented Programming,23,fail,29,fail,20,SPR,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2022_23,IFSY,130,Web Technologies,32,fail,45,pass capped,20,SPR,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2022_23,IFSY,133,System Architecture,41,pass,,,20,AUT,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2023_24,IFSY,129,Object Oriented Programming,43,pass capped,,,20,SPR,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2023_24,IFSY,258,Software Engineering and Development,26,fail,0,absent,40,FYR,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2023_24,IFSY,259,C++ Programming,27,fail,30,fail,20,AUT,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2023_24,IFSY,260,Information Computation,20,fail,26,fail,20,SPR,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2023_24,IFSY,262,Artificial Intelligent Systems,58,pass,,,20,SPR,F,L1
+Tran,Abigail,22-IFSY-4863436,AY2023_24,IFSY,265,Programming for Business Analytics,64,pass,,,20,AUT,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2020_21,BSAS,102,Fundamentals of Accounting Analysis,62,pass,,,20,AUT,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2020_21,BSAS,109,Organisational Behaviour Analysis,54,pass,,,20,AUT,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2020_21,BSAS,112,Business Analytics,52,pass,,,20,SPR,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2021_22,BSAS,205,Operations Management Data,55,pass,,,20,SPR,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2021_22,BSAS,211,International Business Analysis,64,pass,,,20,AUT,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2021_22,BSAS,219,Leading with Statistics,52,pass,,,20,SPR,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2020_21,IFSY,123,Database Fundamentals,42,pass,,,20,SPR,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2020_21,IFSY,124,Programming and Systems,57,pass,,,40,FYR,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2021_22,IFSY,254,HCI Research,45,pass,,,20,SPR,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2021_22,IFSY,257,Modern App Programming,40,pass,,,20,AUT,F,L1
+Vasquez,Lauren,20-BSAS-5013551,AY2021_22,IFSY,265,Programming for Business Analytics,55,pass,,,20,AUT,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2022_23,BSAS,102,Fundamentals of Accounting Analysis,72,pass,,,20,AUT,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2022_23,BSAS,109,Organisational Behaviour Analysis,64,pass,,,20,AUT,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2022_23,BSAS,113,Leading with Statistics,68,pass,,,20,SPR,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2023_24,BSAS,209,Data and Statistics,51,pass,,,20,AUT,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2023_24,BSAS,219,Leading with Statistics,0,excused,67,pass,20,SPR,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2023_24,BSAS,227,Contemporary Operations,58,pass,,,20,SPR,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2022_23,IFSY,123,Database Fundamentals,68,pass,,,20,SPR,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2022_23,IFSY,124,Programming and Systems,68,pass,,,40,FYR,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2023_24,IFSY,254,HCI Research,85,pass,,,20,SPR,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2023_24,IFSY,257,Modern App Programming,88,pass,,,20,AUT,F,L1
+Wagner,Hannah,22-BSAS-6623662,AY2023_24,IFSY,265,Programming for Business Analytics,67,pass,,,20,AUT,F,L1
+Walker,Amanda,23-BSAS-1104180,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,42,pass,,,20,AUT,F,L1
+Walker,Amanda,23-BSAS-1104180,AY2023_24,BSAS,109,Organisational Behaviour Analysis,68,pass,,,20,AUT,F,L1
+Walker,Amanda,23-BSAS-1104180,AY23_24,FINA,107,Economics for Business,51,pass,,,20,SPR,F,L1
+Walker,Amanda,23-BSAS-1104180,AY2023_24,IFSY,123,Database Fundamentals,43,pass,,,20,SPR,F,L1
+Walker,Amanda,23-BSAS-1104180,AY2023_24,IFSY,124,Programming and Systems,20,fail,42,pass capped,40,FYR,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2021_22,IFSY,123,Database Fundamentals,59,pass,,,20,SPR,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2021_22,IFSY,125,Procedural Programming,62,pass,,,20,AUT,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2021_22,IFSY,126,Fundamentals of Comp Sci,69,pass,,,20,AUT,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2021_22,IFSY,129,Object Oriented Programming,61,pass,,,20,SPR,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2021_22,IFSY,130,Web Technologies,55,pass,,,20,SPR,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2021_22,IFSY,133,System Architecture,57,pass,,,20,AUT,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2022_23,IFSY,256,Systems Security,54,pass,,,20,SPR,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2022_23,IFSY,258,Software Engineering and Development,36,fail,48,pass capped,40,FYR,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2022_23,IFSY,259,C++ Programming,13,fail,43,pass capped,20,AUT,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2022_23,IFSY,265,Programming for Business Analytics,68,pass,,,20,AUT,F,L1
+Wallace,Elizabeth,21-IFSY-3253355,AY2022_23,IFSY,263,Service-Oriented Programming,51,pass,,,20,SPR,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2022_23,IFSY,123,Database Fundamentals,73,pass,,,20,SPR,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2022_23,IFSY,126,Fundamentals of Comp Sci,84,pass,,,20,AUT,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2022_23,IFSY,127,Programming I,78,pass,,,20,AUT,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2022_23,IFSY,130,Web Technologies,67,pass,,,20,SPR,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2022_23,IFSY,131,Design Patterns in Software,91,pass,,,20,SPR,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2022_23,IFSY,133,System Architecture,87,pass,,,20,AUT,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2023_24,IFSY,258,Software Engineering and Development,78,pass,,,40,FYR,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2023_24,IFSY,259,C++ Programming,98,pass,,,20,AUT,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2023_24,IFSY,260,Information Computation,83,pass,,,20,SPR,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2023_24,IFSY,262,Artificial Intelligent Systems,72,pass,,,20,SPR,F,L1
+Warren,Nicole,22-IFSY-6873607,AY2023_24,IFSY,265,Programming for Business Analytics,79,pass,,,20,AUT,F,L1
+Washington,Nicole,21-IFSY-0493069,AY2022_23,IFSY,258,Software Engineering and Development,33,fail,45,pass capped,40,FYR,F,L2
+Washington,Nicole,21-IFSY-0493069,AY2022_23,IFSY,259,C++ Programming,41,pass,,,20,AUT,F,L2
+Washington,Nicole,21-IFSY-0493069,AY2022_23,IFSY,260,Information Computation,40,pass,,,20,SPR,F,L2
+Washington,Nicole,21-IFSY-0493069,AY2022_23,IFSY,265,Programming for Business Analytics,44,pass,,,20,AUT,F,L2
+Washington,Nicole,21-IFSY-0493069,AY2022_23,IFSY,266,Networks and Protocols,31,fail,0,excused,20,SPR,F,L2
+Watson,Joseph,19-BSAS-9662906,AY2019_20,BSAS,102,Fundamentals of Accounting Analysis,56,pass,,,20,AUT,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2019_20,BSAS,109,Organisational Behaviour Analysis,52,pass,,,20,AUT,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2019_20,BSAS,113,Leading with Statistics,51,pass,,,20,SPR,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2020_21,BSAS,205,Operations Management Data,0,absent,54,pass capped,20,SPR,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2020_21,BSAS,209,Data and Statistics,0,absent,0,absent,20,AUT,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2020_21,BSAS,219,Leading with Statistics,0,absent,47,pass capped,20,SPR,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2019_20,IFSY,123,Database Fundamentals,62,pass,,,20,SPR,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2019_20,IFSY,124,Programming and Systems,70,pass,,,40,FYR,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2020_21,IFSY,211,Computing Practice,72,pass,,,10,AUT,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2020_21,IFSY,254,HCI Research,58,pass,,,20,SPR,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2020_21,IFSY,257,Modern App Programming,27,fail,56,pass capped,20,AUT,F,L1
+Watson,Joseph,19-BSAS-9662906,AY2020_21,IFSY,264,Transferrable Skills for IT,70,pass,,,10,AUT,F,L1
+Watson,Samuel,22-IFSY-9923922,AY2023_24,IFSY,123,Database Fundamentals,40,pass,,,20,SPR,F,L1
+Watson,Samuel,22-IFSY-9923922,AY2023_24,IFSY,125,Procedural Programming,51,pass,,,20,AUT,F,L1
+Watson,Samuel,22-IFSY-9923922,AY2023_24,IFSY,126,Fundamentals of Comp Sci,46,pass,,,20,AUT,F,L1
+Watson,Samuel,22-IFSY-9923922,AY2023_24,IFSY,129,Object Oriented Programming,31,fail,43,pass capped,20,SPR,F,L1
+Watson,Samuel,22-IFSY-9923922,AY2023_24,IFSY,132,System Security Principles,54,pass,,,20,SPR,F,L1
+Watson,Samuel,22-IFSY-9923922,AY2023_24,IFSY,133,System Architecture,45,pass,,,20,AUT,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2020_21,BSAS,102,Fundamentals of Accounting Analysis,68,pass,,,20,AUT,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2020_21,BSAS,109,Organisational Behaviour Analysis,61,pass,,,20,AUT,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2021_22,BSAS,205,Operations Management Data,0,excused,60,pass,20,SPR,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2021_22,BSAS,211,International Business Analysis,61,pass,,,20,AUT,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2021_22,BSAS,219,Leading with Statistics,0,excused,61,pass,20,SPR,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2020_21,IFSY,123,Database Fundamentals,70,pass,,,20,SPR,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2020_21,IFSY,124,Programming and Systems,83,pass,,,40,FYR,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2021_22,IFSY,254,HCI Research,56,pass,,,20,SPR,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2021_22,IFSY,257,Modern App Programming,40,pass,,,20,AUT,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY2021_22,IFSY,265,Programming for Business Analytics,64,pass,,,20,AUT,F,L1
+Weaver,Hannah,20-BSAS-5962576,AY20_21,FINA,107,Economics for Business,66,pass,,,20,SPR,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,61,pass,,,20,AUT,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2021_22,BSAS,109,Organisational Behaviour Analysis,58,pass,,,20,AUT,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2021_22,BSAS,113,Leading with Statistics,55,pass,,,20,SPR,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2022_23,BSAS,205,Operations Management Data,53,pass,,,20,SPR,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2022_23,BSAS,209,Data and Statistics,58,pass,,,20,AUT,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2022_23,BSAS,219,Leading with Statistics,47,pass,,,20,SPR,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2021_22,IFSY,123,Database Fundamentals,0,excused,35,fail,20,SPR,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2021_22,IFSY,124,Programming and Systems,56,pass,,,40,FYR,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2022_23,IFSY,123,Database Fundamentals,45,pass capped,,,20,SPR,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2022_23,IFSY,254,HCI Research,64,pass,,,20,SPR,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2022_23,IFSY,257,Modern App Programming,70,pass,,,20,AUT,F,L1
+Webb,Stephanie,21-BSAS-7043754,AY2022_23,IFSY,265,Programming for Business Analytics,66,pass,,,20,AUT,F,L1
+Wells,Melissa,23-IFSY-9923932,AY2023_24,IFSY,258,Software Engineering and Development,50,pass,,,40,FYR,F,L1
+Wells,Melissa,23-IFSY-9923932,AY2023_24,IFSY,259,C++ Programming,50,pass,,,20,AUT,F,L2
+Wells,Melissa,23-IFSY-9923932,AY2023_24,IFSY,260,Information Computation,87,pass,,,20,SPR,F,L2
+Wells,Melissa,23-IFSY-9923932,AY2023_24,IFSY,262,Artificial Intelligent Systems,84,pass,,,20,SPR,F,L2
+Wells,Melissa,23-IFSY-9923932,AY2023_24,IFSY,265,Programming for Business Analytics,81,pass,,,20,AUT,F,L2
+West,Lauren,21-BSAS-2343274,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,62,pass,,,20,AUT,F,L1
+West,Lauren,21-BSAS-2343274,AY2021_22,BSAS,109,Organisational Behaviour Analysis,59,pass,,,20,AUT,F,L1
+West,Lauren,21-BSAS-2343274,AY2023_24,BSAS,213,Human Resource Analytics,49,pass,,,20,AUT,F,L1
+West,Lauren,21-BSAS-2343274,AY2023_24,BSAS,219,Leading with Statistics,0,absent,64,pass,20,SPR,F,L1
+West,Lauren,21-BSAS-2343274,AY2023_24,BSAS,227,Contemporary Operations,0,absent,60,pass capped,20,SPR,F,L1
+West,Lauren,21-BSAS-2343274,AY2021_22,IFSY,123,Database Fundamentals,35,fail,50,pass capped,20,SPR,F,L1
+West,Lauren,21-BSAS-2343274,AY2021_22,IFSY,124,Programming and Systems,31,fail,20,fail,40,FYR,F,L1
+West,Lauren,21-BSAS-2343274,AY21_22,FINA,107,Economics for Business,61,pass,,,20,SPR,F,L1
+West,Lauren,21-BSAS-2343274,AY2022_23,IFSY,124,Programming and Systems,41,pass capped,,,40,FYR,F,L1
+West,Lauren,21-BSAS-2343274,AY2023_24,IFSY,254,HCI Research,45,pass,,,20,SPR,F,L1
+West,Lauren,21-BSAS-2343274,AY2023_24,IFSY,257,Modern App Programming,16,fail,44,pass capped,20,AUT,F,L1
+West,Lauren,21-BSAS-2343274,AY2023_24,IFSY,265,Programming for Business Analytics,78,pass,,,20,AUT,F,L1
+White,Amanda,21-IFSY-3263306,AY2021_22,IFSY,123,Database Fundamentals,88,pass,,,20,SPR,F,L1
+White,Amanda,21-IFSY-3263306,AY2021_22,IFSY,125,Procedural Programming,77,pass,,,20,AUT,F,L1
+White,Amanda,21-IFSY-3263306,AY2021_22,IFSY,126,Fundamentals of Comp Sci,81,pass,,,20,AUT,F,L1
+White,Amanda,21-IFSY-3263306,AY2021_22,IFSY,129,Object Oriented Programming,72,pass,,,20,SPR,F,L1
+White,Amanda,21-IFSY-3263306,AY2021_22,IFSY,130,Web Technologies,65,pass,,,20,SPR,F,L1
+White,Amanda,21-IFSY-3263306,AY2021_22,IFSY,133,System Architecture,69,pass,,,20,AUT,F,L1
+White,Amanda,21-IFSY-3263306,AY2022_23,IFSY,258,Software Engineering and Development,68,pass,,,40,FYR,F,L1
+White,Amanda,21-IFSY-3263306,AY2022_23,IFSY,259,C++ Programming,0,excused,54,pass,20,AUT,F,L1
+White,Amanda,21-IFSY-3263306,AY2022_23,IFSY,260,Information Computation,0,excused,55,pass,20,SPR,F,L1
+White,Amanda,21-IFSY-3263306,AY2022_23,IFSY,262,Artificial Intelligent Systems,0,excused,0,excused,20,SPR,F,L1
+White,Amanda,21-IFSY-3263306,AY2022_23,IFSY,265,Programming for Business Analytics,67,pass,,,20,AUT,F,L1
+White,Amanda,21-IFSY-3263306,AY2023_24,IFSY,262,Artificial Intelligent Systems,62,pass,,,20,SPR,F,L1
+Williams,Kevin,23-BSAS-4104400,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,0,absent,0,absent,20,AUT,F,L1
+Williams,Kevin,23-BSAS-4104400,AY2023_24,BSAS,109,Organisational Behaviour Analysis,0,absent,26,fail,20,AUT,F,L1
+Williams,Kevin,23-BSAS-4104400,AY2023_24,BSAS,113,Leading with Statistics,0,absent,25,fail,20,SPR,F,L1
+Williams,Kevin,23-BSAS-4104400,AY2023_24,IFSY,123,Database Fundamentals,0,absent,0,absent,20,SPR,F,L1
+Williams,Kevin,23-BSAS-4104400,AY2023_24,IFSY,124,Programming and Systems,0,absent,0,fail,40,FYR,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2021_22,IFSY,123,Database Fundamentals,66,pass,,,20,SPR,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2021_22,IFSY,126,Fundamentals of Comp Sci,79,pass,,,20,AUT,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2021_22,IFSY,127,Programming I,88,pass,,,20,AUT,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2021_22,IFSY,130,Web Technologies,76,pass,,,20,SPR,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2021_22,IFSY,131,Design Patterns in Software,72,pass,,,20,SPR,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2021_22,IFSY,133,System Architecture,87,pass,,,20,AUT,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2022_23,IFSY,256,Systems Security,88,pass,,,20,SPR,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2022_23,IFSY,258,Software Engineering and Development,71,pass,,,40,FYR,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2022_23,IFSY,259,C++ Programming,81,pass,,,20,AUT,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2022_23,IFSY,260,Information Computation,84,pass,,,20,SPR,F,L1
+Wilson,Kevin,21-IFSY-2912251,AY2022_23,IFSY,265,Programming for Business Analytics,77,pass,,,20,AUT,F,L1
+Wolf,Elizabeth,23-BSAS-4024462,AY2023_24,BSAS,102,Fundamentals of Accounting Analysis,41,pass,,,20,AUT,F,L1
+Wolf,Elizabeth,23-BSAS-4024462,AY2023_24,BSAS,109,Organisational Behaviour Analysis,60,pass,,,20,AUT,F,L1
+Wolf,Elizabeth,23-BSAS-4024462,AY2023_24,BSAS,112,Business Analytics,55,pass,,,20,SPR,F,L1
+Wolf,Elizabeth,23-BSAS-4024462,AY2023_24,IFSY,123,Database Fundamentals,31,fail,46,pass capped,20,SPR,F,L1
+Wolf,Elizabeth,23-BSAS-4024462,AY2023_24,IFSY,124,Programming and Systems,55,pass,,,40,FYR,F,L1
+Wood,Katherine,20-IFSY-0882098,AY2020_21,IFSY,123,Database Fundamentals,20,fail,77,pass capped,20,SPR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2020_21,IFSY,125,Procedural Programming,57,pass,,,20,AUT,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2020_21,IFSY,126,Fundamentals of Comp Sci,47,pass,,,20,AUT,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2020_21,IFSY,129,Object Oriented Programming,0,excused,24,fail,20,SPR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2020_21,IFSY,131,Design Patterns in Software,50,pass,,,20,SPR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2020_21,IFSY,133,System Architecture,27,fail,53,pass capped,20,AUT,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2021_22,IFSY,129,Object Oriented Programming,2,fail,0,absent,20,SPR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2021_22,IFSY,256,Systems Security,0,absent,33,fail,20,SPR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2021_22,IFSY,258,Software Engineering and Development,67,pass,,,40,FYR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2021_22,IFSY,259,C++ Programming,4,fail,0,absent,20,AUT,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2021_22,IFSY,260,Information Computation,0,absent,0,absent,20,SPR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2021_22,IFSY,265,Programming for Business Analytics,60,pass,,,20,AUT,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2022_23,IFSY,129,Object Oriented Programming,0,absent,45,pass capped,20,SPR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2022_23,IFSY,256,Systems Security,19,fail,31,fail,20,SPR,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2022_23,IFSY,259,C++ Programming,0,absent,0,absent,20,AUT,P,L1
+Wood,Katherine,20-IFSY-0882098,AY2022_23,IFSY,260,Information Computation,0,absent,0,absent,20,SPR,P,L1
+Woods,Stephanie,21-IFSY-3283328,AY2021_22,IFSY,123,Database Fundamentals,72,pass,,,20,SPR,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2021_22,IFSY,126,Fundamentals of Comp Sci,67,pass,,,20,AUT,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2021_22,IFSY,127,Programming I,69,pass,,,20,AUT,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2021_22,IFSY,130,Web Technologies,70,pass,,,20,SPR,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2021_22,IFSY,131,Design Patterns in Software,74,pass,,,20,SPR,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2021_22,IFSY,133,System Architecture,61,pass,,,20,AUT,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2022_23,IFSY,258,Software Engineering and Development,73,pass,,,40,FYR,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2022_23,IFSY,259,C++ Programming,66,pass,,,20,AUT,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2022_23,IFSY,260,Information Computation,73,pass,,,20,SPR,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2022_23,IFSY,262,Artificial Intelligent Systems,79,pass,,,20,SPR,F,L1
+Woods,Stephanie,21-IFSY-3283328,AY2022_23,IFSY,265,Programming for Business Analytics,83,pass,,,20,AUT,F,L1
+Wright,Brian,21-IFSY-2403250,AY2021_22,IFSY,123,Database Fundamentals,79,pass,,,20,SPR,F,L1
+Wright,Brian,21-IFSY-2403250,AY2021_22,IFSY,126,Fundamentals of Comp Sci,74,pass,,,20,AUT,F,L1
+Wright,Brian,21-IFSY-2403250,AY2021_22,IFSY,127,Programming I,83,pass,,,20,AUT,F,L1
+Wright,Brian,21-IFSY-2403250,AY2021_22,IFSY,130,Web Technologies,81,pass,,,20,SPR,F,L1
+Wright,Brian,21-IFSY-2403250,AY2021_22,IFSY,131,Design Patterns in Software,78,pass,,,20,SPR,F,L1
+Wright,Brian,21-IFSY-2403250,AY2021_22,IFSY,133,System Architecture,93,pass,,,20,AUT,F,L1
+Wright,Brian,21-IFSY-2403250,AY2022_23,IFSY,256,Systems Security,0,excused,81,pass,20,SPR,F,L1
+Wright,Brian,21-IFSY-2403250,AY2022_23,IFSY,258,Software Engineering and Development,62,pass,,,40,FYR,F,L1
+Wright,Brian,21-IFSY-2403250,AY2022_23,IFSY,259,C++ Programming,79,pass,,,20,AUT,F,L1
+Wright,Brian,21-IFSY-2403250,AY2022_23,IFSY,260,Information Computation,82,pass,,,20,SPR,F,L1
+Wright,Brian,21-IFSY-2403250,AY2022_23,IFSY,265,Programming for Business Analytics,78,pass,,,20,AUT,F,L1
+Young,Emily,21-IFSY-2333243,AY2021_22,IFSY,123,Database Fundamentals,55,pass,,,20,SPR,F,L1
+Young,Emily,21-IFSY-2333243,AY2021_22,IFSY,125,Procedural Programming,53,pass,,,20,AUT,F,L1
+Young,Emily,21-IFSY-2333243,AY2021_22,IFSY,126,Fundamentals of Comp Sci,69,pass,,,20,AUT,F,L1
+Young,Emily,21-IFSY-2333243,AY2021_22,IFSY,129,Object Oriented Programming,40,pass,,,20,SPR,F,L1
+Young,Emily,21-IFSY-2333243,AY2021_22,IFSY,130,Web Technologies,42,pass,,,20,SPR,F,L1
+Young,Emily,21-IFSY-2333243,AY2021_22,IFSY,133,System Architecture,46,pass,,,20,AUT,F,L1
+Young,Emily,21-IFSY-2333243,AY2022_23,IFSY,256,Systems Security,50,pass,,,20,SPR,F,L1
+Young,Emily,21-IFSY-2333243,AY2022_23,IFSY,258,Software Engineering and Development,65,pass,,,40,FYR,F,L1
+Young,Emily,21-IFSY-2333243,AY2022_23,IFSY,259,C++ Programming,6,fail,1,fail,20,AUT,F,L1
+Young,Emily,21-IFSY-2333243,AY2022_23,IFSY,260,Information Computation,13,fail,35,fail,20,SPR,F,L1
+Young,Emily,21-IFSY-2333243,AY2022_23,IFSY,265,Programming for Business Analytics,72,pass,,,20,AUT,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2021_22,BSAS,102,Fundamentals of Accounting Analysis,66,pass,,,20,AUT,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2021_22,BSAS,109,Organisational Behaviour Analysis,60,pass,,,20,AUT,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2021_22,BSAS,112,Business Analytics,0,fail,57,pass,20,SPR,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2022_23,BSAS,205,Operations Management Data,56,pass,,,20,SPR,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2022_23,BSAS,209,Data and Statistics,59,pass,,,20,AUT,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2022_23,BSAS,219,Leading with Statistics,52,pass,,,20,SPR,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2021_22,IFSY,123,Database Fundamentals,45,pass,,,20,SPR,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2021_22,IFSY,124,Programming and Systems,35,fail,60,pass capped,40,FYR,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2022_23,IFSY,254,HCI Research,65,pass,,,20,SPR,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2022_23,IFSY,257,Modern App Programming,40,pass,,,20,AUT,F,L1
+Zhī,Ryan,21-BSAS-4263476,AY2022_23,IFSY,265,Programming for Business Analytics,74,pass,,,20,AUT,F,L1

@@ -1,0 +1,16 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="/">ProgressionApp</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav me-auto">
+          <% if (user && user.role === 'admin') { %>
+            <li class="nav-item"><a class="nav-link" href="/admin">Dashboard</a></li>
+          <% } else if (user && user.role === 'student') { %>
+            <li class="nav-item"><a class="nav-link" href="/student">Dashboard</a></li>
+          <% } %>
+          <li class="nav-item"><a class="nav-link" href="/logout">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
