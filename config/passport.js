@@ -5,8 +5,10 @@ const User = require('./models/user-model');
 
 passport.use(new LocalStrategy({ 
     usernameField: 'identifier', 
-    passwordField: 'password' 
-}, async (identifier, password, done) => {
+    passwordField: 'password', 
+    passReqToCallback: true
+}, 
+async (identifier, password, done) => {
     try {
         let user;
 
@@ -20,6 +22,7 @@ passport.use(new LocalStrategy({
           //display error messages
           if (!user) return done(null, false, { message: 'User not found. Please try again.' });
       
+          //compare passwords
           const match = await bcrypt.compare(password, user.password_hash);
           if (!match) return done(null, false, { message: 'Invalid credentials. Please try again.' });
 
@@ -29,6 +32,7 @@ passport.use(new LocalStrategy({
         }
       }));
 
+//start user session
 passport.saveUserToSession((user, done) => {
     done(null, user.user_id); 
 });
@@ -42,4 +46,3 @@ passport.loadUserFromSession(async (id, done) => {
         done (err);
     }
 });
-

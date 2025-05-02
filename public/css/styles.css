@@ -73,3 +73,158 @@
   background: #015c24;
   transform: translateY(-2px);
 }
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  background: rgb(177, 213, 247);
+  padding: 2rem;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+}
+
+.login-header {
+  text-align: center;
+  padding: 2rem 2rem 1rem;
+  background: #5486b8;
+  color: white;
+}
+
+.login-header h2 {
+  margin: 0.5rem 0;
+  color: white;
+}
+
+.login-header p {
+  color: #4b60db;
+}
+
+.login-header .logo {
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.login-form {
+  padding: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+}
+
+.remember-me input {
+  margin-right: 0.5rem;
+}
+
+.forgot-password {
+  color: #103e6d;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+.login-button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #6ba7e4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-button:hover {
+  background-color: #4f7bad;
+}
+
+.alert-danger {
+  background: #550800;
+  color: red;
+  padding: 1rem;
+  border-radius: 4px;
+  margin: 1rem 2rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.alert-danger i {
+  color: var(--accent-red);
+}
+
+.forgot-password-container {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 2rem;
+}
+
+.forgot-password-container .card {
+  background-color: #c44a4a;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.forgot-password-container .card-body {
+  padding: 2rem;
+}
+
+.forgot-password-container h2 {
+  color: #79221c;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.back-to-login {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.back-to-login a {
+  color: #464646;
+}

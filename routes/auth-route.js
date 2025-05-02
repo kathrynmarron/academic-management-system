@@ -12,6 +12,10 @@ router.post('/login', passport.authenticate('local', {
   failureFlash: true
 }), authController.postLogin);
 
+//displays forgotten password 
+router.get('/forgot-password', authController.showForgotPassword);
+router.post('/forgot-password', authController.forgotPassword);
+
 //logs user out
 router.get('/logout', authController.logout);
 

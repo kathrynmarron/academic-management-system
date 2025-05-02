@@ -15,9 +15,13 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 
-app.use(session({ secret: process.env.SESSION_SECRET, 
+//security middleware
+app.use(helmet());
+
+app.use(session({ secret: process.env.SESSION_SECRET,
   resave: false, 
-  saveUninitialized: false
+  saveUninitialized: true, 
+  cookie: {secure: false}
 }));
 
 app.use(passport.initialize());
