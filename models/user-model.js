@@ -1,13 +1,18 @@
-const db = require('../config/database');
+const pool = require('../config/database');
 
-async function findUserByUsername(username) {
-  const [rows] = await db.query('SELECT * FROM users WHERE username = ?', [username]);
+exports.findByEmail = async (email) => {
+const [rows] = await pool.query('SELECT * FROM users WHERE email = ?', [email]);
   return rows[0];
-}
+};
 
-async function createUser(username, passwordHash, role) {
-  await db.query('INSERT INTO users (username, password_hash, role) VALUES (?, ?, ?)', 
-    [username, passwordHash, role]);
-}
+exports.findByStudentNumber = async (studentNumber) => {
+  const [rows] = await pool.query(`SELECT u.* FROM users u
+     JOIN students s ON s.user_id = u.user_id
+     WHERE s.student_number = ?`, [studentNumber]);
+  return rows[0];
+};
 
-module.exports = { findUserByUsername, createUser };
+exports.findById = async (id) => {
+  const [rows] = await pool.query('SELECT * FROM users WHERE user_id = ?', [id]);
+  return rows[0];
+};

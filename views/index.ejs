@@ -3,30 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academic Student Progression Monitoring System</title>
+    <title>QUB Academic Student Progression Monitoring System</title>
     <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="/">Home</a></li>
-                <li><a href="/login">Login</a></li>
-                <li><a href="/about">About</a></li>
-            </ul>
-        </nav>
-    </header>
+    <%- include('partials/header') %>
+    <%- include('partials/navbar') %>
 
-    <section class="hero">
-        <h2>Welcome to the Academic Student Progression Monitoring System</h2>
-        <p>Track academic performance, monitor progress, and stay up-to-date with grades and feedback from module lecturers.</p>
-        <p><strong>For Students:</strong> Keep track of your grades, academic status, manage profile, and receive important notifications from administrators.</p>
-        <p><strong>For Administrators:</strong> Manage student records, modules, grades, and progression reports.</p>
-        <a href="/login" class="cta-button">Login</a>
-    </section>
+    <main class="hero"> 
+        <div class="hero-content">
+            <h1>Welcome to Queen's University Academic Progression and Monitoring System</h1>
+            <p class="lead">A platform to guide students and staff through every step of education with clarity, ease, and purpose. Track academic performance, monitor progress, and stay informed, and plan ahead.</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <h3>For Students</h3>
+                    <ul>
+                        <li>View your profile</li>
+                        <li>View your grades and academic summary</li>
+                        <li>Track your progression requirements</li>
+                        <li>Receive important notifications</li>
+                        <li>Message your advisor of studies</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>For Administrators</h3>
+                    <ul>
+                        <li>Manage student records and modules</li>
+                        <li>Input and update grades</li>
+                        <li>Generate progression reports</li>
+                        <li>Communicate with students</li>
+                    </ul>
+                </div>
+            </div>
+            <% if (!user) { %>
+                <a href="/auth/login" class="cta-button">Login to Your Account</a>
+            <% } else { %>
+                <a href="/<%= user.role %>/dashboard" class="cta-button">Go to Dashboard</a>
+            <% } %>
+        </div>
+    </main>
 
-    <footer>
-        <p>© Academic Progression System | Queen's University Belfast | All rights reserved</p>
-    </footer>
+    <%- include('partials/footer') %>
+    <script src="/js/script.js"></script>
 </body>
 </html>
