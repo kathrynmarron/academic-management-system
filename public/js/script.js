@@ -1,4 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
+  //delete confirmation
     const deleteButtons = document.querySelectorAll(".btn-delete");
   
     deleteButtons.forEach((button) => {
@@ -11,6 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
 
+    //auto-dismiss messages after timeout
     const alerts = document.querySelectorAll(".alert-auto-dismiss");
     alerts.forEach((alert) => {
       setTimeout(() => {
@@ -19,6 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }, 3000);
     });
   
+    //enable tooltips
     const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
     tooltipTriggerList.forEach((tooltipTriggerEl) => {
       new bootstrap.Tooltip(tooltipTriggerEl);
