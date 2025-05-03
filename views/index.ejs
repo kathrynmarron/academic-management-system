@@ -1,19 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QUB Academic Student Progression Monitoring System</title>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-<body>
-    <%- include('partials/header') %>
-    <%- include('partials/navbar') %>
-
+<%- include('partials/header') %>
+    
     <main class="hero"> 
         <div class="hero-content">
             <h1>Welcome to Queen's University Academic Progression and Monitoring System</h1>
-            <p class="lead">A platform to guide students and staff through every step of education with clarity, ease, and purpose. Track academic performance, monitor progress, and stay informed, and plan ahead.</p>
+            <p class="lead">A platform to guide students and staff through every step of education with clarity, ease, and purpose. Track academic performance, monitor progress, and stay informed to plan ahead.</p>
             
             <div class="features">
                 <div class="feature-card">
@@ -37,6 +27,7 @@
                     </ul>
                 </div>
             </div>
+
             <% if (!user) { %>
                 <a href="/auth/login" class="cta-button">Login to Your Account</a>
             <% } else { %>
@@ -44,8 +35,3 @@
             <% } %>
         </div>
     </main>
-
-    <%- include('partials/footer') %>
-    <script src="/js/script.js"></script>
-</body>
-</html>

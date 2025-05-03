@@ -2,22 +2,20 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><%= title || 'Academic Student Progression Monitoring System' %></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= typeof title !== 'undefined' ? title : 'QUB Academic Progression' %></title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
-  <%- include('partials/navbar') %>
+  <%- include('../partials/navbar') %>
 
-  <main class="container mt-4">
+  <main class="content-wrapper">
     <%- body %>
   </main>
 
-  <footer class="text-center bg-dark text-white p-3 mt-5">
-    <p>&copy; 2025 Academic Student Progression Monitoring System</p>
-  </footer>
+  <%- include('../partials/footer') %> 
 
-  <script src="/js/script.js" defer></script>
+  <script src="/js/script.js"></script>
 </body>
 </html>

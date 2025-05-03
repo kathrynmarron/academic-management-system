@@ -1,8 +1,47 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #08335e, #257fbb);
+  font-family: 'Roboto', sans-serif;
+  height: 100%;
+}
+
+.header {
+  background: linear-gradient(135deg, #08335e, #257fbb);
+  color: white;
+  padding: 5px;
+  text-align: center;
+  margin-top: 0;
+  position: relative;
+  z-index: 1000;
+  position: relative;
+}
+
+.main {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.footer {
+  background: linear-gradient(135deg, #08335e, #257fbb);
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
 .hero {
-  background: linear-gradient(135deg, #0b3966, #206ea1);
+  background: linear-gradient(135deg, #08335e, #257fbb);
   color: white;
   padding: 4rem 2rem;
   text-align: center;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .hero-content {
@@ -35,7 +74,7 @@
 }
 
 .feature-card h3 {
-  color: #a30e0e;
+  color: #c51414;
   margin-bottom: 1rem;
 }
 
@@ -54,7 +93,7 @@
   content: "✓";
   position: absolute;
   left: 0;
-  color: #c9a91a;
+  color: #28d328;
 }
 
 .cta-button {
@@ -74,19 +113,25 @@
   transform: translateY(-2px);
 }
 
+.content-wrapper {
+background: linear-gradient(135deg, #08335e, #257fbb);
+padding: 20px 0;
+flex-grow: 1;
+}
+
 .login-container {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 70vh;
-  background: rgb(177, 213, 247);
+  background: rgb(147, 190, 230);
   padding: 2rem;
 }
 
 .login-card {
   width: 100%;
   max-width: 450px;
-  background: white;
+  background: rgb(215, 225, 247);
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
   padding: 2rem;
@@ -105,7 +150,7 @@
 }
 
 .login-header p {
-  color: #4b60db;
+  color: #ffffff;
 }
 
 .login-header .logo {
@@ -146,7 +191,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 1.5rem 0;
+  margin-top: 1.5rem 0;
 }
 
 .remember-me {
@@ -156,15 +201,6 @@
 
 .remember-me input {
   margin-right: 0.5rem;
-}
-
-.forgot-password {
-  color: #103e6d;
-  text-decoration: none;
-}
-
-.forgot-password:hover {
-  text-decoration: underline;
 }
 
 .login-button {
@@ -177,6 +213,9 @@
   font-size: 1rem;
   cursor: pointer;
   transition: background-color 0.3s;
+  width: auto;
+  display: inline-block;
+  margin-left: 8rem;
 }
 
 .login-button:hover {
@@ -184,8 +223,8 @@
 }
 
 .alert-danger {
-  background: #550800;
-  color: red;
+  background: #e02a2a;
+  color: rgb(255, 255, 255);
   padding: 1rem;
   border-radius: 4px;
   margin: 1rem 2rem 0;
@@ -198,28 +237,6 @@
   color: var(--accent-red);
 }
 
-.forgot-password-container {
-  max-width: 500px;
-  margin: 3rem auto;
-  padding: 2rem;
-}
-
-.forgot-password-container .card {
-  background-color: #c44a4a;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
-
-.forgot-password-container .card-body {
-  padding: 2rem;
-}
-
-.forgot-password-container h2 {
-  color: #79221c;
-  margin-bottom: 1.5rem;
-  text-align: center;
-}
-
 .back-to-login {
   text-align: center;
   margin-top: 1.5rem;
@@ -227,4 +244,28 @@
 
 .back-to-login a {
   color: #464646;
+}
+
+.navbar.navbar-dark {
+  background: linear-gradient(135deg, #08335e, #257fbb);
+  text-align: center;
+}
+
+.navbar .nav-link {
+  color: white !important;
+}
+
+.navbar .nav-link:hover {
+  color: #d0eaff !important;
+}
+
+.navbar-brand span {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+}
+
+.navbar-brand img {
+  margin-right: 10px;
 }

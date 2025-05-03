@@ -4,24 +4,19 @@ const bcrypt = require('bcrypt');
 
 //gets login page
 exports.getLogin = (req, res) => {
-  res.render('auth/login', { message: req.flash('error'), 
-    prevIdentifier: req.flash('identifier')[0] || ''
+  res.render('auth/login', { message: req.flash('Error. Please try again'), 
+  prevIdentifier: req.flash('identifier')[0] || ''
   });
 };
 
-//handles login auth
+//handles  post login
 exports.postLogin = (req, res, next) => {
-  passport.authenticate('local', (err, user, info) => {
-    if (err) {
-      return next(err);
-    }
-    
-    //if failed - message and redirect
-    if (!user) {
-      req.flash('identifier', req.body.identifier);
-      req.flash('error', info.message);
-      return res.redirect('/auth/login');
-    }
+  passport.authenticate('local', { 
+    successRedirect: `/${req.user.role}/dashboard`,
+    failureRedirect: '/auth/login',
+    failureFlash: true
+    })(req, res, next);
+  };
 
     //handles 'remember me' function
     if (req.body.remember) {
@@ -45,8 +40,6 @@ exports.postLogin = (req, res, next) => {
       res.redirect ('/');
     }
   });
-  })(req, res, next);
-};
 
   //handles log out
   exports.logout = (req, res) => {
@@ -61,18 +54,4 @@ exports.postLogin = (req, res, next) => {
         res.redirect('/');
       });
     }));
-  };
-
-  //handles 'forgot password' funcction
-  exports.getForgotPassword = (req, res) => {
-    res.render('auth/forgot-password', {message: req.flash('message')});
-  };
-
-  //handles password reset 
-  exports.postForgotPassword = async (req, res) => {
-    req.flash('message', {
-      type: 'success',
-      text: 'If this account exists, a password reset link has been sent to the associated email'
-    });
-    res.redirect('/auth/forgot-password');
   };

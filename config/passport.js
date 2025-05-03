@@ -33,12 +33,12 @@ async (identifier, password, done) => {
       }));
 
 //start user session
-passport.saveUserToSession((user, done) => {
+passport.serializeUser((user, done) => {
     done(null, user.user_id); 
 });
 
 //uses stored id if user returns to help login process
-passport.loadUserFromSession(async (id, done) => {
+passport.deserializeUser(async (id, done) => {
     try {
         const user = await User.findById(id);
         done(null, user);

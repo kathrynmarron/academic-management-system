@@ -1,23 +1,28 @@
+require('dotenv').config();
 const express = require('express');
+const path = require('path');
+const helmet = require('helmet');
 const session = require('express-session');
 const passport = require('passport');
 const flash = require('connect-flash');
-const path = require(path);
-require('dotenv').config();
-// const expressLayouts = require('express-ejs-layouts');
+const expressLayouts = require('express-ejs-layouts');
 
 const app = express();
-require('./passport');
-
-//middleware and basic set up
-app.use(express.urlencoded({ extended: false }));
-app.use(express.static(path.join(__dirname, 'public')));
-app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname, 'views'));
 
 //security middleware
 app.use(helmet());
 
+//more middleware
+app.use(express.urlencoded({ extended: false }));
+app.use(express.static('public'));
+
+//ejs set up
+app.use(expressLayouts);
+app.set('view engine', 'ejs');
+app.set('views', path.join(__dirname, 'views'));
+app.set('layout', 'layouts/main');
+
+//session and passport set up
 app.use(session({ secret: process.env.SESSION_SECRET,
   resave: false, 
   saveUninitialized: true, 
@@ -28,29 +33,46 @@ app.use(passport.initialize());
 app.use(passport.session());
 app.use(flash());
 
-//homepage route 
-app.get('/', (req, res) => {
-    res.render('index', { user: req.user || null });
+app.use((req, res, next) => {
+  res.locals.title = 'QUB Academic Progression';
+  res.locals.user = req.user || null;
+  next();
 });
-
-//more middleware
-// const auth = require('./middleware/auth');
 
 //routes 
 const authRoutes = require('./routes/auth-route');
-app.use('/', require('./routes/auth')); 
+app.use('/auth', authRoutes); 
 
-const adminRoutes = require('./routes/admin-route');
-app.use('/admin', adminRoutes);
+//homepage route 
+app.get('/', (req, res) => {
+  res.render('index', { 
+    title: 'Home', 
+    user: req.user || null,
+    currentPage: 'home'
+  });
+});
 
-const studentRoutes = require('./routes/student-route');
-app.use('/student', studentRoutes);
+// const adminRoutes = require('./routes/admin-route');
+// app.use('/admin', adminRoutes);
 
-const messageRoutes = require('./routes/message_route');
-app.use('/messages', messageRoutes);
+// const studentRoutes = require('./routes/student-route');
+// app.use('/student', studentRoutes);
+
+// const messageRoutes = require('./routes/message_route');
+// app.use('/messages', messageRoutes);
 
 // app.use('/admin', auth.ensureAdmin, adminRoutes);
 // app.use('/student', auth.ensureStudent, studentRoutes);
+
+//login route
+app.get('/auth/login', (req, res) => {
+  res.render('login', { 
+    title: 'Login', 
+    message: req.flash('error'),
+    user: req.user || null,
+    currentPage: 'login'
+  });
+});
 
 //start sever to host website
 app.listen(3000, () => console.log('Server running on http://localhost:3000'));
