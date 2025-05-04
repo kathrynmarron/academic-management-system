@@ -3,40 +3,43 @@ const router = express.Router();
 const adminController = require('../controllers/admin-controller');
 const { ensureAuthenticated, ensureAdmin } = require('../middleware/auth');
 
+router.use(ensureAuthenticated, ensureAdmin);
+
 //admin dashboard
-router.get('/dashboard', ensureAuthenticated, ensureAdmin, adminController.getDashboard);
+router.get('/dashboard', adminController.getDashboard);
 
 //manage students
-router.get('/students', ensureAuthenticated, ensureAdmin, adminController.getStudents);
-router.get('/students/new', ensureAuthenticated, ensureAdmin, adminController.getNewStudent);
-router.post('/students/new', ensureAuthenticated, ensureAdmin, adminController.postNewStudent);
-router.get('/students/:id/edit', ensureAuthenticated, ensureAdmin, adminController.getEditStudent);
-router.post('/students/:id/edit', ensureAuthenticated, ensureAdmin, adminController.postEditStudent);
-router.post('/students/:id/delete', ensureAuthenticated, ensureAdmin, adminController.deleteStudent);
+router.get('/students', adminController.getStudents);
+router.get('/students/new', adminController.getNewStudent);
+router.post('/students/new', adminController.postNewStudent);
+router.get('/students/:student_number/edit', adminController.getEditStudent);
+router.post('/students/:student_number/update', adminController.postEditStudent);
+router.post('/students/:student_number/delete', adminController.deleteStudent);
 
 //manage modules
-router.get('/modules', ensureAuthenticated, ensureAdmin, adminController.getModules);
-router.get('/modules/new', ensureAuthenticated, ensureAdmin, adminController.getNewModule);
-router.post('/modules/new', ensureAuthenticated, ensureAdmin, adminController.postNewModule);
-router.get('/modules/:id/edit', ensureAuthenticated, ensureAdmin, adminController.getEditModule);
-router.post('/modules/:id/edit', ensureAuthenticated, ensureAdmin, adminController.postEditModule);
-router.post('/modules/:id/delete', ensureAuthenticated, ensureAdmin, adminController.deleteModule);
+router.get('/modules', adminController.getModules);
+router.get('/modules/new', adminController.getNewModule);
+router.post('/modules/new', adminController.postNewModule);
+router.get('/modules/:id/edit', adminController.getEditModule);
+router.post('/modules/:id/edit', adminController.postEditModule);
+router.post('/modules/:id/delete', adminController.deleteModule);
 
 //manage grades
-router.get('/grades/upload', ensureAuthenticated, ensureAdmin, adminController.getGrades);
-router.post('/grades/upload', ensureAuthenticated, ensureAdmin, adminController.getUploadGrades);
-router.get('/grades/:studentId', ensureAuthenticated, ensureAdmin, adminController.getStudentGrades);
+router.get('/grades/upload', adminController.getGrades);
+router.post('/grades/upload', adminController.getUploadGrades);
+router.post('/grades/upload', adminController.postUploadGrades);
+router.get('/grades/:studentNumber', adminController.getStudentGrades);
 
 //progression decisions
-router.get('/progression', ensureAuthenticated, ensureAdmin, adminController.getProgressionManagement);
-router.post('/progression/calculate', ensureAuthenticated, ensureAdmin, adminController.postCalculateProgression);
-router.post('/progression/:studentId/override', ensureAuthenticated, ensureAdmin, adminController.postOverrideProgression);
+router.get('/progression', adminController.getProgressionManagement);
+router.post('/progression/calculate', adminController.postCalculateProgression);
+router.post('/progression/:studentNumber/override', adminController.postOverrideProgression);
 
 //reports
-router.get('/reports', ensureAuthenticated, ensureAdmin, adminController.getReports);
+router.get('/reports', adminController.getReports);
 
 //messaging
-// router.get('/messages', ensureAdmin, adminController.getMessaging);
-// router.post('/messages/send', ensureAdmin, adminController.sendMessage);
+// router.get('/messages', adminController.getMessaging);
+// router.post('/messages/send', adminController.sendMessage);
 
 module.exports = router;

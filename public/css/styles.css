@@ -197,29 +197,27 @@ flex-grow: 1;
 .remember-me {
   display: flex;
   align-items: center;
+  gap: 0.5rem;
 }
 
 .remember-me input {
   margin-right: 0.5rem;
+  cursor: pointer;
 }
 
 .login-button {
-  width: 100%;
-  padding: 0.75rem;
   background-color: #5486b8;
   color: white;
   border: none;
-  border-radius: 4px;
+  border-radius: 10px;
+  padding: 0.5rem 1.2rem;
   font-size: 1rem;
   cursor: pointer;
-  transition: background-color 0.3s;
-  width: auto;
-  display: inline-block;
-  margin-left: 8rem;
+  transition: background-color 0.3s ease;
 }
 
 .login-button:hover {
-  background-color: #4f7bad;
+  background-color: #3c628d;
 }
 
 .alert-danger {
@@ -302,6 +300,7 @@ h5 {
 .card-body {
   background-color: #accff5;
   padding: 20px;
+  overflow-x: auto;
 }
 
 .stat-card {
@@ -321,6 +320,18 @@ h5 {
   font-size: 2.5rem;
   color: #0734ff;
   margin-top: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  color: white;
 }
 
 .btn-primary {
@@ -348,14 +359,33 @@ h5 {
   color: white;
 }
 
+.btn-info {
+  background-color: #df1b1b;
+  border: 1px solid #df1b1b;
+}
+
+.btn-info:hover {
+  background-color: #a50202;
+  border-color: #a50202;
+}
+
 .btn-outline-info {
-  border-color: #17a2b8;
-  color: #17a2b8;
+  border-color: #258cd1;
+  color: #258cd1;
 }
 
 .btn-outline-info:hover {
-  background-color: #17a2b8;
+  background-color: #258cd1;
   color: white;
+}
+
+.btn.btn-secondary i,
+.btn.btn-secondary {
+  color: white !important;
+}
+
+a.cancel-btn span {
+  color: white !important;
 }
 
 .table {
@@ -365,20 +395,42 @@ h5 {
 }
 
 .table th, .table td {
+  white-space: nowrap;
+  vertical-align: middle;
   padding: 12px;
   text-align: left;
   border-bottom: 1px solid #ddd;
 }
 
+.table td {
+  font-size: 0.9rem;
+}
+
 .table th {
   background-color: #007bff;
   color: white;
+  font-size: 0.9rem;
 }
 
 .table-striped tbody tr:nth-child(odd) {
-  background-color: #6595c5;
+  background-color: #f8f9fa;
+  overflow-x: auto;
+  width: 100%;
 }
 
 .table-responsive {
   overflow-x: auto;
+  width: 100%;
+}
+
+.all-students-heading {
+  color: #ffffff;
+}
+
+.student-form-container h2,
+.student-form-container label,
+.student-form-container label i, 
+.student-form-container .form-group label,
+.student-form-container .form-group label i {
+  color: white;
 }

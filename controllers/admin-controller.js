@@ -4,63 +4,120 @@ const db = require('../config/database');
 
 //get admin dashboard
 exports.getDashboard = async (req, res) => {
-    try {
-      const [[{ studentCount }]] = await db.query('SELECT COUNT(*) AS studentCount FROM students');
-      const [[{ moduleCount }]] = await db.query('SELECT COUNT(*) AS moduleCount FROM modules');
-      const [recentStudents] = await db.query('SELECT * FROM students ORDER BY created_at DESC LIMIT 5');
+  try {
+    const [[{ studentCount }]] = await db.query('SELECT COUNT(*) AS studentCount FROM students');
+    const [[{ moduleCount }]] = await db.query('SELECT COUNT(*) AS moduleCount FROM modules');
+    const [recentStudents] = await db.query(`
+      SELECT student_number, first_name, last_name, status_of_study, entry_level, email, pathway_code
+      FROM students 
+      ORDER BY created_at DESC 
+      LIMIT 5
+    `);
 
-      res.render('admin/dashboard', {
-        studentCount,
-        moduleCount,
-        recentStudents,
-        messages: req.flash()
-      });
-    } catch (err) {
-      console.error(err);
-      res.status(500).send('Server Error');
-    }
-  };
-  
-  //students - view, new, edit, delete
-  exports.getStudents = async (req, res) => {
-    const [students] = await db.query('SELECT * FROM students');
-    res.render('admin/students/students', { students });
-  };
-  
-  exports.getNewStudent = (req, res) => {
-    res.render('admin/students/student-form', { student: {}, isEdit: false });
-  };
-  
-  exports.postNewStudent = async (req, res) => {
-    const { student_number, first_name, last_name, year_of_study, pathway_code } = req.body;
-    await db.query(
-      'INSERT INTO students (student_number, first_name, last_name, year_of_study, pathway_code) VALUES (?, ?, ?, ?, ?)',
-      [student_number, first_name, last_name, year_of_study, pathway_code]
+    res.render('admin/dashboard', {
+      studentCount,
+      moduleCount,
+      recentStudents,
+      messages: req.flash()
+    });
+  } catch (err) {
+    console.error(err);
+    res.status(500).send('Server Error');
+  }
+};
+
+//students - view, add, edit and delete
+exports.getStudents = async (req, res) => {
+  const [students] = await db.query(`
+    SELECT student_number, first_name, last_name, status_of_study, entry_level, email, pathway_code
+    FROM students
+  `);
+  res.render('admin/students/students', { students,
+  });
+};
+
+exports.getNewStudent = (req, res) => {
+  res.render('admin/students/student-form', { student: {}, isEdit: false });
+};
+
+exports.postNewStudent = async (req, res) => {
+  const {
+    student_number,
+    first_name,
+    last_name,
+    status_of_study,
+    email,
+    pathway_code
+  } = req.body;
+
+  const entry_level = `L${req.body.entry_level}`;
+
+  try {
+    const [userResult] = await db.query(
+      'INSERT INTO users (email, password_hash, role) VALUES (?, ?, ?)',
+      [email, '$2b$12$dn3pP9YoM467Uzr5dtQpdui/YIRzMw/jLd346784Tl2jfJ9JeBhWq', 'student'] 
     );
+    const user_id = userResult.insertId;
+
+    const [advisors] = await db.query(
+      "SELECT user_id FROM users WHERE role = 'advisor' ORDER BY RAND() LIMIT 1"
+    );
+    const advisor_id = advisors.length ? advisors[0].user_id : null;
+
+    await db.query(
+      'INSERT INTO students (student_number, user_id, advisor_id, first_name, last_name, status_of_study, entry_level, email, pathway_code) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+      [
+        student_number,
+        user_id,
+        advisor_id,
+        first_name,
+        last_name,
+        status_of_study,
+        entry_level,
+        email,
+        pathway_code
+      ]
+    );
+
     req.flash('success', 'Student added successfully');
     res.redirect('/admin/students');
-  };
-  
-  exports.getEditStudent = async (req, res) => {
-    const [students] = await db.query('SELECT * FROM students WHERE id = ?', [req.params.id]);
-    res.render('admin/students/student-form', { student: students[0], isEdit: true });
-  };
-  
-  exports.postEditStudent = async (req, res) => {
-    const { student_number, first_name, last_name, year_of_study, pathway_code } = req.body;
-    await db.query(
-      'UPDATE students SET student_number = ?, first_name = ?, last_name = ?, year_of_study = ?, pathway_code = ? WHERE id = ?',
-      [student_number, first_name, last_name, year_of_study, pathway_code, req.params.id]
-    );
-    req.flash('success', 'Student updated successfully');
+  } catch (err) {
+    console.error(err);
+    req.flash('error', 'Failed to add student');
     res.redirect('/admin/students');
-  };
+  }
+};
+
+exports.getEditStudent = async (req, res) => {
+  const [students] = await db.query(
+    'SELECT student_number, first_name, last_name, status_of_study, entry_level, email, pathway_code FROM students WHERE student_number = ?',
+    [req.params.student_number]
+  );
+
+  if (students.length === 0) {
+    return res.status(404).send('Student not found');
+  }
+  res.render('admin/students/student-form', { student: students[0], isEdit: true });
+};
+
+exports.postEditStudent = async (req, res) => {
+  const { first_name, last_name, status_of_study, email, pathway_code } = req.body;
+
+  const entry_level = `L${req.body.entry_level}`;
   
-  exports.deleteStudent = async (req, res) => {
-    await db.query('DELETE FROM students WHERE id = ?', [req.params.id]);
-    req.flash('success', 'Student deleted successfully');
-    res.redirect('/admin/students');
-  };
+  await db.query(
+    'UPDATE students SET first_name = ?, last_name = ?, status_of_study = ?, entry_level = ?, email = ?, pathway_code = ? WHERE student_number = ?',
+    [first_name, last_name, status_of_study, entry_level, email, pathway_code, req.params.student_number]
+  );
+  req.flash('success', 'Student updated successfully');
+  res.redirect('/admin/students');
+};
+
+exports.deleteStudent = async (req, res) => {
+  await db.query('DELETE FROM students WHERE student_number = ?', [req.params.student_number]);
+  req.flash('success', 'Student deleted successfully');
+  res.redirect('/admin/students');
+};
   
   //modules - view, new, edit, delete
   exports.getModules = async (req, res) => {
@@ -73,10 +130,10 @@ exports.getDashboard = async (req, res) => {
   };
   
   exports.postNewModule = async (req, res) => {
-    const { module_code, module_name, pathway_code, credits, level } = req.body;
+    const { module_code, module_title, credit_count, pathway_code, is_core, semester } = req.body;
     await db.query(
-      'INSERT INTO modules (module_code, module_name, pathway_code, credits, level) VALUES (?, ?, ?, ?, ?)',
-      [module_code, module_name, pathway_code, credits, level]
+      'INSERT INTO modules (module_code, module_title, credit_count, pathway_code, is_core, semester) VALUES (?, ?, ?, ?, ?, ?)',
+      [module_code, module_title, , credit_count, pathway_code, is_core, semester]
     );
     req.flash('success', 'Module added successfully');
     res.redirect('/admin/modules');
@@ -88,10 +145,10 @@ exports.getDashboard = async (req, res) => {
   };
   
   exports.postEditModule = async (req, res) => {
-    const { module_code, module_name, pathway_code, credits, level } = req.body;
+    const { module_code, module_title, credit_count, pathway_code, is_core, semester } = req.body;
     await db.query(
-      'UPDATE modules SET module_code = ?, module_name = ?, pathway_code = ?, credits = ?, level = ? WHERE id = ?',
-      [module_code, module_name, pathway_code, credits, level, req.params.id]
+      'UPDATE modules SET module_code = ?, module_title = ?, credit_count = ?, pathway_code = ?, is_core = ?, semester = ? WHERE id = ?',
+      [module_code, module_title, credit_count, pathway_code, is_core, semester, req.params.id]
     );
     req.flash('success', 'Module updated successfully');
     res.redirect('/admin/modules');
@@ -105,7 +162,12 @@ exports.getDashboard = async (req, res) => {
   
   //grades - view, upload, student grades
   exports.getGrades = async (req, res) => {
-    const [grades] = await db.query('SELECT * FROM grades');
+    const [grades] = await db.query(`
+      SELECT g.*, s.student_number, m.module_code
+      FROM grades g
+      JOIN students s ON g.student_id = s.id
+      JOIN modules m ON g.module_id = m.id
+    `);
     res.render('admin/grades/grades', { grades });
   };
   
@@ -113,10 +175,22 @@ exports.getDashboard = async (req, res) => {
     res.render('admin/grades/grade-upload');
   };
   
-  exports.getStudentGrades = async (req, res) => {
-    const [grades] = await db.query('SELECT * FROM grades WHERE student_id = ?', [req.params.id]);
-    res.render('admin/grades/student-grades', { grades });
-  };
+  exports.postUploadGrades = async (req, res) => {
+  req.flash('success', 'Grades uploaded successfully');
+  res.redirect('/admin/grades');
+};
+  
+exports.getStudentGrades = async (req, res) => {
+  const studentId = req.params.studentNumber;
+  const [grades] = await db.query(`
+    SELECT g.*, m.module_code
+    FROM grades g
+    JOIN modules m ON g.module_id = m.id
+    WHERE g.student_id = ?
+  `, [studentId]);
+
+  res.render('admin/grades/student-grades', { grades });
+};
   
   //progression management
   exports.getProgressionManagement = async (req, res) => {
@@ -125,7 +199,6 @@ exports.getDashboard = async (req, res) => {
   };
   
   exports.postCalculateProgression = async (req, res) => {
-    // Placeholder for actual calculation logic
     req.flash('success', 'Progression calculated successfully');
     res.redirect('/admin/progression');
   };

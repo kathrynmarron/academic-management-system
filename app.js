@@ -36,6 +36,7 @@ app.use(flash());
 app.use((req, res, next) => {
   res.locals.title = 'QUB Academic Progression';
   res.locals.user = req.user || null;
+  res.locals.messages = req.flash();
   next();
 });
 

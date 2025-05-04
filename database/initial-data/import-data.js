@@ -74,7 +74,11 @@ async function importCSVData() {
           if (!userId) throw new Error(`Missing user ID for email: ${email}`);
 
           //insert student info - only if not already in the table
-          await db.query(`INSERT IGNORE INTO students (student_number, user_id, advisor_id, first_name, last_name, status_of_study, entry_level, email) VALUES (?, ?, ?, ?, ?, ?, ?, ?)`, [studentNumber, userId, advisorId, firstName, lastName, statusStudy, entryLevel, email]);
+          await db.query(`INSERT IGNORE INTO students 
+            (student_number, user_id, advisor_id, first_name, last_name, status_of_study, entry_level, email, pathway_code)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+            [studentNumber, userId, advisorId, firstName, lastName, statusStudy, entryLevel, email, pathwayCode]);
+          
         }
 
         //insert pathways and modules

@@ -1,0 +1,58 @@
+<div class="container my-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="all-students-heading"><i class="fas fa-user-graduate"></i> All Students</h2>
+    <a href="/admin/students/new" class="btn btn-primary">
+      <i class="fas fa-plus"></i> Add Student
+    </a>
+  </div>
+
+  <% if (messages && messages.success && messages.success.length > 0) { %>
+    <div class="alert alert-success"><%= messages.success[0] %></div>
+  <% } %>
+  
+  <% if (messages && messages.error && messages.error.length > 0) { %>
+    <div class="alert alert-danger"><%= messages.error[0] %></div>
+  <% } %>
+  
+  <% if (students.length > 0) { %>
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped">
+        <thead class="thead-dark">
+          <tr>
+            <th><i class="fas fa-id-card"></i> Student Number</th>
+            <th><i class="fas fa-user"></i> Name</th>
+            <th><i class="fas fa-clock"></i> Study Status</th>
+            <th><i class="fas fa-seedling"></i> Entry Level</th>
+            <th><i class="fas fa-envelope"></i> Email</th>
+            <th><i class="fas fa-route"></i> Pathway Code</th>
+            <th><i class="fas fa-cog"></i> Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% students.forEach(student => { %>
+            <tr>
+              <td><%= student.student_number %></td>
+              <td><%= student.first_name %> <%= student.last_name %></td>
+              <td><%= student.status_of_study %></td>
+              <td>Year <%= student.entry_level %></td>
+              <td><%= student.email %></td>
+              <td><%= student.pathway_code %></td>
+              <td>
+                <a href="/admin/students/<%= student.student_number %>/edit" class="btn btn-sm btn-warning">
+                  <i class="fas fa-edit"></i> Edit
+                </a>
+                <form action="/admin/students/<%= student.student_number %>/delete" method="POST" class="d-inline-block" onsubmit="return confirm('Are you sure?');">
+                  <button type="submit" class="btn btn-sm btn-danger">
+                    <i class="fas fa-trash"></i> Delete
+                  </button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } else { %>
+    <p><i class="fas fa-user-slash"></i> No students found.</p>
+  <% } %>
+</div>

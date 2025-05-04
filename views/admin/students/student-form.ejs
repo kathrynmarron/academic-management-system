@@ -1,0 +1,57 @@
+<div class="container my-4 student-form-container">
+  <h2>
+    <i class="fas fa-user-edit"></i>
+    <%= isEdit ? 'Edit Student' : 'Add New Student' %>
+  </h2>
+
+  <form method="POST" action="<%= isEdit ? '/admin/students/' + student.student_number + '/update' : '/admin/students/new' %>">
+    
+    <div class="form-group">
+      <label><i class="fas fa-id-card"></i> Student Number</label>
+      <input type="text" name="student_number" value="<%= student.student_number || '' %>" required class="form-control" <%= isEdit ? 'readonly' : '' %>>
+    </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-user"></i> First Name</label>
+      <input type="text" name="first_name" value="<%= student.first_name || '' %>" required class="form-control">
+    </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-user"></i> Last Name</label>
+      <input type="text" name="last_name" value="<%= student.last_name || '' %>" required class="form-control">
+    </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-clock"></i> Study Status</label>
+      <select name="status_of_study" class="form-control" required>
+        <option value="">Select Status</option>
+        <option value="F" <%= student.status_of_study === 'F' ? 'selected' : '' %>>Full-Time</option>
+        <option value="P" <%= student.status_of_study === 'P' ? 'selected' : '' %>>Part-Time</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-seedling"></i> Entry Level</label>
+      <input type="number" name="entry_level" value="<%= student.entry_level ? student.entry_level.replace('L', '') : 1 %>" min="1" max="5" required class="form-control">
+    </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-envelope"></i> Email</label>
+      <input type="email" name="email" value="<%= student.email || '' %>" required class="form-control">
+    </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-route"></i> Pathway Code</label>
+      <input type="text" name="pathway_code" value="<%= student.pathway_code || '' %>" required class="form-control">
+    </div>
+
+    <div class="form-buttons d-flex gap-2 mt-3">
+      <button type="submit" class="btn btn-success">
+      <i class="fas fa-save"></i> <%= isEdit ? 'Update' : 'Add' %> Student</button>
+
+      <a href="/admin/students" class="btn btn-secondary text-white">
+        <i class="fas fa-times-circle"></i> Cancel
+      </a>    
+    </div>  
+  </form>
+</div>
