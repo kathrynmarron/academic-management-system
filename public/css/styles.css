@@ -434,3 +434,15 @@ a.cancel-btn span {
 .student-form-container .form-group label i {
   color: white;
 }
+
+.all-modules-heading {
+  color: #ffffff;
+}
+
+.module-form-container h2,
+.module-form-container label,
+.module-form-container label i, 
+.module-form-container .form-group label,
+.module-form-container .form-group label i {
+  color: white;
+}

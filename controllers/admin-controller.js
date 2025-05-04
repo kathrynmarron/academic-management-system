@@ -131,31 +131,51 @@ exports.deleteStudent = async (req, res) => {
   
   exports.postNewModule = async (req, res) => {
     const { module_code, module_title, credit_count, pathway_code, is_core, semester } = req.body;
-    await db.query(
-      'INSERT INTO modules (module_code, module_title, credit_count, pathway_code, is_core, semester) VALUES (?, ?, ?, ?, ?, ?)',
-      [module_code, module_title, , credit_count, pathway_code, is_core, semester]
-    );
-    req.flash('success', 'Module added successfully');
-    res.redirect('/admin/modules');
-  };
+    const isCoreInt = parseInt(is_core) || 0;
+  
+    try {
+      const [existing] = await db.query('SELECT module_code FROM modules WHERE module_code = ?', [module_code]);
+  
+      if (existing.length > 0) {
+        req.flash('error', `Module "${module_code}" already exists. You can edit it below.`);
+        return res.redirect(`/admin/modules/${module_code}/edit`);
+      }
+  
+      await db.query(
+        'INSERT INTO modules (module_code, module_title, credit_count, pathway_code, is_core, semester) VALUES (?, ?, ?, ?, ?, ?)',
+        [module_code, module_title, credit_count, pathway_code, isCoreInt, semester]
+      );
+  
+      req.flash('success', 'Module added successfully');
+      res.redirect('/admin/modules');
+    } catch (err) {
+      console.error('Module insert error:', err);
+      req.flash('error', 'An error occurred while adding the module.');
+      res.redirect('/admin/modules/new');
+    }
+  };  
   
   exports.getEditModule = async (req, res) => {
-    const [modules] = await db.query('SELECT * FROM modules WHERE id = ?', [req.params.id]);
+    const [modules] = await db.query('SELECT * FROM modules WHERE module_code = ?', [req.params.code]);
     res.render('admin/modules/module-form', { module: modules[0], isEdit: true });
   };
   
   exports.postEditModule = async (req, res) => {
     const { module_code, module_title, credit_count, pathway_code, is_core, semester } = req.body;
+    const isCoreInt = parseInt(is_core) || 0;
+
     await db.query(
-      'UPDATE modules SET module_code = ?, module_title = ?, credit_count = ?, pathway_code = ?, is_core = ?, semester = ? WHERE id = ?',
-      [module_code, module_title, credit_count, pathway_code, is_core, semester, req.params.id]
+      'UPDATE modules SET module_code = ?, module_title = ?, credit_count = ?, pathway_code = ?, is_core = ?, semester = ? WHERE module_code = ?',
+      [module_code, module_title, credit_count, pathway_code, isCoreInt, semester, req.params.code]
     );
     req.flash('success', 'Module updated successfully');
     res.redirect('/admin/modules');
   };
   
   exports.deleteModule = async (req, res) => {
-    await db.query('DELETE FROM modules WHERE id = ?', [req.params.id]);
+    const code = req.params.code;
+    
+    await db.query('DELETE FROM modules WHERE module_code = ?', [code]);
     req.flash('success', 'Module deleted successfully');
     res.redirect('/admin/modules');
   };

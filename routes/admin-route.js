@@ -20,9 +20,9 @@ router.post('/students/:student_number/delete', adminController.deleteStudent);
 router.get('/modules', adminController.getModules);
 router.get('/modules/new', adminController.getNewModule);
 router.post('/modules/new', adminController.postNewModule);
-router.get('/modules/:id/edit', adminController.getEditModule);
-router.post('/modules/:id/edit', adminController.postEditModule);
-router.post('/modules/:id/delete', adminController.deleteModule);
+router.get('/modules/:code/edit', adminController.getEditModule);
+router.post('/modules/:code/edit', adminController.postEditModule);
+router.post('/modules/:code/delete', adminController.deleteModule);
 
 //manage grades
 router.get('/grades/upload', adminController.getGrades);

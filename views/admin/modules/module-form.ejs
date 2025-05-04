@@ -1,0 +1,60 @@
+<div class="content-wrapper">
+  <div class="container module-form-container" style="max-width: 800px;">
+  <h2>
+    <i class="fas fa-book-open"></i>
+    <%= isEdit ? 'Edit Module' : 'Add New Module' %>
+  </h2>
+
+  <form method="POST" action="<%= isEdit ? '/admin/modules/' + module.module_code + '/edit' : '/admin/modules/new' %>">
+    <div class="form-group">
+      <label><i class="fas fa-university"></i>Module Code</label>
+      <input type="text" name="module_code" value="<%= module.module_code || '' %>" required class="form-control">
+    </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-book-open"></i>Module Title</label>
+      <input type="text" name="module_title" value="<%= module.module_title || '' %>" required class="form-control">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fas fa-clipboard-list"></i>Credit Count</label>
+        <input type="number" name="credit_count" value="<%= module.credit_count || '' %>" required class="form-control" min="0">
+      </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-route"></i>Pathway Code</label>
+      <input type="text" name="pathway_code" value="<%= module.pathway_code || '' %>" required class="form-control">
+    </div>
+
+    <div class="form-group">
+      <label><i class="fas fa-star"></i>Core Module?</label><br>
+      <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" name="is_core" value="1" <%= module.is_core === 1 ? 'checked' : '' %>>
+        <label class="form-check-label">Yes</label>
+      </div>
+      <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" name="is_core" value="0" <%= module.is_core === 0 ? 'checked' : '' %>>
+        <label class="form-check-label">No</label>
+      </div>
+    </div>
+
+    <div class="form-group">
+        <label><i class="fas fa-calendar-day"></i> Semester</label>
+        <select class="form-control" name="semester" required>
+            <option value="">Select Semester</option>
+            <option value="AUT" <%= module.semester === 'AUT' ? 'selected' : '' %>>Autumn (AUT)</option>
+            <option value="SYR" <%= module.semester === 'SYR' ? 'selected' : '' %>>Spring (SYR)</option>
+            <option value="FYR" <%= module.semester === 'FYR' ? 'selected' : '' %>>Full Year (FYR)</option>
+          </select>
+        </div>>
+
+    <div class="form-buttons d-flex gap-2 mt-3">
+        <button type="submit" class="btn btn-success">
+         <i class="fas fa-save"></i> <%= isEdit ? 'Update' : 'Add' %> Module
+        </button>
+         <a href="/admin/modules" class="btn btn-secondary text-white">Cancel</a>
+    </div>
+  </form>
+</div>
+</div>
+</div>

@@ -1,0 +1,65 @@
+
+<div class="container my-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="all-modules-heading"><i class="fas fa-book"></i> All Modules</h2>
+    <a href="/admin/modules/new" class="btn btn-primary">
+      <i class="fas fa-plus"></i> Add Module
+    </a>
+  </div>
+
+  <% if (messages && messages.success && messages.success.length > 0) { %>
+    <div class="alert alert-success"><%= messages.success[0] %></div>
+  <% } %>
+  
+  <% if (messages && messages.error && messages.error.length > 0) { %>
+    <div class="alert alert-danger"><%= messages.error[0] %></div>
+  <% } %>
+  
+  <% if (modules.length > 0) { %>
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped">
+        <thead class="thead-dark">
+          <tr>
+            <th><i class="fas fa-university"></i>Module Code</th>
+            <th><i class="fas fa-book-open"></i>Module Title</th>
+            <th><i class="fas fa-clipboard-list"></i>Credit Count</th>
+            <th><i class="fas fa-route"></i> Pathway Code</th>
+            <th><i class="fas fa-star"></i> Core Module</th>
+            <th><i class="fas fa-calendar-day"></i> Semester</th>
+            <th><i class="fas fa-cog"></i> Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% modules.forEach(module => { %>
+            <tr>
+              <td><%= module.module_code %></td>
+              <td><%= module.module_title %></td>
+              <td><%= module.credit_count %></td>
+              <td><%= module.pathway_code %></td>
+              <td><%= module.is_core === 1 ? 'Yes' : 'No' %></td>
+                <td>
+                <% if (module.semester === 'AUT') { %> Autumn
+                <% } else if (module.semester === 'SPR') { %> Spring
+                <% } else if (module.semester === 'FYR') { %> Full Year
+                <% } else { %> N/A <% } %>
+                </td>
+
+              <td>
+                <a href="/admin/modules/<%= module.module_code %>/edit" class="btn btn-sm btn-warning">
+                  <i class="fas fa-edit"></i> Edit
+                </a>
+                <form action="/admin/modules/<%= module.module_code %>/delete" method="POST" class="d-inline-block" onsubmit="return confirm('Are you sure you want to delete this module?');">
+                  <button type="submit" class="btn btn-sm btn-danger">
+                    <i class="fas fa-trash"></i> Delete
+                  </button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } else { %>
+    <p>No modules found.</p>
+  <% } %>
+</div>
