@@ -6,9 +6,9 @@ const [rows] = await pool.query('SELECT * FROM users WHERE email = ?', [email]);
 };
 
 exports.findByStudentNumber = async (studentNumber) => {
-  const [rows] = await pool.query(`SELECT u.* FROM users u
-     JOIN students s ON s.user_id = u.user_id
-     WHERE s.student_number = ?`, [studentNumber]);
+  const [rows] = await pool.query(`SELECT users.* FROM users
+     JOIN students ON students.user_id = users.user_id
+     WHERE student_number = ?`, [studentNumber]);
   return rows[0];
 };
 

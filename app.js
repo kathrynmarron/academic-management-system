@@ -3,7 +3,7 @@ const express = require('express');
 const path = require('path');
 const helmet = require('helmet');
 const session = require('express-session');
-const passport = require('passport');
+const passport = require('./config/passport');
 const flash = require('connect-flash');
 const expressLayouts = require('express-ejs-layouts');
 
@@ -42,6 +42,8 @@ app.use((req, res, next) => {
 //routes 
 const authRoutes = require('./routes/auth-route');
 app.use('/auth', authRoutes); 
+const adminRoutes = require('./routes/admin-route');
+app.use('/admin', adminRoutes);
 
 //homepage route 
 app.get('/', (req, res) => {
@@ -52,9 +54,6 @@ app.get('/', (req, res) => {
   });
 });
 
-// const adminRoutes = require('./routes/admin-route');
-// app.use('/admin', adminRoutes);
-
 // const studentRoutes = require('./routes/student-route');
 // app.use('/student', studentRoutes);
 
@@ -63,16 +62,6 @@ app.get('/', (req, res) => {
 
 // app.use('/admin', auth.ensureAdmin, adminRoutes);
 // app.use('/student', auth.ensureStudent, studentRoutes);
-
-//login route
-app.get('/auth/login', (req, res) => {
-  res.render('login', { 
-    title: 'Login', 
-    message: req.flash('error'),
-    user: req.user || null,
-    currentPage: 'login'
-  });
-});
 
 //start sever to host website
 app.listen(3000, () => console.log('Server running on http://localhost:3000'));

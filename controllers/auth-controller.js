@@ -1,57 +1,54 @@
 const passport = require('passport');
-const { User } = require('../models/user-model');
-const bcrypt = require('bcrypt');
 
-//gets login page
+// gets login page
 exports.getLogin = (req, res) => {
-  res.render('auth/login', { message: req.flash('Error. Please try again'), 
-  prevIdentifier: req.flash('identifier')[0] || ''
+  res.render('auth/login', {
+    message: req.flash('Error. Please try again'),
+    prevIdentifier: req.flash('identifier')[0] || ''
   });
 };
 
-//handles  post login
+// handles post login
 exports.postLogin = (req, res, next) => {
-  passport.authenticate('local', { 
-    successRedirect: `/${req.user.role}/dashboard`,
-    failureRedirect: '/auth/login',
-    failureFlash: true
-    })(req, res, next);
-  };
-
-    //handles 'remember me' function
-    if (req.body.remember) {
-      req.session.cookie.maxAge = 30 * 24 * 60 * 60 * 1000;
-    } else {
-      req.session.cookie.expires = false; 
+  passport.authenticate('local', (err, user, info) => {
+    if (err) return next(err);
+    if (!user) {
+      console.log('Login failed — user is null');
+      req.flash('Error. Please try again', info.message);
+      req.flash('identifier', req.body.identifier);
+      return res.redirect('/auth/login');
     }
+    
+    console.log('User authenticated:', user);
 
-    //establish session
     req.logIn(user, (err) => {
-      if (err) {
-        return next(err);
+      if (err) return next(err);
+      console.log('Logged in user:', user);
+
+      if (req.body.remember) {
+        req.session.cookie.maxAge = 30 * 24 * 60 * 60 * 1000;
+      } else {
+        req.session.cookie.expires = false;
       }
 
-    //role-based redirect 
-    if (req.user.role === 'admin') {
-      res.redirect('/admin/dashboard');
-    } else if (req.user.role === 'student') {
-      res.redirect('/student/dashboard');
-    } else {
-      res.redirect ('/');
+      const role = req.user.role;
+      console.log('Redirecting to:', `/${role}/dashboard`);
+      res.redirect(`/${role}/dashboard`);
+    });
+  })(req, res, next);
+};
+
+// handles logout
+exports.logout = (req, res) => {
+  req.logout((err) => {
+    if (err) {
+      return next(err);
     }
-  });
-
-  //handles log out
-  exports.logout = (req, res) => {
-    req.logout((err => {
-      if (err) { 
-        return next(err);
+    req.session.destroy((err) => {
+      if (err) {
+        console.log('Error destroying session:', err);
       }
-      req.session.destroy((err) => {
-        if (err) {
-          console.log('Error destroying session:', err);
-        }
-        res.redirect('/');
-      });
-    }));
-  };
+      res.redirect('/');
+    });
+  });
+};

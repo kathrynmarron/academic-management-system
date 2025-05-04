@@ -1,13 +1,14 @@
 const passport = require('passport');
 const LocalStrategy = require('passport-local').Strategy;
 const bcrypt = require('bcryptjs');
-const User = require('./models/user-model');
+const bcryptRounds = 12;
+const User = require('../models/user-model');
 
-passport.use(new LocalStrategy({ 
+passport.use('local', new LocalStrategy( { 
     usernameField: 'identifier', 
-    passwordField: 'password', 
-    passReqToCallback: true
+    passwordField: 'password'
 }, 
+
 async (identifier, password, done) => {
     try {
         let user;
@@ -20,13 +21,17 @@ async (identifier, password, done) => {
           }
           
           //display error messages
-          if (!user) return done(null, false, { message: 'User not found. Please try again.' });
-      
+          if (!user) {
+            return done(null, false, { message: 'User not found. Please try again.' });
+          }
           //compare passwords
           const match = await bcrypt.compare(password, user.password_hash);
-          if (!match) return done(null, false, { message: 'Invalid credentials. Please try again.' });
 
+          if (!match) {
+            return done(null, false, { message: 'Invalid credentials. Please try again.' });
+          }
           return done(null, user);
+
         } catch (err) {
           return done(err);
         }
@@ -46,3 +51,5 @@ passport.deserializeUser(async (id, done) => {
         done (err);
     }
 });
+
+module.exports = passport;

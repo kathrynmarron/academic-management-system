@@ -5,7 +5,7 @@ const authController = require('../controllers/auth-controller');
 //displays login
 router.get('/login', authController.getLogin);
 
-//directs if successful or not
+//post login verification
 router.post('/login', authController.postLogin);
 
 //logs user out
