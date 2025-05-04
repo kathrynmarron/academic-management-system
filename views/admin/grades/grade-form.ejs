@@ -1,0 +1,57 @@
+<div class="content-wrapper">
+  <div class="container" style="max-width: 800px;">
+    <h2 class="text-white"><i class="fas fa-edit"></i> Edit Grade</h2>
+
+    <form method="POST" action="/admin/grades/<%= grade.grade_id %>/edit">
+      <div class="form-group">
+        <label>First Grade</label>
+        <input type="number" name="first_grade" class="form-control" required value="<%= grade.first_grade || '' %>">
+      </div>
+
+      <div class="form-group">
+        <label>Grade Result</label>
+        <select name="grade_result" class="form-control" required>
+          <option value="pass" <%= grade.grade_result === 'pass' ? 'selected' : '' %>>Pass</option>
+          <option value="fail" <%= grade.grade_result === 'fail' ? 'selected' : '' %>>Fail</option>
+          <option value="excused" <%= grade.grade_result === 'excused' ? 'selected' : '' %>>Excused</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Resit Grade</label>
+        <input type="number" name="resit_grade" class="form-control" value="<%= grade.resit_grade || '' %>">
+      </div>
+
+      <div class="form-group">
+        <label>Resit Result</label>
+        <select name="resit_result" class="form-control">
+          <option value="">None</option>
+          <option value="pass" <%= grade.resit_result === 'pass' ? 'selected' : '' %>>Pass</option>
+          <option value="fail" <%= grade.resit_result === 'fail' ? 'selected' : '' %>>Fail</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Resit Required?</label>
+        <select name="resit_required" class="form-control" required>
+          <option value="0" <%= grade.resit_required == 0 ? 'selected' : '' %>>No</option>
+          <option value="1" <%= grade.resit_required == 1 ? 'selected' : '' %>>Yes</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Rubric Notes</label>
+        <textarea name="rubric_notes" class="form-control"><%= grade.rubric_notes || '' %></textarea>
+      </div>
+
+      <div class="d-flex gap-2 mt-3">
+        <button type="submit" class="btn btn-success">
+          <i class="fas fa-save"></i> Save Grade
+        </button>
+        <a href="/admin/grades/<%= grade.student_number %>" class="btn btn-secondary text-white">
+          <i class="fas fa-arrow-left"></i> Cancel
+        </a>
+      </div>
+    </form>
+  </div>
+</div>

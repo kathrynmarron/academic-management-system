@@ -29,9 +29,9 @@
             </div>
 
             <% if (!user) { %>
-                <a href="/auth/login" class="cta-button">Login to Your Account</a>
+                <a href="/auth/login" class="cta-button white-text">Login to Your Account</a>
             <% } else { %>
-                <a href="/<%= user.role %>/dashboard" class="cta-button">Go to Dashboard</a>
+                <a href="/<%= user.role %>/dashboard" class="cta-button white-text">Go to Dashboard</a>
             <% } %>
         </div>
     </main>

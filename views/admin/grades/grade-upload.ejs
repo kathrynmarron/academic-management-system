@@ -1,0 +1,39 @@
+   <div class="container my-4">
+    
+    <% if (messages && messages.success && messages.success.length > 0) { %>
+      <div class="alert alert-success"><%= messages.success[0] %></div>
+    <% } %>
+    
+    <% if (messages && messages.error && messages.error.length > 0) { %>
+      <div class="alert alert-danger"><%= messages.error[0] %></div>
+    <% } %>
+    
+    <h2><i class="fas fa-file-upload"></i> Upload Student Grades (CSV)</h2>
+    <p>Please upload a CSV file with the following headers:</p>
+    <ul>
+      <li><code>student_number</code></li>
+      <li><code>module_code</code> (subject code + subject catalog)</li>
+      <li><code>academic_year</code></li>
+      <li><code>first_grade</code></li>
+      <li><code>grade_result</code></li>
+      <li><code>resit_grade</code> (optional)</li>
+      <li><code>resit_result</code> (optional)</li>
+      <li><code>is_resit</code> (No=0 or Yes=1)</li>
+      <li><code>resit_required</code> (No=0 or Yes=1)</li>
+      <li><code>rubric_notes</code> (optional)</li>
+    </ul>
+
+    <form action="/admin/grades/upload" method="POST" enctype="multipart/form-data">
+      <div class="form-group">
+        <label for="gradesFile"><i class="fas fa-file-csv"></i> Select CSV File</label>
+        <input type="file" name="gradesFile" id="gradesFile" accept=".csv" required class="form-control-file">
+      </div>
+
+      <div class="form-buttons d-flex gap-2 mt-3">
+        <button type="submit" class="btn btn-success">
+         <i class="fas fa-upload"></i> Upload Grades
+        </button>
+        <a href="/admin/grades" class="btn btn-secondary text-white">Back to Grades</a>
+      </div>
+    </form>
+  </div>

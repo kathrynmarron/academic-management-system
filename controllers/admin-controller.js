@@ -1,6 +1,9 @@
 const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
+const fs = require('fs');
+const path = require('path');
+const csv = require('csv-parser');
 
 //get admin dashboard
 exports.getDashboard = async (req, res) => {
@@ -182,35 +185,192 @@ exports.deleteStudent = async (req, res) => {
   
   //grades - view, upload, student grades
   exports.getGrades = async (req, res) => {
-    const [grades] = await db.query(`
-      SELECT g.*, s.student_number, m.module_code
-      FROM grades g
-      JOIN students s ON g.student_id = s.id
-      JOIN modules m ON g.module_id = m.id
-    `);
-    res.render('admin/grades/grades', { grades });
-  };
+      const [grades] = await db.query(`
+        SELECT * FROM grades
+      `);
+      res.render('admin/grades/grades', { grades });
+    };
   
-  exports.getUploadGrades = (req, res) => {
+  exports.getUploadGradesForm = (req, res) => {
     res.render('admin/grades/grade-upload');
   };
   
   exports.postUploadGrades = async (req, res) => {
-  req.flash('success', 'Grades uploaded successfully');
-  res.redirect('/admin/grades');
-};
+    const filePath = req.file?.path;
   
-exports.getStudentGrades = async (req, res) => {
-  const studentId = req.params.studentNumber;
-  const [grades] = await db.query(`
-    SELECT g.*, m.module_code
-    FROM grades g
-    JOIN modules m ON g.module_id = m.id
-    WHERE g.student_id = ?
-  `, [studentId]);
+    if (!req.file) {
+      req.flash('error', 'No file uploaded. Please select a CSV file.');
+      return res.redirect('/admin/grades/upload');
+    }
+  
+    const results = [], skipped = [], errors = [];
+  
+    try {
+      const stream = fs.createReadStream(filePath).pipe(csv());
+  
+      for await (const row of stream) {
+        const {
+          student_number,
+          module_code,
+          academic_year,
+          first_grade,
+          grade_result,
+          resit_grade,
+          resit_result,
+          is_resit,
+          resit_required,
+          rubric_notes
+        } = row;
+  
+        //check contents of students, modules and enrollments before uploading and display error messages if existing
+        try {
+          const [student] = await db.query('SELECT * FROM students WHERE student_number = ?', [student_number]);
+          if (student.length === 0) {
+            skipped.push({ student_number, module_code, reason: 'Student not found' });
+            continue;
+          }
+  
+          const [module] = await db.query('SELECT * FROM modules WHERE module_code = ?', [module_code]);
+          if (module.length === 0) {
+            skipped.push({ student_number, module_code, reason: 'Module not found' });
+            continue;
+          }
+  
+          const [existing] = await db.query(
+            'SELECT * FROM grades WHERE student_number = ? AND module_code = ? AND academic_year = ?',
+            [student_number, module_code, academic_year]
+          );
+          if (existing.length > 0) {
+            skipped.push({ student_number, module_code, reason: 'Grade already exists' });
+            continue;
+          }
+  
+          let [enrollment] = await db.query(
+            'SELECT enrollment_id FROM enrollments WHERE student_number = ? AND module_code = ?',
+            [student_number, module_code]
+          );
+  
+          let enrollment_id;
+          if (enrollment.length === 0) {
+            const [result] = await db.query(
+              'INSERT INTO enrollments (student_number, module_code, academic_year, enrollment_status) VALUES (?, ?, ?, ?)',
+              [student_number, module_code, academic_year, 'active']
+            );
+            enrollment_id = result.insertId;
+          } else {
+            enrollment_id = enrollment[0].enrollment_id;
+          }
+  
+          await db.query(
+            `INSERT INTO grades (
+              enrollment_id, student_number, module_code, academic_year,
+              first_grade, grade_result, resit_grade, resit_result,
+              is_resit, resit_required, rubric_notes, uploaded_by, uploaded_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
+            [
+              enrollment_id,
+              student_number,
+              module_code,
+              academic_year,
+              first_grade,
+              grade_result,
+              resit_grade || null,
+              resit_result || null,
+              parseInt(is_resit) || 0,
+              parseInt(resit_required) || 0,
+              rubric_notes || null,
+              req.user?.user_id || 16
+            ]
+          );
+  
+          results.push({ student_number, module_code });
+  
+        } catch (innerErr) {
+          errors.push({ row: row, message: innerErr.message });
+          console.error('❌ Error inserting grade row:', row, innerErr.message);
+        }
+      }
+  
+      let message = `${results.length} grades uploaded.`;
+  
+      if (skipped.length > 0)
+        message += ` ${skipped.length} skipped (already exist or invalid). Please check existing students or modules.`;
+  
+      if (errors.length > 0)
+        message += ` ${errors.length} errors. Check console.`;
+  
+      req.flash('success', message);
+      res.redirect('/admin/grades');
+  
+    } catch (err) {
+      console.error('Upload failed:', err);
+      req.flash('error', 'Grade upload failed. Try again.');
+      res.redirect('/admin/grades/upload');
+    }
+  };  
 
-  res.render('admin/grades/student-grades', { grades });
-};
+  exports.getEditGrade = async (req, res) => {
+    const gradeId = req.params.gradeId;
+    const [[grade]] = await db.query('SELECT * FROM grades WHERE grade_id = ?', [gradeId]);
+    if (!grade) {
+      req.flash('error', 'Grade not found.');
+      return res.redirect('/admin/grades');
+    }
+    res.render('admin/grades/grade-form', { grade, isEdit: true });
+  };
+
+  exports.postEditGrade = async (req, res) => {
+    const gradeId = req.params.gradeId;
+    const {
+      first_grade,
+      grade_result,
+      resit_grade,
+      resit_result,
+      is_resit,
+      resit_required,
+      rubric_notes
+    } = req.body;
+  
+    await db.query(
+      `UPDATE grades SET
+        first_grade = ?,
+        grade_result = ?,
+        resit_grade = ?,
+        resit_result = ?,
+        is_resit = ?,
+        resit_required = ?,
+        rubric_notes = ?
+       WHERE grade_id = ?`,
+      [
+        first_grade,
+        grade_result,
+        resit_grade || null,
+        resit_result || null,
+        parseInt(is_resit) || 0,
+        parseInt(resit_required) || 0,
+        rubric_notes || null,
+        gradeId
+      ]
+    );
+  
+    req.flash('success', 'Grade updated successfully');
+    res.redirect('/admin/grades');
+  };
+  
+  exports.deleteGrade = async (req, res) => {
+    const gradeId = req.params.gradeId;
+    await db.query('DELETE FROM grades WHERE grade_id = ?', [gradeId]);
+    req.flash('success', 'Grade deleted successfully');
+    res.redirect('/admin/grades');
+  };
+  
+  exports.getStudentGrades = async (req, res) => {
+    const studentId = req.params.studentNumber;
+    const [grades] = await db.query(`
+      SELECT * FROM grades WHERE student_number = ?`, [studentId]);
+  
+    res.render('admin/grades/student-grades', { grades });
+  };
   
   //progression management
   exports.getProgressionManagement = async (req, res) => {

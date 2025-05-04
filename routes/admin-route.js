@@ -2,6 +2,8 @@ const express = require('express');
 const router = express.Router();
 const adminController = require('../controllers/admin-controller');
 const { ensureAuthenticated, ensureAdmin } = require('../middleware/auth');
+const multer = require('multer');
+const upload = multer({ dest: 'uploads/' });
 
 router.use(ensureAuthenticated, ensureAdmin);
 
@@ -25,9 +27,12 @@ router.post('/modules/:code/edit', adminController.postEditModule);
 router.post('/modules/:code/delete', adminController.deleteModule);
 
 //manage grades
-router.get('/grades/upload', adminController.getGrades);
-router.post('/grades/upload', adminController.getUploadGrades);
-router.post('/grades/upload', adminController.postUploadGrades);
+router.get('/grades', adminController.getGrades);
+router.get('/grades/upload', adminController.getUploadGradesForm);
+router.post('/grades/upload', upload.single('gradesFile'), adminController.postUploadGrades);
+router.get('/grades/:gradeId/edit', adminController.getEditGrade);
+router.post('/grades/:gradeId/edit', adminController.postEditGrade);
+router.post('/grades/:gradeId/delete', adminController.deleteGrade);
 router.get('/grades/:studentNumber', adminController.getStudentGrades);
 
 //progression decisions

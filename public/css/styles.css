@@ -4,12 +4,15 @@
   box-sizing: border-box;
 }
 
-.body {
+.body, html {
   display: flex;
   flex-direction: column;
-  background: linear-gradient(135deg, #08335e, #257fbb);
+  background: #08335e; 
   font-family: 'Roboto', sans-serif;
+  width: 100%;
   height: 100%;
+  margin: 0;
+  padding: 0;
 }
 
 .header {
@@ -24,6 +27,7 @@
 }
 
 .main {
+  background: linear-gradient(135deg, #08335e, #257fbb);
   flex-grow: 1;
   padding: 20px;
 }
@@ -97,15 +101,14 @@
 }
 
 .cta-button {
-  display: inline-block;
-  background: #118f41;
+  background: #13c457;
   color: white;
-  padding: 1rem 2rem;
-  border-radius: 4px;
   text-decoration: none;
-  font-weight: bold;
-  transition: all 0.3s ease;
-  margin-top: 1rem;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
 }
 
 .cta-button:hover {
@@ -114,9 +117,14 @@
 }
 
 .content-wrapper {
-background: linear-gradient(135deg, #08335e, #257fbb);
-padding: 20px 0;
-flex-grow: 1;
+  background: linear-gradient(135deg, #08335e, #257fbb);
+  padding: 30px;
+  flex-grow: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 12px;
+  color: white;
 }
 
 .login-container {
@@ -400,6 +408,9 @@ a.cancel-btn span {
   padding: 12px;
   text-align: left;
   border-bottom: 1px solid #ddd;
+  color: white !important;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .table td {
@@ -412,10 +423,13 @@ a.cancel-btn span {
   font-size: 0.9rem;
 }
 
+.table thead.bg-primary th {
+  background-color: #007bff !important;
+  color: white !important;
+}
+
 .table-striped tbody tr:nth-child(odd) {
-  background-color: #f8f9fa;
-  overflow-x: auto;
-  width: 100%;
+  background-color: rgba(255, 255, 255, 0.05);
 }
 
 .table-responsive {
