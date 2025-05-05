@@ -1,0 +1,62 @@
+<div class="container mt-4">
+  <div class="row justify-content-between mb-3">
+    <div class="col-auto">
+      <h1><i class="fas fa-flag-checkered me-2"></i> Progression Decisions</h1>
+    </div>
+    <div class="col-auto">
+      <a href="/admin/progression/progression-year" class="btn btn-primary me-2">
+        <i class="fas fa-calendar-alt"></i> Select Year to View
+      </a>
+      <a href="/admin/progression/calculation-confirmation" class="btn btn-danger">
+        <i class="fas fa-cogs"></i> Run Progression Calculation
+      </a>
+      <a href="/admin/progression-rules" class="btn btn-secondary">
+        <i class="fas fa-sliders-h"></i> Define Progression Rules
+      </a>
+    </div>
+  </div>
+
+  <% if (progressionList.length === 0) { %>
+    <div class="alert alert-warning">No progression decisions found for the selected year.</div>
+  <% } else { %>
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover text-center">
+        <thead class="table-dark">
+          <tr>
+            <th><i class="fas fa-id-card"></i> Student Number</th>
+            <th><i class="fas fa-calendar-alt"></i> Academic Year</th>
+            <th><i class="fas fa-balance-scale me-1"></i> Decision</th>
+            <th><i class="fas fa-coins"></i> Total Credits</th>
+            <th><i class="fas fa-chart-line"></i> Average Grade</th>
+            <th><i class="fas fa-check-circle"></i> Threshold Met?</th>
+            <th><i class="fas fa-sticky-note"></i> Notes</th>
+            <th><i class="fas fa-clock"></i> Date</th>
+            <th>  <i class="fas fa-cogs"></i> Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% progressionList.forEach(p => { %>
+            <tr>
+              <td><%= p.student_number %></td>
+              <td><%= p.academic_year %></td>
+              <td><strong><%= p.decision_type %></strong></td>
+              <td><%= p.total_credits %> / <%= p.credits_required %></td>
+              <td><%= (p.average_grade !== null && !isNaN(p.average_grade)) ? parseFloat(p.average_grade).toFixed(2) : 'N/A' %></td>
+              <td><%= p.grade_threshold_met ? 'Yes' : 'No' %></td>
+              <td><%= p.decision_notes %></td>
+              <td><%= new Date(p.decision_date).toLocaleDateString() %></td>
+              <td>
+                <a href="/admin/progression/<%= p.student_number %>/edit" class="btn btn-sm btn-primary mb-1">
+                  <i class="fas fa-pen"></i> Edit
+                </a>
+                <a href="/admin/progression/<%= p.student_number %>/recalculate?academic_year=<%= p.academic_year %>" class="btn btn-sm btn-warning">
+                  <i class="fas fa-sync"></i> Recalculate
+                </a>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>

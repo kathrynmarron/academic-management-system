@@ -1,0 +1,30 @@
+<div class="container mt-4">
+    <h2><i class="fas fa-cogs me-2"></i> Run Progression Calculation</h2>
+  
+    <div class="alert alert-warning mt-3">
+      <i class="fas fa-exclamation-triangle me-1"></i>
+      This will calculate progression decisions for <strong>all students</strong> for the selected academic year.
+      Existing progression decisions for that year will be <strong>overwritten</strong>.
+    </div>
+  
+    <form method="POST" action="/admin/progression/calculate">
+      <div class="mb-3">
+        <label class="form-label">Academic Year</label>
+        <select class="form-select" name="academic_year" required>
+          <option value="AY2019_20">AY2019_20</option>
+          <option value="AY2020_21">AY2020_21</option>
+          <option value="AY2021_22">AY2021_22</option>
+          <option value="AY2022_23">AY2022_23</option>
+          <option value="AY2023_24">AY2023_24</option>
+          <option value="AY2024_25">AY2024_25</option>
+        </select>
+      </div>
+  
+      <button type="submit" class="btn btn-danger">
+        <i class="fas fa-play me-1"></i> Run Calculation
+      </button>
+      <a href="/admin/progression-management" class="btn btn-secondary">
+        <i class="fas fa-times-circle"></i> Cancel
+      </a>
+    </form>
+  </div>  

@@ -4,6 +4,7 @@ const db = require('../config/database');
 const fs = require('fs');
 const path = require('path');
 const csv = require('csv-parser');
+const { calculateProgressionForStudent } = require('../utils/progression-calculator');
 
 //get admin dashboard
 exports.getDashboard = async (req, res) => {
@@ -152,7 +153,6 @@ exports.deleteStudent = async (req, res) => {
       req.flash('success', 'Module added successfully');
       res.redirect('/admin/modules');
     } catch (err) {
-      console.error('Module insert error:', err);
       req.flash('error', 'An error occurred while adding the module.');
       res.redirect('/admin/modules/new');
     }
@@ -287,7 +287,6 @@ exports.deleteStudent = async (req, res) => {
   
         } catch (innerErr) {
           errors.push({ row: row, message: innerErr.message });
-          console.error('❌ Error inserting grade row:', row, innerErr.message);
         }
       }
   
@@ -303,7 +302,6 @@ exports.deleteStudent = async (req, res) => {
       res.redirect('/admin/grades');
   
     } catch (err) {
-      console.error('Upload failed:', err);
       req.flash('error', 'Grade upload failed. Try again.');
       res.redirect('/admin/grades/upload');
     }
@@ -372,35 +370,249 @@ exports.deleteStudent = async (req, res) => {
     res.render('admin/grades/student-grades', { grades });
   };
   
-  //progression management
-  exports.getProgressionManagement = async (req, res) => {
-    const [progression] = await db.query('SELECT * FROM progression');
-    res.render('admin/progression-management', { progression });
-  };
+  //progression management - auto calculate, view, edit (override)
+  exports.viewProgressionDecisions = async (req, res) => {
+    const selectedYear = req.query.academic_year;
   
-  exports.postCalculateProgression = async (req, res) => {
-    req.flash('success', 'Progression calculated successfully');
-    res.redirect('/admin/progression');
-  };
+    let query = 'SELECT * FROM progression';
+    let params = [];
   
-  exports.postOverrideProgression = async (req, res) => {
-    const { student_id, status } = req.body;
-    await db.query('UPDATE progression SET status = ? WHERE student_id = ?', [status, student_id]);
-    req.flash('success', 'Progression status updated');
-    res.redirect('/admin/progression');
-  };
+    if (selectedYear) {
+      query += ' WHERE academic_year = ?';
+      params.push(selectedYear);
+    }
+    
+    query += ' ORDER BY decision_date DESC';
   
-  //generate reports
-  exports.getReports = async (req, res) => {
-    const [students] = await db.query('SELECT * FROM students');
-    const [grades] = await db.query('SELECT * FROM grades');
-    const [progression] = await db.query('SELECT * FROM progression');
+    const [progressionList] = await db.query(query, params);
   
-    res.render('admin/reports', {
-      students,
-      grades,
-      progression
+    res.render('admin/progression/progression-management', {
+      progressionList,
+      selectedYear
     });
   };
+  
+  exports.calculateAndStoreProgression = async (req, res) => {
+    const academicYear = req.body.academic_year || 'AY2023_24';
+    const [students] = await db.query('SELECT student_number FROM students');
+  
+    let insertedCount = 0;
+    let skippedCount = 0;
+  
+    for (const student of students) {
+      const [gradeRows] = await db.query(
+        `SELECT 1 FROM grades WHERE student_number = ? AND academic_year = ? LIMIT 1`,
+        [student.student_number, academicYear]
+      );
+  
+      if (!gradeRows.length) {
+        console.log(`Skipping ${student.student_number} — no grades for ${academicYear}`);
+        skippedCount++;
+        continue;
+      }
+  
+      try {
+        const result = await calculateProgressionForStudent(student.student_number, academicYear);
+  
+        if (!result || !result.student_number) {
+          console.error(`Invalid progression result for ${student.student_number}`);
+          continue;
+        }
+        
+        await db.query(`
+          INSERT INTO progression (
+            student_number, academic_year, decision_type, average_grade,
+            total_credits, credits_required, grade_threshold_met,
+            decision_notes, decision_date
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, NOW())
+          ON DUPLICATE KEY UPDATE
+            decision_type = VALUES(decision_type),
+            average_grade = VALUES(average_grade),
+            total_credits = VALUES(total_credits),
+            credits_required = VALUES(credits_required),
+            grade_threshold_met = VALUES(grade_threshold_met),
+            decision_notes = VALUES(decision_notes),
+            decision_date = NOW()
+        `, [
+          result.student_number,
+          result.academic_year,
+          result.decision_type,
+          parseFloat(result.average_grade || 0),
+          result.total_credits,
+          result.credits_required,
+          result.grade_threshold_met,
+          result.decision_notes
+        ]);
+  
+        insertedCount++;
+      } catch (err) {
+        console.error(`Error processing ${student.student_number}:`, err.message);
+      }
+    }
+  
+    req.flash('success', `Progression decisions completed for ${academicYear}. Processed: ${insertedCount}, Skipped: ${skippedCount}`);
+    res.redirect('/admin/progression-management');
+  };
+  
+ exports.getEditProgression = async (req, res) => {
+  const { student_number } = req.params;
+  const [rows] = await db.query('SELECT * FROM progression WHERE student_number = ?', [student_number]);
+  res.render('admin/progression/edit-student-progression', { progression: rows[0] });
+};
+
+exports.postEditProgression = async (req, res) => {
+  const { student_number } = req.params;
+  const { decision_type, decision_notes } = req.body;
+
+  await db.query(`
+    UPDATE progression
+    SET decision_type = ?, decision_notes = ?, decision_date = NOW()
+    WHERE student_number = ?
+  `, [decision_type, decision_notes, student_number]);
+
+  req.flash('success', 'Progression decision updated successfully.');
+  res.redirect('/admin/progression-management');
+};
+
+exports.viewProgressionRules = async (req, res) => {
+  try {
+    const [rules] = await db.query('SELECT * FROM progression_rules');
+    res.render('admin/progression/progression-rules', { rules });
+  } catch (err) {
+    console.error('Error fetching progression rules:', err.message);
+    req.flash('error', 'Could not load progression rules.');
+    res.redirect('/admin/dashboard');
+  }
+};
+
+exports.getEditProgressionRule = async (req, res) => {
+  const { pathway_code } = req.params;
+
+  try {
+    const [rows] = await db.query(
+      'SELECT * FROM progression_rules WHERE pathway_code = ?',
+      [pathway_code]
+    );
+
+    if (!rows.length) {
+      req.flash('error', 'Progression rule not found.');
+      return res.redirect('/admin/progression-rules');
+    }
+
+    res.render('admin/progression/edit-progression-rule', { rule: rows[0] });
+  } catch (err) {
+    console.error(`Error loading rule for ${pathway_code}:`, err.message);
+    req.flash('error', 'Could not load rule.');
+    res.redirect('/admin/progression-rules');
+  }
+};
+
+exports.postEditProgressionRule = async (req, res) => {
+  const { pathway_code } = req.params;
+  const {
+    total_credits_req,
+    min_avg_grade,
+    min_module_pass_grade,
+    core_modules_required
+  } = req.body;
+
+  try {
+    await db.query(`
+      UPDATE progression_rules
+      SET total_credits_req = ?, min_avg_grade = ?, min_module_pass_grade = ?, core_modules_required = ?
+      WHERE pathway_code = ?
+    `, [
+      total_credits_req,
+      min_avg_grade,
+      min_module_pass_grade,
+      core_modules_required,
+      pathway_code
+    ]);
+
+    req.flash('success', `Progression rule updated for ${pathway_code}.`);
+    res.redirect('/admin/progression-rules');
+  } catch (err) {
+    console.error(`Error updating rule for ${pathway_code}:`, err.message);
+    req.flash('error', 'Failed to update rule.');
+    res.redirect('/admin/progression-rules');
+  }
+};
+
+exports.recalculateProgressionForStudent = async (req, res) => {
+  const student_number = req.params.student_number;
+  const academicYear = req.query.academic_year || 'AY2023_24';
+
+  try {
+    const [grades] = await db.query(
+      `SELECT 1 FROM grades WHERE student_number = ? AND academic_year = ? LIMIT 1`,
+      [student_number, academicYear]
+    );
+
+    if (!grades.length) {
+      req.flash('error', `No grades found for ${student_number} in ${academicYear}`);
+      return res.redirect('/admin/progression-management');
+    }
+
+    const result = await calculateProgressionForStudent(student_number, academicYear);
+
+    await db.query(`
+      INSERT INTO progression (
+        student_number, academic_year, decision_type, average_grade,
+        total_credits, credits_required, grade_threshold_met,
+        decision_notes, decision_date
+      )
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, NOW())
+      ON DUPLICATE KEY UPDATE
+        decision_type = VALUES(decision_type),
+        average_grade = VALUES(average_grade),
+        total_credits = VALUES(total_credits),
+        credits_required = VALUES(credits_required),
+        grade_threshold_met = VALUES(grade_threshold_met),
+        decision_notes = VALUES(decision_notes),
+        decision_date = NOW()
+    `, [
+      result.student_number,
+      result.academic_year,
+      result.decision_type,
+      result.average_grade,
+      result.total_credits,
+      result.credits_required,
+      result.grade_threshold_met,
+      result.decision_notes
+    ]);
+
+    req.flash('success', `Progression recalculated for ${student_number} (${academicYear})`);
+    res.redirect('/admin/progression-management');
+  } catch (err) {
+    console.error(`Error recalculating progression for ${student_number}:`, err.message);
+    req.flash('error', 'Internal error during recalculation.');
+    res.redirect('/admin/progression-management');
+  }
+ };  
+
+ exports.showProgressionYearForm = (req, res) => {
+  res.render('admin/progression/progression-year');
+};
+
+ exports.showProgressionCalculationConfirm = (req, res) => {
+  res.render('admin/progression/calculation-confirmation');
+};
+
+exports.showCalculationConfirmation = (req, res) => {
+  res.render('admin/progression/calculation-confirmation');
+};
+
+  //generate reports
+  // exports.getReports = async (req, res) => {
+  //   const [students] = await db.query('SELECT * FROM students');
+  //   const [grades] = await db.query('SELECT * FROM grades');
+  //   const [progression] = await db.query('SELECT * FROM progression');
+  
+  //   res.render('admin/reports', {
+  //     students,
+  //     grades,
+  //     progression
+  //   });
+  // };
 
   module.exports = exports;

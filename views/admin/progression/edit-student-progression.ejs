@@ -1,0 +1,30 @@
+<div class="container mt-4">
+    <h2>
+      <i class="fas fa-edit"></i>Edit Progression Decision for <%= progression.student_number %>
+    </h2>
+  
+    <form method="POST" class="mt-4">
+      <div class="mb-3">
+        <label class="form-label"><i class="fas fa-balance-scale me-1"></i> Decision</label>
+        <select name="decision_type" class="form-select">
+          <option value="Progress to Year 2" <%= progression.decision_type === 'Progress to Year 2' ? 'selected' : '' %>>Progress to Year 2</option>
+          <option value="Resit Required" <%= progression.decision_type === 'Resit Required' ? 'selected' : '' %>>Resit Required</option>
+          <option value="Repeat Year" <%= progression.decision_type === 'Repeat Year' ? 'selected' : '' %>>Repeat Year (full-time or part-time)</option>
+          <option value="Withdrawn" <%= progression.decision_type === 'Withdrawn' ? 'selected' : '' %>>Withdraw from Program</option>
+          <option value="Contact Study Advisor" <%= progression.decision_type === 'Contact Study Advisor' ? 'selected' : '' %>>Contact Study Advisor</option>
+        </select>
+      </div>
+  
+      <div class="mb-3">
+        <label class="form-label"><i class="fas fa-comment-alt me-1"></i> Decision Notes</label>
+        <textarea name="decision_notes" class="form-control" rows="4"><%= progression.decision_notes %></textarea>
+      </div>
+  
+      <button type="submit" class="btn btn-primary">
+        <i class="fas fa-save me-1"></i> Update Decision</button>
+      <a href="/admin/progression-management" class="btn btn-secondary">
+        <i class="fas fa-times-circle"></i>Cancel
+      </a>
+    </form>
+  </div>
+  

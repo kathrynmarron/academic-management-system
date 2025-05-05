@@ -1,0 +1,32 @@
+<div class="container mt-4">
+  <h2><i class="fas fa-list me-2"></i> Progression Rules by Pathway</h2>
+
+  <table class="table table-bordered mt-3">
+    <thead class="table-dark">
+      <tr>
+        <th><i class="fas fa-route"></i>Pathway</th>
+        <th><i class="fas fa-clipboard-list"></i>Credits Required</th>
+        <th><i class="fas fa-percentage"></i>Minimum Average Grade</th>
+        <th><i class="fas fa-check-circle"></i>Minimum Pass Mark</th>
+        <th><i class="fas fa-star"></i>Core Modules Req?</th>
+        <th><i class="fas fa-cogs"></i>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% rules.forEach(rule => { %>
+        <tr>
+          <td><%= rule.pathway_code %></td>
+          <td><%= rule.total_credits_req %></td>
+          <td><%= rule.min_avg_grade %></td>
+          <td><%= rule.min_module_pass_grade %></td>
+          <td><%= rule.core_modules_required ? 'Yes' : 'No' %></td>
+          <td>
+            <a href="/admin/edit-progression-rules/<%= rule.pathway_code %>/edit" class="btn btn-sm btn-primary">
+              <i class="fas fa-pen"></i> Edit
+            </a>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>

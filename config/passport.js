@@ -1,7 +1,7 @@
 const passport = require('passport');
 const LocalStrategy = require('passport-local').Strategy;
-const bcrypt = require('bcryptjs');
-const bcryptRounds = 12;
+const bcrypt = require('bcrypt');
+const db = require('../config/database');
 const User = require('../models/user-model');
 
 passport.use('local', new LocalStrategy( { 
@@ -30,26 +30,30 @@ async (identifier, password, done) => {
           if (!match) {
             return done(null, false, { message: 'Invalid credentials. Please try again.' });
           }
-          return done(null, user);
+          return done(null, { ...user });
 
         } catch (err) {
           return done(err);
         }
       }));
 
-//start user session
+//start user session: store user id
 passport.serializeUser((user, done) => {
-    done(null, user.user_id); 
+  if (!user || !user.user_id) {
+  return done(null, false);
+}
+  done(null, user.user_id); 
 });
 
 //uses stored id if user returns to help login process
 passport.deserializeUser(async (id, done) => {
-    try {
-        const user = await User.findById(id);
-        done(null, user);
-    } catch (err) {
-        done (err);
-    }
+  try {
+    const [rows] = await db.query('SELECT * FROM users WHERE user_id = ?', [id]);
+    if (rows.length === 0) return done(null, false);
+    return done(null, rows[0]); 
+  } catch (err) {
+    return done(err);
+  }
 });
 
 module.exports = passport;

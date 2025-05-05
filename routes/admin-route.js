@@ -36,9 +36,16 @@ router.post('/grades/:gradeId/delete', adminController.deleteGrade);
 router.get('/grades/:studentNumber', adminController.getStudentGrades);
 
 //progression decisions
-router.get('/progression', adminController.getProgressionManagement);
-router.post('/progression/calculate', adminController.postCalculateProgression);
-router.post('/progression/:studentNumber/override', adminController.postOverrideProgression);
+router.get('/progression-management', adminController.viewProgressionDecisions);
+router.get('/progression/progression-year', adminController.showProgressionYearForm);
+router.post('/progression/calculate', adminController.calculateAndStoreProgression);
+router.get('/progression/calculation-confirmation', adminController.showCalculationConfirmation);
+router.get('/progression/:student_number/edit', adminController.getEditProgression);
+router.post('/progression/:student_number/edit', adminController.postEditProgression);
+router.get('/progression/:student_number/recalculate', adminController.recalculateProgressionForStudent);
+router.get('/progression-rules', adminController.viewProgressionRules);
+router.get('/progression-rules/:pathway_code/edit', adminController.getEditProgressionRule);
+router.post('/progression-rules/:pathway_code/edit', adminController.postEditProgressionRule);
 
 //reports
 router.get('/reports', adminController.getReports);
