@@ -1,0 +1,18 @@
+<div class="container mt-4">
+  <h2><i class="fas fa-user-graduate"></i> Get Student Summary</h2>
+  <form action="/admin/reports/student-summary" method="GET">
+    <div class="form-group">
+      <label for="student_number"><i class="fas fa-id-card"></i> Student</label>
+      <select class="form-control" name="student_number" required>
+        <% students.forEach(s => { %>
+          <option value="<%= s.student_number %>">
+            <%= s.first_name %> <%= s.last_name %> (<%= s.student_number %>)
+          </option>
+        <% }) %>
+      </select>
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">
+      <i class="fas fa-eye"></i> View Summary
+    </button>
+  </form>
+</div>

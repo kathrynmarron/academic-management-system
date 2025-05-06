@@ -1,0 +1,44 @@
+<div class="card p-3">
+    <h4><%= student.first_name %> <%= student.last_name %> (<%= student.student_number %>)</h4>
+    <p><strong><i class="fas fa-envelope"></i> Email:</strong> <%= student.email %></p>
+  
+    <h5 class="mt-3"><i class="fas fa-graduation-cap"></i> Grades</h5>
+    <div style="color: #000;">
+      <table class="table summary-table">
+        <tr>
+          <th><i class="fas fa-calendar-alt"></i> Academic Year</th>
+          <th><i class="fas fa-book-open"></i> Module Code</th>
+          <th><i class="fas fa-clipboard-check"></i> Grade</th>
+          <th><i class="fas fa-flag-checkered"></i> Result</th>
+          <th><i class="fas fa-redo-alt"></i> Resit</th>
+        </tr>
+        <% grades.forEach(g => { %>
+          <tr>
+            <td><%= g.academic_year %></td>
+            <td><%= g.module_code %></td>
+            <td><%= g.first_grade %></td>
+            <td><%= g.grade_result %></td>
+            <td><%= g.resit_grade ? g.resit_grade : '-' %></td>
+          </tr>
+        <% }) %>
+      </table>
+    </div>    
+  
+    <h5 class="mt-3"><i class="fas fa-history"></i> Progression History</h5>
+    <div style="color: #000;">
+    <table class="table summary-table">
+      <tr><th><i class="fas fa-calendar-alt"></i> Academic Year</th>
+        <th><i class="fas fa-check-circle"></i> Progression Decision</th>
+        <th><i class="fas fa-coins"></i> Total Credits</th>
+        <th><i class="fas fa-chart-line"></i> Average Grade</th></tr>
+      <% progression.forEach(p => { %>
+        <tr>
+          <td><%= p.academic_year %></td>
+          <td><%= p.progression_decision %></td>
+          <td><%= p.total_credits %></td>
+          <td><%= p.average_grade %></td>
+        </tr>
+      <% }) %>
+    </table>
+  </div>
+  </div>  

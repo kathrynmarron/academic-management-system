@@ -1,0 +1,21 @@
+<h2><i class="fas fa-times-circle"></i> Failed Modules & Resit Statistics</h2>
+<table class="table table-bordered table-hover mt-3">
+  <thead class="thead-dark">
+    <tr>
+      <th><i class="fas fa-university"></i> Module Code</th>
+      <th><i class="fas fa-book-open"></i> Module Title</th>
+      <th><i class="fas fa-times-circle"></i> Fail Count</th>
+      <th><i class="fas fa-redo-alt"></i> Resit Required</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% stats.forEach(stat => { %>
+      <tr>
+        <td><%= stat.module_code %></td>
+        <td><%= stat.module_title %></td>
+        <td><%= stat.failed_count %></td>
+        <td><%= stat.resit_required_count %></td>
+      </tr>
+    <% }) %>
+  </tbody>
+</table>

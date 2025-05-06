@@ -1,0 +1,33 @@
+<div class="container mt-4">
+  <h2>Performance Trends for <%= student_number %></h2>
+
+  <% if (summary.length === 0) { %>
+    <p>No data found for this student.</p>
+  <% } else { %>
+    
+    <table class="table table-bordered mt-3">
+      <thead class="thead-dark">
+        <tr>
+          <th><i class="fas fa-calendar-alt"></i> Academic Year</th>
+          <th><i class="fas fa-chart-line"></i> Average First Grade</th>
+          <th><i class="fas fa-sync-alt"></i> Average Resit Grade</th>
+          <th><i class="fas fa-check"></i> Modules Passed</th>
+          <th><i class="fas fa-times"></i> Modules Failed</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% summary.forEach(s => { %>
+          <tr>
+            <td><%= s.academic_year %></td>
+            <td><%= s.avg_first_grade ?? 'N/A' %></td>
+            <td><%= s.avg_resit_grade ?? 'N/A' %></td>
+            <td><%= s.passed_modules %></td>
+            <td><%= s.failed_modules %></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  <% } %>
+
+  <a href="/admin/reports/performance-summary-form" class="btn btn-secondary mt-3"><i class="fas fa-arrow-left"></i> Back</a>
+</div>

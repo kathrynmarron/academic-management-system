@@ -42,8 +42,14 @@
 
     <div class="form-group">
       <label><i class="fas fa-route"></i> Pathway Code</label>
-      <input type="text" name="pathway_code" value="<%= student.pathway_code || '' %>" required class="form-control">
-    </div>
+      <select name="pathway_code" class="form-select" required>
+        <% pathways.forEach(path => { %>
+          <option value="<%= path.pathway_code %>" <%= student.pathway_code === path.pathway_code ? 'selected' : '' %>>
+            <%= path.pathway_code %>
+          </option>
+        <% }) %>
+      </select>
+    </div>    
 
     <div class="form-buttons d-flex gap-2 mt-3">
       <button type="submit" class="btn btn-success">

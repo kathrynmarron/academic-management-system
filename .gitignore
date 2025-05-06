@@ -1,6 +1,4 @@
 node_modules/
 .env
 .DS_Store
-uploads/
 database/initial-data/student_module_grade_csv
-database/initial-data/import-data

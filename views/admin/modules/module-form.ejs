@@ -23,7 +23,15 @@
 
     <div class="form-group">
       <label><i class="fas fa-route"></i>Pathway Code</label>
-      <input type="text" name="pathway_code" value="<%= module.pathway_code || '' %>" required class="form-control">
+      <select name="pathway_code" class="form-select" required>
+        <option value="">Select Pathway</option>
+        <% pathways.forEach(path => { %>
+          <option value="<%= path.pathway_code %>" 
+            <%= module.pathway_code === path.pathway_code ? 'selected' : '' %>>
+            <%= path.pathway_code %>
+          </option>
+        <% }) %>
+      </select>
     </div>
 
     <div class="form-group">
@@ -43,10 +51,10 @@
         <select class="form-control" name="semester" required>
             <option value="">Select Semester</option>
             <option value="AUT" <%= module.semester === 'AUT' ? 'selected' : '' %>>Autumn (AUT)</option>
-            <option value="SYR" <%= module.semester === 'SYR' ? 'selected' : '' %>>Spring (SYR)</option>
+            <option value="SYR" <%= module.semester === 'SYR' ? 'selected' : '' %>>Spring (SPR)</option>
             <option value="FYR" <%= module.semester === 'FYR' ? 'selected' : '' %>>Full Year (FYR)</option>
           </select>
-        </div>>
+        </div>
 
     <div class="form-buttons d-flex gap-2 mt-3">
         <button type="submit" class="btn btn-success">

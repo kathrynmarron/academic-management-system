@@ -1,4 +1,4 @@
-<div class="container mt-4">
+<div class="container mt-4" style="max-width: 95%;">
   <div class="row justify-content-between mb-3">
     <div class="col-auto">
       <h1><i class="fas fa-flag-checkered me-2"></i> Progression Decisions</h1>
@@ -7,10 +7,10 @@
       <a href="/admin/progression/progression-year" class="btn btn-primary me-2">
         <i class="fas fa-calendar-alt"></i> Select Year to View
       </a>
-      <a href="/admin/progression/calculation-confirmation" class="btn btn-danger">
+      <a href="/admin/progression/calculation-confirmation" class="btn btn-danger me-2">
         <i class="fas fa-cogs"></i> Run Progression Calculation
       </a>
-      <a href="/admin/progression-rules" class="btn btn-secondary">
+      <a href="/admin/progression/progression-rules" class="btn btn-secondary">
         <i class="fas fa-sliders-h"></i> Define Progression Rules
       </a>
     </div>
@@ -20,18 +20,18 @@
     <div class="alert alert-warning">No progression decisions found for the selected year.</div>
   <% } else { %>
     <div class="table-responsive">
-      <table class="table table-bordered table-hover text-center">
+      <table class="table table-striped table-bordered table-hover text-center" style="min-width: 1200px;">
         <thead class="table-dark">
           <tr>
             <th><i class="fas fa-id-card"></i> Student Number</th>
             <th><i class="fas fa-calendar-alt"></i> Academic Year</th>
             <th><i class="fas fa-balance-scale me-1"></i> Decision</th>
-            <th><i class="fas fa-coins"></i> Total Credits</th>
+            <th><i class="fas fa-coins"></i> Credits Earned/Required</th>
             <th><i class="fas fa-chart-line"></i> Average Grade</th>
             <th><i class="fas fa-check-circle"></i> Threshold Met?</th>
             <th><i class="fas fa-sticky-note"></i> Notes</th>
             <th><i class="fas fa-clock"></i> Date</th>
-            <th>  <i class="fas fa-cogs"></i> Actions</th>
+            <th><i class="fas fa-cogs"></i> Actions</th>
           </tr>
         </thead>
         <tbody>
@@ -42,7 +42,7 @@
               <td><strong><%= p.decision_type %></strong></td>
               <td><%= p.total_credits %> / <%= p.credits_required %></td>
               <td><%= (p.average_grade !== null && !isNaN(p.average_grade)) ? parseFloat(p.average_grade).toFixed(2) : 'N/A' %></td>
-              <td><%= p.grade_threshold_met ? 'Yes' : 'No' %></td>
+              <td><%= p.grade_threshold_met === true || p.grade_threshold_met === 1 || p.grade_threshold_met === '1' ? 'Yes' : 'No' %></td>
               <td><%= p.decision_notes %></td>
               <td><%= new Date(p.decision_date).toLocaleDateString() %></td>
               <td>

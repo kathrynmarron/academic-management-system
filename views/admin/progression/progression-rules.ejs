@@ -5,7 +5,7 @@
     <thead class="table-dark">
       <tr>
         <th><i class="fas fa-route"></i>Pathway</th>
-        <th><i class="fas fa-clipboard-list"></i>Credits Required</th>
+        <th><i class="fas fa-clipboard-list"></i>Credits Required Per Year</th>
         <th><i class="fas fa-percentage"></i>Minimum Average Grade</th>
         <th><i class="fas fa-check-circle"></i>Minimum Pass Mark</th>
         <th><i class="fas fa-star"></i>Core Modules Req?</th>
@@ -21,9 +21,9 @@
           <td><%= rule.min_module_pass_grade %></td>
           <td><%= rule.core_modules_required ? 'Yes' : 'No' %></td>
           <td>
-            <a href="/admin/edit-progression-rules/<%= rule.pathway_code %>/edit" class="btn btn-sm btn-primary">
+            <a href="/admin/progression/progression-rules/<%= rule.pathway_code %>/edit" class="btn btn-primary btn-sm">
               <i class="fas fa-pen"></i> Edit
-            </a>
+            </a>            
           </td>
         </tr>
       <% }) %>

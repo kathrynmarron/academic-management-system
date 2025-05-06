@@ -20,7 +20,7 @@
           <th><i class="fas fa-id-card"></i> Student Number</th>
           <th><i class="fas fa-check-double"></i> Passed</th>
           <th><i class="fas fa-times-circle"></i> Failed</th>
-          <th><i class="fas fa-user-graduate"></i> Actions</th>
+          <th><i class="fas fa-cog"></i> Actions</th>
         </tr>
       </thead>
       <tbody>
@@ -38,7 +38,7 @@
           <td><%= passed %></td>
           <td><%= failed %></td>
           <td>
-            <a href="/admin/grades/<%= g.student_number %>" class="btn btn-sm btn-outline-info">
+            <a href="/admin/grades?student_number=<%= g.student_number %>" class="btn btn-sm btn-outline-info">
               <i class="fas fa-list"></i> View Grades</a></td>
         </tr>
         <% } }); %>

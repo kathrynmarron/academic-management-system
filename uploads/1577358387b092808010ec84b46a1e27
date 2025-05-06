@@ -1,0 +1,3 @@
+student_number,module_code,academic_year,first_grade,grade_result,resit_grade,resit_result,is_resit,resit_required,rubric_notes
+22-IFSY-0933003,BSAS102,AY2023_24,65,pass,,,0,0,Good effort
+22-IFSY-0933003,BSAS109,AY2023_24,35,fail,55,pass,1,1,Resit completed

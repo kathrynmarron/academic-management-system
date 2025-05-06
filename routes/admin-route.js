@@ -33,22 +33,28 @@ router.post('/grades/upload', upload.single('gradesFile'), adminController.postU
 router.get('/grades/:gradeId/edit', adminController.getEditGrade);
 router.post('/grades/:gradeId/edit', adminController.postEditGrade);
 router.post('/grades/:gradeId/delete', adminController.deleteGrade);
-router.get('/grades/:studentNumber', adminController.getStudentGrades);
+router.get('/grades/:student_number', adminController.getStudentGrades);
 
 //progression decisions
-router.get('/progression-management', adminController.viewProgressionDecisions);
+router.get('/progression/progression-management', adminController.viewProgressionDecisions);
 router.get('/progression/progression-year', adminController.showProgressionYearForm);
 router.post('/progression/calculate', adminController.calculateAndStoreProgression);
 router.get('/progression/calculation-confirmation', adminController.showCalculationConfirmation);
 router.get('/progression/:student_number/edit', adminController.getEditProgression);
 router.post('/progression/:student_number/edit', adminController.postEditProgression);
 router.get('/progression/:student_number/recalculate', adminController.recalculateProgressionForStudent);
-router.get('/progression-rules', adminController.viewProgressionRules);
-router.get('/progression-rules/:pathway_code/edit', adminController.getEditProgressionRule);
-router.post('/progression-rules/:pathway_code/edit', adminController.postEditProgressionRule);
+router.get('/progression/progression-rules', adminController.viewProgressionRules);
+router.get('/progression/progression-rules/:pathway_code/edit', adminController.getEditProgressionRule);
+router.post('/progression/progression-rules/:pathway_code/edit', adminController.postEditProgressionRule);
 
 //reports
-router.get('/reports', adminController.getReports);
+router.get('/reports', adminController.getReportsPage);
+router.get('/reports/student-summary-form', adminController.getStudentSummaryForm);
+router.get('/reports/student-summary', adminController.getStudentSummary);
+router.get('/reports/performance-summary-form', adminController.getPerformanceSummaryForm);
+router.get('/reports/performance-summary', adminController.getPerformanceSummary);
+router.get('/reports/progression-rates', adminController.getProgressionStats);
+router.get('/reports/failure-resit-stats', adminController.getFailureAndResitStats);
 
 //messaging
 // router.get('/messages', adminController.getMessaging);

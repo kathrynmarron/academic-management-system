@@ -28,7 +28,8 @@
 }
 
 .main {
-  background: linear-gradient(135deg, #08335e, #257fbb);
+  background-color: #08335e,;
+  width: 100%;
   flex-grow: 1;
   padding: 20px;
 }
@@ -124,7 +125,7 @@
 }
 
 .content-wrapper {
-  background: linear-gradient(135deg, #08335e, #257fbb);
+  background-color: #08335e,;
   padding: 30px;
   flex-grow: 1;
   width: 100%;
@@ -320,6 +321,7 @@ h5 {
   background-color: #accff5;
   padding: 20px;
   overflow-x: auto;
+  overflow: visible;
 }
 
 .stat-card {
@@ -384,8 +386,8 @@ h5 {
 }
 
 .btn-info:hover {
-  background-color: #a50202;
-  border-color: #a50202;
+  background-color: #b61212;
+  border-color: #b61212;
 }
 
 .btn-outline-info {
@@ -426,12 +428,14 @@ a.cancel-btn span {
 
 .table td {
   font-size: 0.9rem;
+  white-space: nowrap;
 }
 
 .table th {
   background-color: #007bff;
   color: white;
   font-size: 0.9rem;
+  white-space: nowrap;
 }
 
 .table thead.bg-primary th {
@@ -446,6 +450,11 @@ a.cancel-btn span {
 .table-responsive {
   overflow-x: auto;
   width: 100%;
+}
+
+.summary-table td,
+.summary-table th {
+  color: #000 !important;
 }
 
 .all-students-heading {
