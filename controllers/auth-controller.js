@@ -27,6 +27,8 @@ exports.postLogin = (req, res, next) => {
         req.session.cookie.expires = false;
       }
 
+      req.session.prevIdentifier = null;
+
       return res.redirect(`/${user.role}/dashboard`);
     });
   })(req, res, next);

@@ -9,27 +9,27 @@ passport.use('local', new LocalStrategy( {
     passwordField: 'password'
 }, 
 
-async (identifier, password, done) => {
+  async (identifier, password, done) => {
     try {
-        let user;
+      let user;
 
         //identify email and student_number logins
-        if (identifier.includes('@')) {
-            user = await User.findByEmail(identifier);
-          } else {
+      if (identifier.includes('@')) {
+         user = await User.findByEmail(identifier);
+      } else {
             user = await User.findByStudentNumber(identifier);
-          }
+      }
           
-          //display error messages
-          if (!user) {
-            return done(null, false, { message: 'User not found. Please try again.' });
-          }
-          //compare passwords
-          const match = await bcrypt.compare(password, user.password_hash);
-
-          if (!match) {
-            return done(null, false, { message: 'Invalid credentials. Please try again.' });
-          }
+     //display error messages
+     if (!user) {
+        return done(null, false, { message: 'User not found. Please try again.' });
+      }
+      //compare passwords
+      const match = await bcrypt.compare(password, user.password_hash);
+      
+       if (!match) {
+          return done(null, false, { message: 'Invalid credentials. Please try again.' });
+        }
           return done(null, { ...user });
 
         } catch (err) {

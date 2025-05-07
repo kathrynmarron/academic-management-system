@@ -813,5 +813,83 @@ exports.showCalculationConfirmation = (req, res) => {
       res.status(500).send('Error loading failure/resit stats');
     }
   };
-    
-  module.exports = exports;
+  
+  //messages - main view and send to individual or group of students
+  exports.getMessagingPage = async (req, res) => {
+    try {
+      const [students] = await db.query(
+        `SELECT u.user_id, s.student_number, s.first_name, s.last_name, p.pathway_name
+        FROM students s
+        JOIN users u ON s.user_id = u.user_id
+        JOIN pathways p ON s.pathway_code = p.pathway_code`
+      );
+
+      const [pathways] = await db.query('SELECT * FROM pathways');
+      res.render('admin/messages/messaging', { students, pathways });
+    } catch (err) {
+      console.error(err);
+      res.status(500).send('Server error');
+    }
+  };
+
+  //chooses individual, cohort by pathway or all students in database
+  exports.postSendMessage = async (req, res) => {
+    const { title, body, recipient_type, recipient_id, pathway_codes, is_important } = req.body;
+    const sender_id = req.user?.user_id;
+  
+    try {
+      let recipients = [];
+
+      if (recipient_type === 'individual' && recipient_id) {
+        recipients = [recipient_id];
+
+      } else if (recipient_type === 'cohort') {
+        const pathways = Array.isArray(pathway_codes) ? pathway_codes : [pathway_codes].filter(Boolean);
+  
+        if (!pathways.length) {
+          req.flash('error', 'No pathway(s) selected.');
+          return res.redirect('/admin/messages');
+        }
+  
+        const [rows] = await db.query(
+          `SELECT user_id FROM students WHERE pathway_code IN (?)`,
+          [pathways]
+        );
+  
+        recipients = rows.map(r => r.user_id);
+
+      } else if (recipient_type === 'all') {
+        const [rows] = await db.query(`SELECT user_id FROM students`);
+        recipients = rows.map(r => r.user_id);
+      }
+
+      if (!recipients.length) {
+        req.flash('error', 'No recipients found.');
+        return res.redirect('/admin/messages');
+      }
+  
+      const values = recipients.map(user_id => [
+        sender_id,
+        user_id,
+        title,
+        body,
+        new Date(),
+        0,
+        is_important ? 1 : 0
+      ]);
+  
+      await db.query(
+        `INSERT INTO messages (sender_id, recipient_id, title, body, sent_at, is_read, is_important)
+         VALUES ?`,
+        [values]
+      );
+  
+      req.flash('success', 'Message(s) sent successfully.');
+      res.redirect('/admin/messages');
+  
+    } catch (err) {
+      console.error(err);
+      req.flash('error', 'Failed to send messages.');
+      res.redirect('/admin/messages');
+    }
+  };  

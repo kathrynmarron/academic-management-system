@@ -4,11 +4,6 @@ const csvParser = require('csv-parser');
 const bcrypt = require('bcrypt');
 const db = require('../../config/database');
 
-async function checkStudentExists(studentNumber) {
-  const [rows] = await db.query('SELECT 1 FROM students WHERE student_number = ?', [studentNumber]);
-  return rows.length > 0;
-}
-
 async function importCSVData() {
   //getting advisors user_id 
   const [advisorRows] = await db.query(`SELECT user_id FROM users WHERE role = 'advisor'`);

@@ -1,0 +1,43 @@
+<%- include('../partials/header', { title: 'My Profile' }) %>
+
+<div class="container mt-5">
+  <h2 class="mb-4"><i class="fas fa-user-circle"></i> My Profile</h2>
+
+  <% if (messages && messages.success && messages.success.length > 0) { %>
+    <div class="alert alert-success"><%= messages.success[0] %></div>
+  <% } %>
+
+  <% if (messages && messages.error && messages.error.length > 0) { %>
+    <div class="alert alert-danger"><%= messages.error[0] %></div>
+  <% } %>
+
+  <div class="row">
+    <div class="col-md-4 text-center">
+      <img src="<%= student.profile_image || '/images/default-profile.png' %>" alt="Profile Image"
+           class="img-thumbnail mb-3 profile-image" style="max-width: 150px; height: 150px; object-fit: cover;">
+      <form action="/student/profile" method="POST" enctype="multipart/form-data">
+        <div class="form-group">
+          <label for="profile_image"><i class="fas fa-image"></i> Update Profile Image</label>
+          <input type="file" name="profile_image" class="form-control-file" accept="image/*">
+        </div>
+        <div class="form-group mt-2">
+          <label for="secondary_email"><i class="fas fa-at"></i> Secondary Email</label>
+          <input type="email" name="secondary_email" value="<%= student.secondary_email || '' %>" class="form-control">
+        </div>
+        <button type="submit" class="btn btn-primary mt-2"><i class="fas fa-save"></i> Save Changes</button>
+      </form>
+    </div>
+
+    <div class="col-md-8">
+      <table class="table table-bordered">
+        <tbody>
+          <tr><th><i class="fas fa-user"></i> Full Name</th><td><%= student.first_name %> <%= student.last_name %></td></tr>
+          <tr><th><i class="fas fa-id-card"></i> Student Number</th><td><%= student.student_number %></td></tr>
+          <tr><th><i class="fas fa-envelope"></i> Email</th><td><%= student.email %></td></tr>
+          <tr><th><i class="fas fa-route"></i> Pathway</th><td><%= student.pathway_code %></td></tr>
+          <tr><th><i class="fas fa-seedling"></i> Entry Level</th><td><%= student.entry_level %></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

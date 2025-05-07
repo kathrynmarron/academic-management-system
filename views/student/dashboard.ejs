@@ -1,0 +1,40 @@
+<%- include('../partials/header', { title: 'Student Dashboard' }) %>
+
+<div class="container mt-5">
+  <h2 class="mb-4"><i class="fas fa-handshake"></i> Welcome, <%= student.first_name %> <%= student.last_name %>!</h2>
+
+  <div class="row">
+    <div class="col-md-4 mb-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body text-center">
+          <img src="<%= student.profile_image || '/images/default-profile.png' %>" alt="Profile Image"
+               class="rounded-circle mb-3" style="width: 100px; height: 100px; object-fit: cover;">
+          <h5 class="card-title"><%= student.student_number %></h5>
+          <p class="card-text text-muted"><i class="fas fa-seedling"></i> Entry Level: <%= student.entry_level %></p>
+          <a href="/student/profile" class="btn btn-outline-primary btn-sm"><i class="fas fa-user-circle"></i> View Profile</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+      <div class="card h-100 bg-light shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title"><i class="fas fa-stream"></i> Progression</h5>
+          <p class="card-text">Check your academic progression decisions and module statistics.</p>
+          <a href="/student/progression" class="btn btn-outline-success btn-sm"><i class="fas fa-eye"></i> View Progression</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+      <div class="card h-100 bg-light shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title"><i class="fas fa-envelope-open-text"></i> Messages</h5>
+          <p class="card-text">Check announcements from module lecturers or contact your advisor of studies.</p>
+          <a href="/student/messages" class="btn btn-outline-secondary btn-sm"><i class="fas fa-inbox"></i> View Messages</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>

@@ -7,22 +7,22 @@
 
   <form method="POST" action="<%= isEdit ? '/admin/modules/' + module.module_code + '/edit' : '/admin/modules/new' %>">
     <div class="form-group">
-      <label><i class="fas fa-university"></i>Module Code</label>
+      <label><i class="fas fa-university"></i> Module Code</label>
       <input type="text" name="module_code" value="<%= module.module_code || '' %>" required class="form-control">
     </div>
 
     <div class="form-group">
-      <label><i class="fas fa-book-open"></i>Module Title</label>
+      <label><i class="fas fa-book-open"></i> Module Title</label>
       <input type="text" name="module_title" value="<%= module.module_title || '' %>" required class="form-control">
     </div>
 
     <div class="form-group">
-        <label><i class="fas fa-coins"></i>Credit Count</label>
+        <label><i class="fas fa-coins"></i> Credit Count</label>
         <input type="number" name="credit_count" value="<%= module.credit_count || '' %>" required class="form-control" min="0">
       </div>
 
     <div class="form-group">
-      <label><i class="fas fa-route"></i>Pathway Code</label>
+      <label><i class="fas fa-route"></i> Pathway Code</label>
       <select name="pathway_code" class="form-select" required>
         <option value="">Select Pathway</option>
         <% pathways.forEach(path => { %>
@@ -35,7 +35,7 @@
     </div>
 
     <div class="form-group">
-      <label><i class="fas fa-star"></i>Core Module?</label><br>
+      <label><i class="fas fa-star"></i> Core Module?</label><br>
       <div class="form-check form-check-inline">
         <input class="form-check-input" type="radio" name="is_core" value="1" <%= module.is_core === 1 ? 'checked' : '' %>>
         <label class="form-check-label">Yes</label>

@@ -1,0 +1,49 @@
+<%- include('../partials/header', { title: 'My Progression' }) %>
+
+<div class="container mt-5">
+  <h2 class="mb-4"><i class="fas fa-chart-line"></i> My Progression Status</h2>
+
+  <% if (progression) { %>
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5 class="card-title"><i class="fas fa-balance-scale"></i> Decision: <strong><%= progression.decision_type %></strong></h5>
+        <p class="card-text"><i class="fas fa-coins"></i> Total Credits Earned: <strong><%= progression.total_credits %></strong></p>
+        <p class="card-text"><i class="fas fa-percentage"></i> Average Grade: <strong><%= progression.average_grade %></strong></p>
+      </div>
+    </div>
+  <% } else { %>
+    <div class="alert alert-info">No progression data available yet.</div>
+  <% } %>
+
+  <h4><i class="fas fa-clipboard-list"></i> Module Grades</h4>
+  <% if (grades && grades.length > 0) { %>
+    <table class="table table-bordered table-hover mt-3">
+      <thead class="thead-dark">
+        <tr>
+          <th><i class="fas fa-book"></i> Module</th>
+          <th><i class="fas fa-coins"></i> Credit Count</th>
+          <th><i class="fas fa-pen"></i> First Grade</th>
+          <th><i class="fas fa-redo-alt"></i> Resit Grade</th>
+          <th><i class="fas fa-clipboard-check"></i> Final Result</th>
+          <th><i class="fas fa-exclamation-circle"></i> Resit Required?</th>
+          <th><i class="fas fa-sticky-note"></i> Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% grades.forEach(grade => { %>
+          <tr>
+            <td><%= grade.module_title %></td>
+            <td><%= grade.credit_count %></td>
+            <td><%= grade.first_grade ?? 'N/A' %></td>
+            <td><%= grade.resit_grade ?? '-' %></td>
+            <td><%= grade.grade_result %></td>
+            <td><%= grade.resit_required ? 'Yes' : 'No' %></td>
+            <td><%= grade.rubric_notes || '-' %></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  <% } else { %>
+    <p class="text-muted">No grades available yet.</p>
+  <% } %>
+</div>

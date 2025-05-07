@@ -4,28 +4,28 @@
 
     <form method="POST" action="/admin/grades/<%= grade.grade_id %>/edit">
       <div class="form-group">
-        <label>First Grade</label>
+        <label><i class="fas fa-pen"></i> First Grade</label>
         <input type="number" name="first_grade" class="form-control" required value="<%= grade.first_grade || '' %>">
       </div>
 
       <div class="form-group">
-        <label>Grade Result</label>
+        <label><i class="fas fa-clipboard-check"></i>  Grade Result</label>
         <select name="grade_result" class="form-control" required>
           <option value="pass" <%= grade.grade_result === 'pass' ? 'selected' : '' %>>Pass</option>
           <option value="fail" <%= grade.grade_result === 'fail' ? 'selected' : '' %>>Fail</option>
           <option value="excused" <%= grade.grade_result === 'excused' ? 'selected' : '' %>>Excused</option>
           <!-- <!-- <option value="pass" <%= grade.grade_result === 'pass' ? 'selected' : '' %>>Pass Capped</option>
-          <option value="pass" <%= grade.grade_result === 'pass' ? 'selected' : '' %>>Pass</option> -->
+          <option value="pass" <%= grade.grade_result === 'pass' ? 'selected' : '' %>>Absent</option> -->
         </select>
       </div>
 
       <div class="form-group">
-        <label>Resit Grade</label>
+        <label><i class="fas fa-redo-alt"></i> Resit Grade</label>
         <input type="number" name="resit_grade" class="form-control" value="<%= grade.resit_grade || '' %>">
       </div>
 
       <div class="form-group">
-        <label>Resit Result</label>
+        <label><i class="fas fa-clipboard-check"></i>  Resit Result</label>
         <select name="resit_result" class="form-control">
           <option value="">None</option>
           <option value="pass" <%= grade.resit_result === 'pass' ? 'selected' : '' %>>Pass</option>
@@ -34,7 +34,7 @@
       </div>
 
       <div class="form-group">
-        <label>Resit Required?</label>
+        <label><i class="fas fa-exclamation-circle"></i> Resit Required?</label>
         <select name="resit_required" class="form-control" required>
           <option value="0" <%= grade.resit_required == 0 ? 'selected' : '' %>>No</option>
           <option value="1" <%= grade.resit_required == 1 ? 'selected' : '' %>>Yes</option>
@@ -42,7 +42,7 @@
       </div>
 
       <div class="form-group">
-        <label>Rubric Notes</label>
+        <label><i class="fas fa-sticky-note"></i> Rubric Notes</label>
         <textarea name="rubric_notes" class="form-control"><%= grade.rubric_notes || '' %></textarea>
       </div>
 

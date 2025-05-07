@@ -1,0 +1,53 @@
+<div class="container mt-5">
+    <h2 class="mb-4"><i class="fas fa-inbox"></i> Inbox</h2>
+
+    <% if (messages && messages.success && messages.success.length > 0) { %>
+      <div class="alert alert-success"><%= messages.success[0] %></div>
+    <% } %>
+    
+    <% if (messages && messages.error && messages.error.length > 0) { %>
+      <div class="alert alert-danger"><%= messages.error[0] %></div>
+    <% } %>
+  
+    <% if (messages.length === 0) { %>
+      <p class="text-muted"> No messages yet.</p>
+    <% } else { %>
+      <table class="table table-bordered table-hover">
+        <thead class="thead-dark">
+          <tr>
+            <th><i class="fas fa-envelope"></i> Status</th>
+            <th><i class="fas fa-heading"></i> Subject Title</th>
+            <th><i class="fas fa-calendar-alt"></i> Received</th>
+            <th><i class="fas fa-star"></i> Important</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% messages.forEach(msg => { %>
+            <tr class="<%= msg.is_read ? '' : 'table-primary' %>">
+              <td>
+                <%= msg.is_read ? 'Read' : 'Unread' %>
+              </td>
+              <td><strong><%= msg.title %></strong></td>
+              <td><%= new Date(msg.sent_at).toLocaleString() %></td>
+              <td><%= msg.is_important ? '⭐' : '-' %></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    <% } %>
+  
+    <hr class="my-5" />
+    <h3><i class="fas fa-user-tie"></i> Contact Your Study Advisor</h3>
+  
+    <form method="POST" action="/student/messages/send">
+      <div class="form-group">
+        <label for="title"><i class="fas fa-heading"></i> Subject/Title</label>
+        <input type="text" name="title" class="form-control" placeholder="e.g. Help with Progression Decision" required>
+      </div>
+      <div class="form-group">
+        <label for="body"><i class="fas fa-align-left"></i> Message Body</label>
+        <textarea name="body" class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary mt-2"><i class="fas fa-paper-plane"></i> Send Message</button>
+    </form>
+  </div

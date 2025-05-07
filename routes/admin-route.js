@@ -57,7 +57,7 @@ router.get('/reports/progression-rates', adminController.getProgressionStats);
 router.get('/reports/failure-resit-stats', adminController.getFailureAndResitStats);
 
 //messaging
-// router.get('/messages', adminController.getMessaging);
-// router.post('/messages/send', adminController.sendMessage);
+router.get('/messages', ensureAdmin, adminController.getMessagingPage);
+router.post('/messages/send', ensureAdmin, adminController.postSendMessage);
 
 module.exports = router;
