@@ -1,4 +1,4 @@
-#Academic Progression Monitoring System
+#Academic Progression Monitoring Web App
 
 ##Developer
 - Name: Kathryn Marron, 40260821
@@ -40,8 +40,11 @@ DB_USER=root
 DB_PASSWORD=your_mysql_password
 DB_NAME=academic_progression
 SESSION_SECRET=your_secret_here
-4. Initialise MySQL Database
+4. My .env file is set up and includes the above
 5. Start server and visit: http://localhost:3000
+6. Passwords for each role-based login: 
+- Admin password: admin123
+- Student password: Student@123
 
 ##Timeline 
 The folder structure and UI wireframes were planned and committed two weeks in advance. I built layout templates and reused EJS partials throughout. Most backend logic was developed over a focused seven-day period using the pre-defined structure. I committed regularly throughout the process, especially during the integration and testing phases. The use of utilities and helpers (e.g. for CSV parsing and progression logic) allowed me to develop efficiently.
