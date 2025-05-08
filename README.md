@@ -4,7 +4,7 @@
 - Name: Kathryn Marron, 40260821
 
 ##Overview
-This is a web-based application which helps administrators track student performance and automate progression decisions, while allowing students to monitor grades and communicate with advisors. This web application supports administrators in managing academic progression for students, including:
+This is a web-based application which helps administrators track student performance and automate progression decisions, while allowing students to monitor grades and communicate with advisors. The web application supports administrators in managing academic progression for students, including:
 - Secure admin and student login
 - CSV-based grade uploads
 - Admin dashboard with management of students, modules, grades (view, add, edit or delete)
@@ -21,7 +21,7 @@ This is a web-based application which helps administrators track student perform
 - Grade Management: Input, edit, and upload student grades. Resit logic and rubric support/notes included.
 - Progression Automation: Calculates progression decisions based on academic rules per pathway.
 - Messaging System: Allows admins to send announcements or personal messages to students. Allows students to receive announcements or message their personal study advisor 
-- Analytics & Reports: Tracks performance trends, progression rates, and failed modules. Also providing student summaries
+- Analytics & Reports: Tracks performance trends, progression rates, and failed modules. Also providing individual student summaries
 - Secure Authentication: Login system with hashed passwords and session control.
 
 ##Technologies
@@ -47,4 +47,4 @@ SESSION_SECRET=your_secret_here
 - Student password: Student@123
 
 ##Timeline 
-The folder structure and UI wireframes were planned and committed two weeks in advance. I built layout templates and reused EJS partials throughout. Most backend logic was developed over a focused seven-day period using the pre-defined structure. I committed regularly throughout the process, especially during the integration and testing phases. The use of utilities and helpers (e.g. for CSV parsing and progression logic) allowed me to develop efficiently.
+The folder structure and UI wireframes were planned and committed two weeks in advance. I built layout templates and reused EJS partials throughout. Most backend logic was developed over a focused seven-day period using the pre-defined structure. I committed regularly throughout the process, especially during the integration and testing phases. The use of utilities and helpers (e.g. for CSV parsing and progression logic) allowed me to develop efficiently. However, I rushed the student dashboard and messaging system due to poor time-management which taught me not to leave things to last minute. 
